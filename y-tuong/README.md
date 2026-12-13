@@ -57,6 +57,9 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 | Y026 | Những điều hay làm bố mẹ lo nhưng thường bình thường: nấc cụt, vặn mình, cong chân, chảy nước mắt do tắc tuyến lệ, dính thắng lưỡi; và điều cần tránh như đeo bao tay, cho uống nước sớm | 0–89 (g01–g05) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
 | Y027 | Mát xa cho bé | 0–364 (g01–g09) | cham-soc | 1 Ghi nhận | [K01](#k01) |
 | Y028 | Kích thích giác quan (nhìn, chạm) và chơi với bé trong những tháng đầu | 0–179 (g01–g07) | phat-trien | 1 Ghi nhận | [K01](#k01) |
+| Y029 | Cho bé xem tivi, điện thoại, video: bao nhiêu là vừa theo từng tuổi | 0–1094 (g01–g12) | day-con | 1 Ghi nhận | [K02](#k02) |
+| Y030 | Giúp bé tập nói: mốc ngôn ngữ theo tuổi, trò chuyện, đọc và hát cùng bé | 0–1094 (g01–g12) | phat-trien | 1 Ghi nhận | [K02](#k02) |
+| Y031 | Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K02](#k02) |
 
 ## Chi tiết từng ý
 
@@ -349,6 +352,38 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Ý chính: Bé nhìn, nghe, cảm nhận ra sao theo tháng; cách nói chuyện, chơi với bé mỗi ngày.
 - Ghi chú: Tránh hứa "thông minh hơn"; dùng mốc phát triển của nguồn y tế.
 
+### Y029. Cho bé xem tivi, điện thoại, video: bao nhiêu là vừa theo từng tuổi
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–1094 (g01–g12)
+- Nhóm: `day-con`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K02](#k02). Cả kênh là video dài 10 phút đến hơn 1 tiếng cho bé 1–4 tuổi xem; video tập nói nhiều lượt xem nhất (2,2 triệu).
+- Ý chính: Bố mẹ hay mở video "học vui" cho con. Bài cần nói rõ khuyến nghị về thời gian xem màn hình theo tuổi,
+  và nếu cho xem thì xem cùng con, trò chuyện về điều đang xem.
+- Ghi chú: Dùng khuyến nghị của WHO và AAP về thời gian màn hình cho trẻ dưới 5 tuổi; mở đọc nguồn trước khi viết.
+  Không chê kênh cụ thể nào.
+
+### Y030. Giúp bé tập nói: mốc ngôn ngữ theo tuổi, trò chuyện, đọc và hát cùng bé
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–1094 (g01–g12)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K02](#k02). 21 video tập nói và bài hát; "50 từ đầu tiên", "100 từ đầu tiên", "50 câu nói quen thuộc" cho thấy bố mẹ quan tâm bé nói được bao nhiêu từ.
+- Ý chính: Bé thường nói được gì ở mỗi tuổi; cách nói chuyện, đọc sách, hát với bé mỗi ngày; khi nào nên đi khám vì chậm nói.
+- Ghi chú: Mốc ngôn ngữ lấy từ nguồn y tế (CDC, AAP, Bộ Y tế). Có thể ghép với Y028 cho tháng đầu.
+
+### Y031. Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 365–1094 (g10–g12)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K02](#k02). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện.
+- Ý chính: Trò chơi ở nhà giúp bé gọi tên đồ vật, màu, con vật (đồ chơi, tranh, đi dạo); bé thường nhận biết gì ở 1, 2, 3 tuổi.
+- Ghi chú: Tránh hứa "học sớm thì giỏi"; dựa vào mốc phát triển của nguồn y tế. Dạy chữ cái và đếm cho bé dưới 3 tuổi cần xem nguồn nói gì trước khi viết.
+
 ## Kênh và nguồn gợi ý đã xem
 
 ### K01
@@ -368,3 +403,16 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
   23 bài quảng bá dịch vụ của kênh, khoảng 40 bài trả lời câu hỏi của người xem.
 - Dùng thế nào: biết bố mẹ mới hay lo chuyện gì ở 3 tháng đầu; lượt xem cho thấy chủ đề nào được quan tâm.
   Nội dung bài vẫn phải lấy từ nguồn y tế. Muốn lấy ý từ một video cụ thể thì Tri xem rồi ghi vài dòng gửi vào kênh.
+
+### K02
+
+- Kênh: YouTube "Yho - Video Học Vui cho Bé", https://www.youtube.com/@yhovideohocvuichobe
+- Ngày xem: 2026-12-13, Tri gửi.
+- **Kho học liệu:** [nguon/youtube-yhovideohocvuichobe](../nguon/youtube-yhovideohocvuichobe/README.md) ghi đủ 33 video
+  (link, tiêu đề, độ dài, ngày đăng, lượt xem, chủ đề, tuổi, mã ý tưởng).
+- Kênh là gì: video cho bé xem, anh Yho dạy tập nói, hát, màu sắc, số, chữ cái, con vật, phương tiện. Khoảng 24,6 nghìn người đăng ký.
+  Kênh tự ghi hợp bé 1–4 tuổi. Đăng từ khoảng cuối 2024 hoặc năm 2025, đều đặn mỗi tháng đến nay.
+- Đã xem được: tiêu đề, độ dài, lượt xem của cả 33 video; ngày đăng chính xác, mô tả và bản chép lời của 3 video mới nhất.
+- Bản chép lời: cả 3 video đã mở đều có, nên lời nói trong video có thể lấy ra sau nếu cần.
+- Dùng thế nào: kênh không dạy bố mẹ, nên không lấy nội dung bài từ đây. Giá trị là biết bố mẹ hay tìm video "tập nói", "học màu" cho con,
+  để viết bài về thời gian xem màn hình (Y029), tập nói (Y030) và chơi nhận biết (Y031) từ nguồn y tế.
