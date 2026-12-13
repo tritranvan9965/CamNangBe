@@ -57,9 +57,10 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 | Y026 | Những điều hay làm bố mẹ lo nhưng thường bình thường: nấc cụt, vặn mình, cong chân, chảy nước mắt do tắc tuyến lệ, dính thắng lưỡi; và điều cần tránh như đeo bao tay, cho uống nước sớm | 0–89 (g01–g05) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
 | Y027 | Mát xa cho bé | 0–364 (g01–g09) | cham-soc | 1 Ghi nhận | [K01](#k01) |
 | Y028 | Kích thích giác quan (nhìn, chạm) và chơi với bé trong những tháng đầu | 0–179 (g01–g07) | phat-trien | 1 Ghi nhận | [K01](#k01) |
-| Y029 | Cho bé xem tivi, điện thoại, video: bao nhiêu là vừa theo từng tuổi | 0–1094 (g01–g12) | day-con | 1 Ghi nhận | [K02](#k02) |
-| Y030 | Giúp bé tập nói: mốc ngôn ngữ theo tuổi, trò chuyện, đọc và hát cùng bé | 0–1094 (g01–g12) | phat-trien | 1 Ghi nhận | [K02](#k02) |
-| Y031 | Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K02](#k02) |
+| Y029 | Cho bé xem tivi, điện thoại, video: bao nhiêu là vừa theo từng tuổi | 0–1094 (g01–g12) | day-con | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
+| Y030 | Giúp bé tập nói: mốc ngôn ngữ theo tuổi, trò chuyện, đọc và hát cùng bé | 0–1094 (g01–g12) | phat-trien | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
+| Y031 | Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
+| Y032 | Giúp bé thích ăn rau và trái cây; khi bé kén ăn | 180–1094 (g07–g12) | dinh-duong | 1 Ghi nhận | [K03](#k03) |
 
 ## Chi tiết từng ý
 
@@ -358,7 +359,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 0–1094 (g01–g12)
 - Nhóm: `day-con`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02). Cả kênh là video dài từ 3 phút đến hơn 1 tiếng cho bé 1–4 tuổi xem; video tập nói nhiều lượt xem nhất (2,2 triệu).
+- Nguồn gợi ý: [K02](#k02), [K03](#k03). Cả kênh là video dài từ 3 phút đến hơn 1 tiếng cho bé 1–4 tuổi xem; video tập nói nhiều lượt xem nhất (2,2 triệu).
 - Ý chính: Bố mẹ hay mở video "học vui" cho con. Bài cần nói rõ khuyến nghị về thời gian xem màn hình theo tuổi,
   và nếu cho xem thì xem cùng con, trò chuyện về điều đang xem.
 - Ghi chú: Dùng khuyến nghị của WHO và AAP về thời gian màn hình cho trẻ dưới 5 tuổi; mở đọc nguồn trước khi viết.
@@ -370,7 +371,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 0–1094 (g01–g12)
 - Nhóm: `phat-trien`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02). 21 video tập nói và bài hát; "50 từ đầu tiên", "100 từ đầu tiên", "50 câu nói quen thuộc" cho thấy bố mẹ quan tâm bé nói được bao nhiêu từ.
+- Nguồn gợi ý: [K02](#k02), [K03](#k03). 21 video tập nói và bài hát; "50 từ đầu tiên", "100 từ đầu tiên", "50 câu nói quen thuộc" cho thấy bố mẹ quan tâm bé nói được bao nhiêu từ.
 - Ý chính: Bé thường nói được gì ở mỗi tuổi; cách nói chuyện, đọc sách, hát với bé mỗi ngày; khi nào nên đi khám vì chậm nói.
 - Ghi chú: Mốc ngôn ngữ lấy từ nguồn y tế (CDC, AAP, Bộ Y tế). Có thể ghép với Y028 cho tháng đầu.
 
@@ -380,9 +381,19 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 365–1094 (g10–g12)
 - Nhóm: `phat-trien`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện.
+- Nguồn gợi ý: [K02](#k02), [K03](#k03). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện (K02); 61 video nhận biết trái cây, con vật, xe cộ, màu sắc, quần áo (K03).
 - Ý chính: Trò chơi ở nhà giúp bé gọi tên đồ vật, màu, con vật (đồ chơi, tranh, đi dạo); bé thường nhận biết gì ở 1, 2, 3 tuổi.
 - Ghi chú: Tránh hứa "học sớm thì giỏi"; dựa vào mốc phát triển của nguồn y tế. Dạy chữ cái và đếm cho bé dưới 3 tuổi cần xem nguồn nói gì trước khi viết.
+
+### Y032. Giúp bé thích ăn rau và trái cây; khi bé kén ăn
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 180–1094 (g07–g12)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K03](#k03). 10 video cho bé xem về trái cây, rau củ và "cùng vào bếp", có video tên "Bí quyết giúp bé yêu rau hơn".
+- Ý chính: Cho bé làm quen rau, trái cây từ lúc ăn dặm; mời nhiều lần, cho bé chạm, gọi tên, cùng chuẩn bị món ăn; bé kén ăn thế nào là bình thường, khi nào nên đi khám.
+- Ghi chú: Video hoạt hình chỉ là gợi ý chủ đề. Nội dung lấy từ hướng dẫn dinh dưỡng trẻ nhỏ của nguồn y tế. Liên quan Y029 (xem màn hình lúc ăn).
 
 ## Kênh và nguồn gợi ý đã xem
 
@@ -416,3 +427,15 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Bản chép lời: cả 3 video đã mở đều có, nên lời nói trong video có thể lấy ra sau nếu cần.
 - Dùng thế nào: kênh không dạy bố mẹ, nên không lấy nội dung bài từ đây. Giá trị là biết bố mẹ hay tìm video "tập nói", "học màu" cho con,
   để viết bài về thời gian xem màn hình (Y029), tập nói (Y030) và chơi nhận biết (Y031) từ nguồn y tế.
+
+### K03
+
+- Kênh: YouTube "Pico Đây Rồi", https://www.youtube.com/@picodayroi
+- Ngày xem: 2026-12-13, Tri gửi.
+- **Kho học liệu:** [nguon/youtube-picodayroi](../nguon/youtube-picodayroi/README.md) ghi đủ 72 video, gồm 53 video dài và 19 Shorts
+  (link, tiêu đề, độ dài, ngày đăng, lượt xem, chủ đề, tuổi, mã ý tưởng).
+- Kênh là gì: hoạt hình cho bé xem, nhân vật Pico cùng bé nhận biết trái cây, rau củ, con vật, xe cộ, màu sắc, quần áo, hát và đố vui.
+  Khoảng 21 nghìn người đăng ký. Kênh tự ghi hợp bé tuổi mầm non và mẫu giáo. Video mới nhất đăng tháng 8/2026.
+- Đã xem được: tiêu đề, độ dài, lượt xem của cả 72 video; ngày đăng chính xác, mô tả và phụ đề của 2 video mới nhất. Shorts không có ngày đăng.
+- Dùng thế nào: kênh không dạy bố mẹ, nên không lấy nội dung bài từ đây. Gợi ý thêm ý mới Y032 (bé thích ăn rau, trái cây; kén ăn)
+  và bổ sung cho Y029, Y030, Y031.
