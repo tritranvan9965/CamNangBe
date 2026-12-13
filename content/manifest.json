@@ -1,0 +1,30 @@
+{
+  "files": [
+    "0-3-thang.json",
+    "3-12-thang.json",
+    "12-36-thang.json",
+    "suc-khoe-tiem-chung.json"
+  ],
+  "stages": [
+    { "id": "g01", "from": 0, "to": 6, "name": "Tuần đầu đời" },
+    { "id": "g02", "from": 7, "to": 13, "name": "Tuần 2" },
+    { "id": "g03", "from": 14, "to": 27, "name": "Tuần 3–4" },
+    { "id": "g04", "from": 28, "to": 59, "name": "Tháng thứ 2" },
+    { "id": "g05", "from": 60, "to": 89, "name": "Tháng thứ 3" },
+    { "id": "g06", "from": 90, "to": 119, "name": "Tháng thứ 4" },
+    { "id": "g07", "from": 120, "to": 179, "name": "Tháng thứ 5–6" },
+    { "id": "g08", "from": 180, "to": 269, "name": "Tháng thứ 7–9" },
+    { "id": "g09", "from": 270, "to": 364, "name": "Tháng thứ 10–12" },
+    { "id": "g10", "from": 365, "to": 545, "name": "12–18 tháng" },
+    { "id": "g11", "from": 546, "to": 729, "name": "18–24 tháng" },
+    { "id": "g12", "from": 730, "to": 1094, "name": "2–3 tuổi" }
+  ],
+  "categories": [
+    { "id": "cham-soc", "name": "Chăm sóc" },
+    { "id": "dinh-duong", "name": "Dinh dưỡng" },
+    { "id": "phat-trien", "name": "Phát triển" },
+    { "id": "day-con", "name": "Dạy con" },
+    { "id": "suc-khoe", "name": "Sức khỏe" },
+    { "id": "an-toan", "name": "An toàn" }
+  ]
+}

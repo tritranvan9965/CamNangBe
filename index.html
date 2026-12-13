@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi" data-theme-key="cam-nang-be-theme">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+(function(){ var r=document.documentElement, k=r.getAttribute("data-theme-key"), t="light";
+  try{ if(localStorage.getItem(k)==="dark") t="dark"; }catch(e){}
+  var q=/[?&]theme=(dark|light)/.exec(location.search); if(q) t=q[1];
+  r.setAttribute("data-theme",t); })();
+</script>
+<title>Cẩm nang bé</title>
+<meta name="description" content="Tra cứu cách chăm con, dinh dưỡng, dạy con theo ngày tuổi từ 0 đến 3 tuổi. Mỗi ý đều có nguồn kiểm tra được.">
+<meta name="theme-color" content="#1865f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="design-1.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/"><span class="dot"></span>Cẩm nang bé</a>
+    <nav class="topnav" aria-label="Menu chính">
+      <a class="tlink" href="#/" data-nav="home">Hôm nay</a>
+      <a class="tlink" href="#/ve-nguon" data-nav="nguon">Về nguồn</a>
+    </nav>
+    <div class="topauth">
+      <button id="themeBtn" class="themebtn" type="button">☾</button>
+      <button id="menuBtn" class="menubtn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" class="wrap wrap-narrow" tabindex="-1">
+  <p class="muted">Đang tải…</p>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    Nội dung chỉ mang tính tham khảo, không thay bác sĩ. Bé có dấu hiệu bất thường: đưa bé đi khám ngay.
+    <a href="#/ve-nguon">Về nguồn</a>
+  </div>
+</footer>
+
+<div id="babyModal" class="modal-ov" role="dialog" aria-modal="true" aria-labelledby="babyModalTitle">
+  <form class="modal" id="babyForm" novalidate>
+    <div class="modal-h">
+      <h2 id="babyModalTitle">Thêm bé</h2>
+      <button class="modal-x" type="button" data-close aria-label="Đóng">×</button>
+    </div>
+    <div class="modal-b">
+      <div class="field">
+        <label for="babyName">Tên hoặc biệt danh của bé</label>
+        <input id="babyName" type="text" maxlength="40" autocomplete="off" placeholder="Ví dụ: Bông">
+      </div>
+      <div class="field" id="babyDateField">
+        <label for="babyDate">Ngày sinh</label>
+        <input id="babyDate" type="date" required>
+        <span class="msg" id="babyMsg" role="alert"></span>
+      </div>
+      <p class="note">Ngày sinh chỉ lưu trong trình duyệt của bạn, không gửi đi đâu.</p>
+    </div>
+    <div class="modal-f">
+      <button class="btn btn-ghost" type="button" id="babyDelete" hidden>Xoá bé này</button>
+      <span class="grow"></span>
+      <button class="btn btn-primary" type="submit">Lưu</button>
+    </div>
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
