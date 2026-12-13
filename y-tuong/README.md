@@ -33,6 +33,23 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 | Y002 | Giúp sữa về và đủ sữa trong những tuần đầu | 0–59 (g01–g04) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
 | Y003 | Tắc tia sữa: dấu hiệu, xử lý tại nhà, khi nào phải đi khám | 0–364 (g01–g09) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
 | Y004 | Chăm sóc mẹ sau sinh | 0–41 | (chưa có nhóm) | Dừng: chờ Tri quyết | [K01](#k01) |
+| Y005 | Bé ngậm bắt vú đúng khớp: nhận ra ngậm đúng, ngậm sai và hậu quả | 0–179 (g01–g07) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y006 | Bé bú bao lâu một lần, dấu hiệu đói và dấu hiệu đã no | 0–179 (g01–g07) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y007 | Vỗ ợ hơi cho bé: khi nào, tư thế nào, khi bé đang ngủ, trẻ sinh non | 0–179 (g01–g07) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y008 | Đầy hơi và trớ, trào ngược: khi nào bình thường, khi nào phải đi khám | 0–364 (g01–g09) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
+| Y009 | Bé lẫn ngày đêm, quấy đêm: giấc ngủ của trẻ sơ sinh | 0–89 (g01–g05) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y010 | Bé khóc mãi không nín: nguyên nhân thường gặp, cách dỗ, khi nào đi khám | 0–119 (g01–g06) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y011 | Vàng da sơ sinh: theo dõi ở nhà và dấu hiệu phải đi khám ngay | 0–27 (g01–g03) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
+| Y012 | Hăm tã và vệ sinh vùng tã (cả cách vệ sinh cho bé gái) | 0–729 (g01–g11) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y013 | Cho bé bú bình đúng cách để bớt sặc và nuốt hơi | 0–364 (g01–g09) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y014 | Vắt sữa, hút sữa và cho bé dùng sữa non | 0–364 (g01–g09) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y015 | Đầu vú phẳng, tụt, đau hoặc nứt khi cho bú; núm trợ ti có nên dùng không | 0–59 (g01–g04) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y016 | Cho bé nằm sấp khi thức (tummy time) | 0–179 (g01–g07) | phat-trien | 1 Ghi nhận | [K01](#k01) |
+| Y017 | Bế bé sơ sinh an toàn, kể cả tư thế bế sấp trên tay khi bé đầy hơi | 0–89 (g01–g05) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y018 | Mẩn đỏ, nốt trên da trẻ sơ sinh: loại nào tự hết, loại nào cần khám | 0–59 (g01–g04) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
+| Y019 | Phòng lây bệnh cho trẻ sơ sinh: rửa tay, hạn chế người khác hôn bé | 0–89 (g01–g05) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
+| Y020 | Ngủ an toàn: tư thế, chỗ ngủ, chăn gối, đồ "chống ngạt" | 0–364 (g01–g09) | an-toan | 1 Ghi nhận | [K01](#k01) |
+| Y021 | Những hiểu lầm thường gặp về sữa mẹ | 0–364 (g01–g09) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
 
 ## Chi tiết từng ý
 
@@ -46,6 +63,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Ý chính: bố mẹ mới thường sợ tắm cho bé. Bài nên trả lời: chuẩn bị gì trước khi tắm, nước ấm bao nhiêu là vừa,
   tắm theo thứ tự nào, giữ ấm và lau khô ra sao, tắm mấy lần một tuần.
 - Ghi chú: có thể gộp với vệ sinh rốn khi rốn chưa rụng (ý của Claude, chưa có trong gợi ý).
+  Kênh có video riêng về gội đầu cho bé, nên bài có thể thêm một phần gội đầu.
 
 ### Y002. Giúp sữa về và đủ sữa trong những tuần đầu
 
@@ -57,7 +75,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Ý chính: những việc giúp sữa về sớm và đủ cho bé (cho bú sớm, cho bú thường, bé ngậm bắt vú đúng),
   và cách biết bé đã bú đủ.
 - Ghi chú: kênh làm dịch vụ "kích sữa"; bài chỉ dùng hướng dẫn của Bộ Y tế, Viện Dinh dưỡng, WHO, UNICEF,
-  không nhắc tới dịch vụ hay sản phẩm.
+  không nhắc tới dịch vụ hay sản phẩm. Liên quan chặt với Y005 (ngậm đúng khớp), Y006 (dấu hiệu no) và Y014 (vắt sữa).
 
 ### Y003. Tắc tia sữa: dấu hiệu, xử lý tại nhà, khi nào phải đi khám
 
@@ -70,6 +88,8 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
   (sốt, vùng vú đỏ nóng đau) thì phải đi khám ngay.
 - Ghi chú: bài về sức khỏe của mẹ nhưng ảnh hưởng thẳng tới việc bé bú, nên tạm xếp vào `dinh-duong`.
   Cần ít nhất một ý `warning`.
+  Kênh có video về xoa bóp ngực bằng tay và về việc chườm nóng quá nhiều; bài nên nói rõ nguồn chính thống
+  khuyên gì về xoa bóp và chườm.
 
 ### Y004. Chăm sóc mẹ sau sinh
 
@@ -80,6 +100,177 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Nguồn gợi ý: [K01](#k01), phần giới thiệu kênh nêu "chăm sóc mẹ sau sinh".
 - Ý chính: phục hồi của mẹ sau sinh (vết khâu, sản dịch, nghỉ ngơi, tâm trạng).
 - Ghi chú: SPEC hiện chỉ viết cho bé 0–3 tuổi, chưa có nhóm cho mẹ. Tri quyết có thêm nhóm "Mẹ sau sinh" hay bỏ ý này.
+  Kênh có vài video về xông hơ và chườm nóng cho mẹ sau sinh; nếu làm nhóm này thì cần nguồn y tế nói về các tục lệ đó.
+
+### Y005. Bé ngậm bắt vú đúng khớp: nhận ra ngậm đúng, ngậm sai và hậu quả
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–179 (g01–g07), quan trọng nhất ở tuần đầu
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), khoảng 10 video về bé ngậm sai khớp, mẹ tập cho con bú đúng khớp, hậu quả khi ngậm sai; video ghim nhiều lượt xem nhất kênh (2,5 triệu) nói phải tập cho bé bú thì mới có sữa.
+- Ý chính: dấu hiệu bé ngậm đúng (miệng mở rộng, ngậm cả quầng vú, mẹ không đau), dấu hiệu ngậm sai, và hậu quả của ngậm sai: mẹ đau, nứt đầu vú, bé bú lâu mà không đủ, sữa về chậm. Cách chỉnh lại khi bé ngậm sai.
+- Ghi chú: đây là nền của Y002 và Y003, nên viết trước hai bài đó. Có thể kèm hình minh hoạ từ nguồn chính thống (WHO, UNICEF có tranh khớp ngậm).
+
+### Y006. Bé bú bao lâu một lần, dấu hiệu đói và dấu hiệu đã no
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–179 (g01–g07)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video về trẻ sơ sinh bao lâu cho bú một lần (80 nghìn lượt xem), làm sao biết con đã no (2 video), bé khóc đòi sữa, khi bé đói khóc thì làm gì.
+- Ý chính: số cữ bú mỗi ngày theo tuổi, cho bú theo nhu cầu, dấu hiệu đói sớm (khóc là dấu hiệu muộn), dấu hiệu bé đã no và bú đủ (số tã ướt, tăng cân).
+- Ghi chú: phần "bú đủ" trùng với Y002; khi gom chủ đề có thể tách thành bài riêng hoặc gộp.
+
+### Y007. Vỗ ợ hơi cho bé: khi nào, tư thế nào, khi bé đang ngủ, trẻ sinh non
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–179 (g01–g07)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), chủ đề kênh làm nhiều nhất, khoảng 12 video: các tư thế vỗ ợ, vỗ ợ khi bé ngủ, cho trẻ sinh non, cho trẻ trào ngược, có cần vỗ ợ giữa cữ bú không.
+- Ý chính: vì sao bé cần ợ hơi, vỗ lúc nào (giữa và sau cữ bú), 2–3 tư thế an toàn, làm gì khi bé ngủ gật lúc bú, bé không ợ thì sao.
+- Ghi chú: phần trẻ sinh non cần nguồn riêng hoặc bỏ nếu không có.
+
+### Y008. Đầy hơi và trớ, trào ngược: khi nào bình thường, khi nào phải đi khám
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `suc-khoe`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video về bé đầy hơi, trẻ đầy hơi về đêm (93 nghìn lượt xem), vỗ ợ cho trẻ trào ngược.
+- Ý chính: trớ sữa thường gặp và tự hết, cách giảm đầy hơi và trớ, các dấu hiệu cần đi khám (nôn vọt, nôn ra máu hoặc dịch xanh, không tăng cân, quấy khóc dữ dội).
+- Ghi chú: cần ít nhất một ý `warning`. Kênh gắn đầy hơi với cách bế "máy bay", xem Y017.
+
+### Y009. Bé lẫn ngày đêm, quấy đêm: giấc ngủ của trẻ sơ sinh
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–89 (g01–g05)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), nhóm video được xem nhiều nhất sau video ghim: phân biệt ngày đêm cho bé (1,4 triệu), trẻ sơ sinh quậy đêm (459 nghìn), mẹo cho bé "ngủ ngày cày đêm" (283 nghìn), có nên để bé ngủ nhiều ban ngày, bé bú xong là ngủ.
+- Ý chính: trẻ sơ sinh ngủ bao nhiêu và chưa phân biệt ngày đêm là bình thường; những việc giúp bé dần quen (ánh sáng, tiếng động ban ngày, đêm tối và yên); bé ngủ gật lúc bú thì làm gì.
+- Ghi chú: nên viết cùng lúc với Y020 (ngủ an toàn) để hai bài trỏ sang nhau.
+
+### Y010. Bé khóc mãi không nín: nguyên nhân thường gặp, cách dỗ, khi nào đi khám
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–119 (g01–g06)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video về bé khóc không nín thì làm sao (130 nghìn lượt xem), xử lý khi bé la khóc.
+- Ý chính: các lý do bé khóc (đói, tã, đầy hơi, mệt), cách dỗ, khóc dạ đề, khi nào khóc là dấu hiệu bệnh, và việc bố mẹ cần nghỉ khi quá căng thẳng (không bao giờ lắc bé).
+- Ghi chú: cần một ý `warning` về hội chứng lắc trẻ và một ý về dấu hiệu phải đi khám.
+
+### Y011. Vàng da sơ sinh: theo dõi ở nhà và dấu hiệu phải đi khám ngay
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–27 (g01–g03)
+- Nhóm: `suc-khoe`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video bé vàng da thì làm thế nào (47 nghìn lượt xem). Không rõ video khuyên gì vì nội dung nằm ở lời nói.
+- Ý chính: vàng da sinh lý khác vàng da bệnh lý, cách nhìn mức vàng ở nhà, các dấu hiệu phải đưa bé đi khám ngay (vàng sớm trong 24 giờ đầu, vàng lan xuống tay chân, bé li bì, bú kém, phân bạc màu).
+- Ghi chú: chủ đề an toàn sức khỏe, nhiều lời khuyên dân gian (như phơi nắng) cần kiểm tra lại với nguồn chính thống. Cần `warning`.
+
+### Y012. Hăm tã và vệ sinh vùng tã (cả cách vệ sinh cho bé gái)
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–729 (g01–g11)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video nguyên nhân khiến trẻ bị hăm (202 nghìn lượt xem), cách vệ sinh cho bé gái (43 nghìn), và vài video giới thiệu kem, dung dịch vệ sinh.
+- Ý chính: vì sao bé hăm, thay tã và làm sạch đúng cách (bé gái lau từ trước ra sau), để da khô thoáng, khi nào cần khám (hăm nặng, mụn mủ, nấm).
+- Ghi chú: không nhắc tên sản phẩm nào kênh giới thiệu.
+
+### Y013. Cho bé bú bình đúng cách để bớt sặc và nuốt hơi
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), khoảng 6 video về bú bình sai khớp, sai tư thế khiến bé sặc và đầy hơi (115 nghìn lượt xem video nhiều nhất).
+- Ý chính: tư thế bế khi cho bú bình, giữ bình nghiêng để sữa đầy núm, cho bú theo nhịp của bé, không chống bình để bé tự bú.
+- Ghi chú: áp dụng cho cả sữa mẹ vắt ra và sữa công thức.
+
+### Y014. Vắt sữa, hút sữa và cho bé dùng sữa non
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video về vắt sữa không kiệt dễ mất sữa, sai lầm khi hút sữa (24 nghìn lượt xem), dùng xilanh lấy sữa non cho bé, sữa non những ngày đầu.
+- Ý chính: giá trị của sữa non, cách vắt sữa bằng tay và bằng máy, bao lâu vắt một lần, bảo quản và rã đông sữa.
+- Ghi chú: phần bảo quản sữa cần nguồn rõ (CDC có bảng thời gian).
+
+### Y015. Đầu vú phẳng, tụt, đau hoặc nứt khi cho bú; núm trợ ti có nên dùng không
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–59 (g01–g04)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), khoảng 25 video của kênh là quảng cáo núm trợ ti cho mẹ có đầu vú tụt hoặc bị đau.
+- Ý chính: đầu vú phẳng hoặc tụt vẫn cho bú được, cách xử lý đau và nứt đầu vú, núm trợ ti là gì và chỉ nên dùng khi có người tư vấn sữa mẹ hướng dẫn.
+- Ghi chú: kênh bán sản phẩm này nên lời khuyên của kênh không khách quan. Bài chỉ theo nguồn y tế, không nhắc nhãn hàng.
+
+### Y016. Cho bé nằm sấp khi thức (tummy time)
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–179 (g01–g07)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video tập nằm sấp cho con (58 nghìn lượt xem), cách lật bé.
+- Ý chính: nằm sấp khi thức và có người trông giúp bé cứng cổ, bắt đầu từ mấy phút mỗi ngày, tăng dần; luôn đặt bé nằm ngửa khi ngủ.
+- Ghi chú: nhắc rõ điểm khác với Y020: nằm sấp chỉ khi bé thức.
+
+### Y017. Bế bé sơ sinh an toàn, kể cả tư thế bế sấp trên tay khi bé đầy hơi
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–89 (g01–g05)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), các video bế "máy bay" được xem rất nhiều (348 nghìn, 120 nghìn, 46 nghìn lượt xem).
+- Ý chính: đỡ đầu và cổ khi bế, các tư thế bế thường dùng, bế sấp dọc cẳng tay để dỗ bé đầy hơi.
+- Ghi chú: chỉ giữ những tư thế có nguồn y tế mô tả.
+
+### Y018. Mẩn đỏ, nốt trên da trẻ sơ sinh: loại nào tự hết, loại nào cần khám
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–59 (g01–g04)
+- Nhóm: `suc-khoe`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video trẻ bị nổi đỏ (60 nghìn lượt xem).
+- Ý chính: các loại mẩn hay gặp ở trẻ sơ sinh và tự hết (ban đỏ sơ sinh, mụn sữa, rôm), và dấu hiệu cần đi khám (kèm sốt, mụn nước, bé li bì).
+- Ghi chú: cần `warning` cho trường hợp sốt ở trẻ dưới 3 tháng.
+
+### Y019. Phòng lây bệnh cho trẻ sơ sinh: rửa tay, hạn chế người khác hôn bé
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–89 (g01–g05)
+- Nhóm: `suc-khoe`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video khuyên đừng để người khác hôn trẻ.
+- Ý chính: vì sao trẻ sơ sinh dễ nhiễm bệnh, rửa tay trước khi bế, hạn chế hôn mặt bé, tránh người đang ốm, và vì sao tiêm chủng cho người nhà cũng giúp bảo vệ bé.
+- Ghi chú: có thể gộp vào một bài lớn hơn về đón bé về nhà.
+
+### Y020. Ngủ an toàn: tư thế, chỗ ngủ, chăn gối, đồ "chống ngạt"
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `an-toan`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video giới thiệu một loại chăn "chống ngạt".
+- Ý chính: bé luôn nằm ngửa khi ngủ, nằm riêng trên mặt phẳng cứng, không chăn gối, thú bông hay đồ mềm trong chỗ ngủ, ngủ chung phòng nhưng không chung giường.
+- Ghi chú: khuyến cáo chính thống (AAP, NHS) là không để chăn mềm trong chỗ ngủ của bé, kể cả loại quảng cáo là chống ngạt, nên bài cần nói rõ điểm này. Cần `warning`.
+
+### Y021. Những hiểu lầm thường gặp về sữa mẹ
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `dinh-duong`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01), video về "sữa mẹ nóng nên bé không tăng cân" (79 nghìn lượt xem), sinh con đầu không có sữa thì con sau có sữa không.
+- Ý chính: chọn vài hiểu lầm phổ biến ở Việt Nam và nói nguồn chính thống nói gì về từng điều.
+- Ghi chú: chưa rõ kênh ủng hộ hay bác bỏ các hiểu lầm này vì nội dung nằm ở lời nói; bài chỉ dựa vào nguồn y tế.
 
 ## Kênh và nguồn gợi ý đã xem
 
@@ -89,9 +280,16 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Ngày xem: 2026-12-13, Tri gửi.
 - Kênh là gì: người làm dịch vụ tắm bé, thông tắc tia sữa và chăm sóc mẹ sau sinh tại nhà ở TP.HCM và Bình Dương.
   Khoảng 53 nghìn người theo dõi. Không phải cơ quan y tế; "chuẩn y khoa" là lời kênh tự giới thiệu.
-- Nhắm tuổi: mẹ mới sinh và bé trong tháng đầu.
-- Đã xem được: tên kênh, phần giới thiệu, số người theo dõi.
-- Chưa xem được: danh sách video. Khi chưa đăng nhập, TikTok báo lỗi ở mục video (thử Mới nhất, Phổ biến, Cũ nhất),
-  và tìm trên web không ra video nào của kênh. Ý ở trên chỉ lấy từ phần giới thiệu.
-- Dùng thế nào: hợp để gợi chủ đề cho nhóm `cham-soc` và `dinh-duong` ở giai đoạn g01–g04.
-  Muốn khai thác sâu hơn thì Tri gửi link từng video (kèm vài dòng nội dung) để ghi thêm ý.
+- Nhắm tuổi: mẹ mới sinh và bé trong 3 tháng đầu.
+- Đã xem được: tên kênh, phần giới thiệu, và tên cùng mô tả của cả 100 video trên kênh (xem lần 2 khi đã đăng nhập).
+  Mô tả của video chỉ là tên video và các thẻ #, không có thêm nội dung.
+- Chưa xem được: lời nói trong video. Video chủ yếu là người hướng dẫn vừa làm vừa nói, ít chữ trên hình,
+  không thấy phụ đề. Khi mở từng video, TikTok bắt làm bài kiểm tra "có phải người thật", nên chỉ lấy ý từ tên video.
+- Khoảng 30 video là quảng cáo sản phẩm (phần lớn là núm trợ ti, ngoài ra có kem chống hăm, dung dịch vệ sinh,
+  chăn "chống ngạt"), nhiều video là trả lời bình luận của khách. Các video này không lấy ý, trừ chủ đề chung (Y015, Y020).
+- Video có tên chưa đủ để đoán ý chính, phải nghe mới biết: "muốn con thông minh" (406 nghìn lượt xem),
+  "sai lầm của rất nhiều ba mẹ", "yêu em theo cách mềm mại" (133 nghìn), "cả nhà cổ vũ cô",
+  "đã buồn ngủ cô cứ bắt tập", "trẻ bú xong chớ…", "mẹ thấy mềm, thấy nhẹ", "ông bố lần đầu đóng bỉm".
+- Dùng thế nào: hợp để biết bố mẹ mới hay lo chuyện gì nhất ở 3 tháng đầu (bú mẹ, vỗ ợ, giấc ngủ, khóc, da).
+  Lượt xem cho thấy chủ đề nào được quan tâm, nhưng nội dung bài vẫn phải lấy từ nguồn y tế.
+  Muốn lấy ý từ một video cụ thể thì Tri xem rồi ghi vài dòng nội dung gửi vào kênh.
