@@ -50,6 +50,13 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 | Y019 | Phòng lây bệnh cho trẻ sơ sinh: rửa tay, hạn chế người khác hôn bé | 0–89 (g01–g05) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
 | Y020 | Ngủ an toàn: tư thế, chỗ ngủ, chăn gối, đồ "chống ngạt" | 0–364 (g01–g09) | an-toan | 1 Ghi nhận | [K01](#k01) |
 | Y021 | Những hiểu lầm thường gặp về sữa mẹ | 0–364 (g01–g09) | dinh-duong | 1 Ghi nhận | [K01](#k01) |
+| Y022 | Quấn khăn cho bé và phản xạ giật mình | 0–89 (g01–g05) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y023 | Vận động sớm: tập ngóc đầu, tập lật, bé hay ưỡn người | 28–364 (g04–g09) | phat-trien | 1 Ghi nhận | [K01](#k01) |
+| Y024 | Giúp bé ngủ ngon, tự ngủ; khi nào bé ngủ xuyên đêm | 0–364 (g01–g09) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y025 | Chăm sóc cuống rốn đến khi rụng | 0–27 (g01–g03) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y026 | Những điều hay làm bố mẹ lo nhưng thường bình thường: nấc cụt, vặn mình, cong chân, chảy nước mắt do tắc tuyến lệ, dính thắng lưỡi; và điều cần tránh như đeo bao tay, cho uống nước sớm | 0–89 (g01–g05) | suc-khoe | 1 Ghi nhận | [K01](#k01) |
+| Y027 | Mát xa cho bé | 0–364 (g01–g09) | cham-soc | 1 Ghi nhận | [K01](#k01) |
+| Y028 | Kích thích giác quan (nhìn, chạm) và chơi với bé trong những tháng đầu | 0–179 (g01–g07) | phat-trien | 1 Ghi nhận | [K01](#k01) |
 
 ## Chi tiết từng ý
 
@@ -272,24 +279,92 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Ý chính: chọn vài hiểu lầm phổ biến ở Việt Nam và nói nguồn chính thống nói gì về từng điều.
 - Ghi chú: chưa rõ kênh ủng hộ hay bác bỏ các hiểu lầm này vì nội dung nằm ở lời nói; bài chỉ dựa vào nguồn y tế.
 
+### Y022. Quấn khăn cho bé và phản xạ giật mình
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–89 (g01–g05)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: 4 bài về quấn khăn, tắm bé hạn chế giật mình.
+- Ý chính: Cách quấn đúng (hông bé vẫn co duỗi được), ngừng quấn khi bé bắt đầu biết lật, không quấn khi ngủ chung giường, phản xạ giật mình (Moro) là bình thường.
+- Ghi chú: Cần `warning` về quấn chặt hông và ngừng quấn khi bé biết lật.
+
+### Y023. Vận động sớm: tập ngóc đầu, tập lật, bé hay ưỡn người
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 28–364 (g04–g09)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: khoảng 19 bài (tập ngóc đầu, tập lật, "trẻ hơn 1 tháng tập gì", bé hay ưỡn người).
+- Ý chính: Mốc vận động theo tháng, cách chơi giúp bé khỏe cổ và lưng, dấu hiệu nên đi khám (ví dụ ưỡn người nhiều, cứng người).
+- Ghi chú: Có thể gộp với Y016 (nằm sấp).
+
+### Y024. Giúp bé ngủ ngon, tự ngủ; khi nào bé ngủ xuyên đêm
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: khoảng 12 bài (giúp bé ngủ ngon, làm "ổ" cho bé, rèn tự ngủ, khi nào ngủ xuyên đêm).
+- Ý chính: Giấc ngủ bình thường theo tuổi, nếp ngủ, dấu hiệu buồn ngủ.
+- Ghi chú: Các bài "làm ổ", gối chặn trên TikTok ngược khuyến cáo ngủ an toàn; bài phải dựa vào Y020.
+
+### Y025. Chăm sóc cuống rốn đến khi rụng
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–27 (g01–g03)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: bài "cách bảo quản cuống rốn".
+- Ý chính: Giữ rốn khô sạch, khi nào rốn rụng, dấu hiệu nhiễm trùng rốn phải đi khám.
+- Ghi chú: Cần `warning`.
+
+### Y026. Những điều hay làm bố mẹ lo nhưng thường bình thường: nấc cụt, vặn mình, cong chân, chảy nước mắt do tắc tuyến lệ, dính thắng lưỡi; và điều cần tránh như đeo bao tay, cho uống nước sớm
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–89 (g01–g05)
+- Nhóm: `suc-khoe`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: khoảng 16 bài (nấc cụt, vặn mình, cong chân sinh lý, tắc tuyến lệ, dính thắng lưỡi, "ngộ độc nước", đừng đeo bao tay, vết tiêm lao sưng).
+- Ý chính: Mỗi điều: vì sao xảy ra, có cần làm gì không, khi nào đi khám.
+- Ghi chú: Nên làm thành loạt bài ngắn dạng hỏi đáp.
+
+### Y027. Mát xa cho bé
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–364 (g01–g09)
+- Nhóm: `cham-soc`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: khoảng 10 bài mát xa thư giãn, mát xa khi đầy hơi.
+- Ý chính: Lợi ích, cách làm nhẹ nhàng, lúc nào không nên làm.
+- Ghi chú: Nguồn y tế về mát xa trẻ còn ít; chỉ viết phần có nguồn.
+
+### Y028. Kích thích giác quan (nhìn, chạm) và chơi với bé trong những tháng đầu
+
+- Ngày ghi: 2026-12-13
+- Tuổi: ngày 0–179 (g01–g07)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K01](#k01). Kho TikTok: "muốn con thông minh" (406 nghìn lượt xem), phản xạ thị giác, kích thích xúc giác.
+- Ý chính: Bé nhìn, nghe, cảm nhận ra sao theo tháng; cách nói chuyện, chơi với bé mỗi ngày.
+- Ghi chú: Tránh hứa "thông minh hơn"; dùng mốc phát triển của nguồn y tế.
+
 ## Kênh và nguồn gợi ý đã xem
 
 ### K01
 
 - Kênh: TikTok "Duyên tắm bé _kích sữa", https://www.tiktok.com/@userx54695c58d
 - Ngày xem: 2026-12-13, Tri gửi.
+- **Kho học liệu:** [nguon/tiktok-duyen-tam-be](../nguon/tiktok-duyen-tam-be/README.md) ghi đủ 551 bài của kênh
+  (link, mô tả nguyên văn, ngày đăng, lượt xem, nhãn nhóm, nhãn `me`, tuổi, loại bài, mã ý tưởng).
 - Kênh là gì: người làm dịch vụ tắm bé, thông tắc tia sữa và chăm sóc mẹ sau sinh tại nhà ở TP.HCM và Bình Dương.
   Khoảng 53 nghìn người theo dõi. Không phải cơ quan y tế; "chuẩn y khoa" là lời kênh tự giới thiệu.
-- Nhắm tuổi: mẹ mới sinh và bé trong 3 tháng đầu.
-- Đã xem được: tên kênh, phần giới thiệu, và tên cùng mô tả của cả 100 video trên kênh (xem lần 2 khi đã đăng nhập).
-  Mô tả của video chỉ là tên video và các thẻ #, không có thêm nội dung.
-- Chưa xem được: lời nói trong video. Video chủ yếu là người hướng dẫn vừa làm vừa nói, ít chữ trên hình,
-  không thấy phụ đề. Khi mở từng video, TikTok bắt làm bài kiểm tra "có phải người thật", nên chỉ lấy ý từ tên video.
-- Khoảng 30 video là quảng cáo sản phẩm (phần lớn là núm trợ ti, ngoài ra có kem chống hăm, dung dịch vệ sinh,
-  chăn "chống ngạt"), nhiều video là trả lời bình luận của khách. Các video này không lấy ý, trừ chủ đề chung (Y015, Y020).
-- Video có tên chưa đủ để đoán ý chính, phải nghe mới biết: "muốn con thông minh" (406 nghìn lượt xem),
-  "sai lầm của rất nhiều ba mẹ", "yêu em theo cách mềm mại" (133 nghìn), "cả nhà cổ vũ cô",
-  "đã buồn ngủ cô cứ bắt tập", "trẻ bú xong chớ…", "mẹ thấy mềm, thấy nhẹ", "ông bố lần đầu đóng bỉm".
-- Dùng thế nào: hợp để biết bố mẹ mới hay lo chuyện gì nhất ở 3 tháng đầu (bú mẹ, vỗ ợ, giấc ngủ, khóc, da).
-  Lượt xem cho thấy chủ đề nào được quan tâm, nhưng nội dung bài vẫn phải lấy từ nguồn y tế.
-  Muốn lấy ý từ một video cụ thể thì Tri xem rồi ghi vài dòng nội dung gửi vào kênh.
+- Nhắm tuổi: mẹ mới sinh và bé trong 3 tháng đầu. Kênh đăng về chăm bé từ khoảng tháng 7/2026; 21 bài cũ hơn là nội dung khác.
+- Đã xem được: tên, mô tả và lượt xem của cả 551 bài trên trang kênh (khi đã đăng nhập).
+  Mô tả thường chỉ là tiêu đề ngắn và thẻ #.
+- Chưa xem được: lời nói và chữ in trên video. Nhiều video có chữ trên hình (xem được ở ảnh đại diện) nhưng chưa đọc.
+  Khi mở từng video, TikTok bắt làm bài kiểm tra "có phải người thật", nên chỉ lấy ý từ mô tả.
+- Khoảng 34 bài giới thiệu sản phẩm (phần lớn núm trợ ti; ngoài ra kem chống hăm, dung dịch vệ sinh, chăn "chống ngạt"),
+  23 bài quảng bá dịch vụ của kênh, khoảng 40 bài trả lời câu hỏi của người xem.
+- Dùng thế nào: biết bố mẹ mới hay lo chuyện gì ở 3 tháng đầu; lượt xem cho thấy chủ đề nào được quan tâm.
+  Nội dung bài vẫn phải lấy từ nguồn y tế. Muốn lấy ý từ một video cụ thể thì Tri xem rồi ghi vài dòng gửi vào kênh.
