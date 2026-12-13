@@ -5,6 +5,12 @@
     "12-36-thang.json",
     "suc-khoe-tiem-chung.json"
   ],
+  "sample_files": [
+    "_mau-0-3-thang.json",
+    "_mau-3-12-thang.json",
+    "_mau-12-36-thang.json",
+    "_mau-nhieu-giai-doan.json"
+  ],
   "stages": [
     { "id": "g01", "from": 0, "to": 6, "name": "Tuần đầu đời" },
     { "id": "g02", "from": 7, "to": 13, "name": "Tuần 2" },
