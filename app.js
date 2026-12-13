@@ -6,7 +6,6 @@
 
   var KEY_BABIES = "cam-nang-be-babies";
   var KEY_CURRENT = "cam-nang-be-current";
-  var KEY_TAB = "cam-nang-be-tab";
   // APP_VERSION: phải giống VERSION trong sw.js và số kiểm tra trong index.html.
   window.CAM_NANG_BE_APP = "v2";
   var THEME_KEY = document.documentElement.getAttribute("data-theme-key") || "cam-nang-be-theme";
@@ -17,7 +16,7 @@
   var $app = document.getElementById("app");
   var S = {
     man: null, articles: [], byId: {}, sample: false, missing: [], errors: [],
-    babies: [], current: null, tab: null, q: "", lastHome: "#/"
+    babies: [], current: null, q: "", lastHome: "#/"
   };
 
   /* ---------- tiện ích ---------- */
@@ -156,55 +155,68 @@
   }
   function babyName(b) { return (b && b.name && b.name.trim()) || "Bé"; }
 
-  /* ---------- định tuyến ---------- */
-  // Địa chỉ: #/<nhóm> (bài hôm nay của nhóm), #/<nhóm>/ngay/N, #/cai-dat, #/ve-nguon, #/bai/<id>.
-  // #/ và #/ngay/N (địa chỉ cũ) mở nhóm đang chọn gần nhất.
-  function isCat(id) {
-    var c = S.man ? S.man.categories : [];
-    for (var i = 0; i < c.length; i++) if (c[i].id === id) return true;
-    return false;
+  /* ---------- tab ---------- */
+  // 5 tab. Các tab nội dung gom nhóm bài (category) khi hiển thị, dữ liệu giữ nguyên 6 nhóm.
+  // Nhóm nào chưa thuộc tab nào vẫn hiện ở Trang chủ.
+  var TABS = [
+    { id: "", name: "Trang chủ", cats: null, icon: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>' },
+    { id: "cham-soc", name: "Chăm sóc", cats: ["cham-soc", "suc-khoe", "an-toan"], icon: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>' },
+    { id: "dinh-duong", name: "Dinh dưỡng", cats: ["dinh-duong"], icon: '<path d="M10 3h4v3h-4zM8.5 6h7l1 3v10a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2V9zM8 12h8"/>' },
+    { id: "giao-duc", name: "Giáo dục", cats: ["phat-trien", "day-con"], icon: '<path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/>' }
+  ];
+  var SETTINGS_ICON = '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>';
+  function tabById(id) {
+    for (var i = 0; i < TABS.length; i++) if (TABS[i].id === id) return TABS[i];
+    return null;
   }
+  function tabOfCat(cat) {
+    for (var i = 1; i < TABS.length; i++) if (TABS[i].cats.indexOf(cat) >= 0) return TABS[i];
+    return TABS[0];
+  }
+  function inTab(tab, a) { return !tab.cats || tab.cats.indexOf(a.category) >= 0; }
+  function tabHash(id, day) {
+    if (!id) return day != null ? "#/ngay/" + day : "#/";
+    return "#/" + id + (day != null ? "/ngay/" + day : "");
+  }
+
+  /* ---------- định tuyến ---------- */
+  // #/ và #/ngay/N: Trang chủ. #/<tab> và #/<tab>/ngay/N: tab Chăm sóc, Dinh dưỡng, Giáo dục.
+  // #/cai-dat: Cài đặt. #/bai/<id>: một bài. #/ve-nguon: trang Về nguồn.
   function parseRoute() {
     var h = location.hash || "#/";
     var m;
     if ((m = /^#\/bai\/(.+)$/.exec(h))) return { name: "bai", id: decodeURIComponent(m[1]) };
     if (h === "#/ve-nguon") return { name: "nguon" };
     if (h === "#/cai-dat") return { name: "caidat" };
-    if ((m = /^#\/([a-z-]+?)(?:\/ngay\/(\d{1,4}))?$/.exec(h)) && isCat(m[1]))
-      return { name: "home", cat: m[1], day: m[2] != null ? clamp(+m[2], 0, MAX_DAY) : null };
-    if ((m = /^#\/ngay\/(\d{1,4})$/.exec(h))) return { name: "home", cat: S.tab, day: clamp(+m[1], 0, MAX_DAY) };
-    return { name: "home", cat: S.tab, day: null };
+    if ((m = /^#\/ngay\/(\d{1,4})$/.exec(h))) return { name: "home", tab: "", day: clamp(+m[1], 0, MAX_DAY) };
+    if ((m = /^#\/([a-z-]+?)(?:\/ngay\/(\d{1,4}))?$/.exec(h)) && m[1] && tabById(m[1]))
+      return { name: "home", tab: m[1], day: m[2] != null ? clamp(+m[2], 0, MAX_DAY) : null };
+    return { name: "home", tab: "", day: null };
   }
-  function homeHash(cat, day) { return "#/" + cat + (day != null ? "/ngay/" + day : ""); }
 
+  function svg(paths) {
+    return '<svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + "</svg>";
+  }
   function renderTabs(r) {
-    var active = r.name === "home" ? r.cat : r.name === "bai" ? (S.byId[r.id] && S.byId[r.id].category) : "cai-dat";
-    var box = document.getElementById("tabs");
-    box.innerHTML = (S.man ? S.man.categories : []).map(function (c) {
-      var on = c.id === active;
-      return '<a class="tab' + (on ? " on" : "") + '" href="' + homeHash(c.id, r.name === "home" ? r.day : null) + '" data-tab="' + esc(c.id) + '"' +
-        (on ? ' aria-current="page"' : "") + ">" + esc(c.name) + "</a>";
-    }).join("");
-    var set = document.querySelector(".tab-set");
-    set.classList.toggle("on", active === "cai-dat");
-    if (active === "cai-dat") set.setAttribute("aria-current", "page"); else set.removeAttribute("aria-current");
-    // Kéo tab đang chọn vào tầm nhìn (thanh tab cuộn ngang trên điện thoại), không cuộn cả trang.
-    var cur = box.querySelector(".tab.on");
-    if (cur) {
-      var left = cur.offsetLeft - box.offsetLeft, right = left + cur.offsetWidth;
-      if (left < box.scrollLeft) box.scrollLeft = left - 16;
-      else if (right > box.scrollLeft + box.clientWidth) box.scrollLeft = right - box.clientWidth + 16;
+    var active = r.name === "home" ? r.tab : r.name === "bai" ? (S.byId[r.id] ? tabOfCat(S.byId[r.id].category).id : "") : "cai-dat";
+    var keepDay = r.name === "home" ? r.day : null;
+    function link(id, href, name, icon) {
+      var on = id === active;
+      return '<a class="tab' + (on ? " on" : "") + '" href="' + href + '" data-tab="' + (id || "trang-chu") + '"' +
+        (on ? ' aria-current="page"' : "") + ">" + svg(icon) + "<span>" + esc(name) + "</span></a>";
     }
+    document.getElementById("tabs").innerHTML = TABS.map(function (t) {
+      return link(t.id, tabHash(t.id, keepDay), t.name, t.icon);
+    }).join("") + link("cai-dat", "#/cai-dat", "Cài đặt", SETTINGS_ICON);
   }
 
   function render(isNav) {
     var r = parseRoute();
-    if (r.name === "home" && r.cat !== S.tab) { S.tab = r.cat; store(KEY_TAB, S.tab); }
     renderTabs(r);
     if (r.name === "bai") renderArticle(r.id);
     else if (r.name === "nguon") renderAbout();
     else if (r.name === "caidat") renderSettings();
-    else { S.lastHome = homeHash(r.cat, r.day); renderHome(r.cat, r.day); }
+    else { S.lastHome = tabHash(r.tab, r.day); renderHome(tabById(r.tab), r.day); }
     if (isNav) { window.scrollTo(0, 0); try { $app.focus({ preventScroll: true }); } catch (e) { $app.focus(); } }
   }
 
@@ -217,9 +229,9 @@
     return h;
   }
 
-  function renderWelcome(cat) {
+  function renderWelcome(tab) {
     var stages = (S.man ? S.man.stages : []).map(function (s) {
-      return '<a class="chip" href="' + homeHash(cat, s.from) + '">' + esc(s.name) + "</a>";
+      return '<a class="chip" href="' + tabHash(tab.id, s.from) + '">' + esc(s.name) + "</a>";
     }).join("");
     $app.innerHTML =
       '<div class="stack">' + notices() +
@@ -229,13 +241,13 @@
       '<p class="muted">Nhập ngày sinh để xem các bài hợp với ngày tuổi của bé. Ngày sinh chỉ lưu trên máy này.</p>' +
       '<button class="btn btn-primary" type="button" data-act="add-baby">Thêm bé</button>' +
       "</div>" +
-      '<h2 class="sec-h">Hoặc xem ' + esc(catName(cat)) + " theo giai đoạn</h2><div class=\"stages\">" + stages + "</div>" +
+      '<h2 class="sec-h">Hoặc xem ' + (tab.cats ? "mục " + esc(tab.name) + " " : "") + "theo giai đoạn</h2><div class=\"stages\">" + stages + "</div>" +
       "</div>";
   }
 
-  function renderHome(cat, explicitDay) {
+  function renderHome(tab, explicitDay) {
     var baby = currentBaby();
-    if (!baby && explicitDay == null) return renderWelcome(cat);
+    if (!baby && explicitDay == null) return renderWelcome(tab);
     var todayAge = baby ? ageDays(baby.dob) : null;
     var day = explicitDay != null ? explicitDay : clamp(todayAge, 0, MAX_DAY);
     var inRange = baby && todayAge >= 0 && todayAge <= MAX_DAY;
@@ -259,6 +271,7 @@
     var extra = "";
     if (baby && todayAge < 0) extra = '<span class="viewing">Ngày sinh sau hôm nay, đang xem từ ngày 0.</span>';
     else if (baby && todayAge > MAX_DAY) extra = '<span class="viewing">' + esc(babyName(baby)) + " đã hơn 3 tuổi (" + todayAge + " ngày). Cẩm nang chỉ có đến 3 tuổi.</span>";
+    var where = tab.cats ? "trong " + tab.name : "mọi bài";
 
     $app.innerHTML =
       '<div class="stack">' +
@@ -274,52 +287,77 @@
       (inRange && !isToday ? '<button class="tbtn" type="button" data-act="today">Về hôm nay</button>' : "") +
       "</div></div></section>" +
       notices() +
-      '<div class="search"><label class="sr-only" for="q">Tìm bài trong nhóm ' + esc(catName(cat)) + "</label>" +
-      '<input id="q" type="search" placeholder="Tìm trong ' + esc(catName(cat)) + '" autocomplete="off" value="' + esc(S.q) + '">' +
+      '<div class="search"><label class="sr-only" for="q">Tìm ' + esc(where) + "</label>" +
+      '<input id="q" type="search" placeholder="Tìm ' + esc(where) + '" autocomplete="off" value="' + esc(S.q) + '">' +
       '<button class="clear" type="button" data-act="clear-q" aria-label="Xoá tìm kiếm"' + (S.q ? "" : " hidden") + ">×</button></div>" +
       '<div id="listArea" class="stack" style="width:100%"></div>' +
       "</div>";
-    renderList(cat, day);
+    renderList(tab, day);
   }
 
-  function renderList(cat, day) {
+  var HOME_PER_TAB = 3, HOME_UPCOMING = 6;
+  function byLen(a, b) { return (a.day_to - a.day_from) - (b.day_to - b.day_from) || a.title.localeCompare(b.title, "vi"); }
+  function arts(list, whenFn) {
+    return '<div class="arts">' + list.map(function (a) { return card(a, whenFn ? whenFn(a) : null); }).join("") + "</div>";
+  }
+
+  function renderList(tab, day) {
     var area = document.getElementById("listArea");
     if (!area) return;
     var words = fold(S.q).split(/\s+/).filter(Boolean);
     function dist(a) { return day < a.day_from ? a.day_from - day : day > a.day_to ? day - a.day_to : 0; }
-    var pool, h = "";
+    function range(a) { return rangeText(a.day_from, a.day_to); }
+    var h = "";
+
     if (words.length) {
       var hits = S.articles.filter(function (a) { return words.every(function (w) { return a._text.indexOf(w) >= 0; }); });
-      pool = hits.filter(function (a) { return a.category === cat; });
+      var pool = hits.filter(function (a) { return inTab(tab, a); });
       pool.sort(function (a, b) { return dist(a) - dist(b) || a.title.localeCompare(b.title, "vi"); });
-      // Bài khớp ở nhóm khác: gợi ý chuyển tab (giữ nguyên từ đang tìm).
-      var other = {};
-      hits.forEach(function (a) { if (a.category !== cat) other[a.category] = (other[a.category] || 0) + 1; });
-      var links = (S.man ? S.man.categories : []).filter(function (c) { return other[c.id]; }).map(function (c) {
-        return '<a class="chip" href="' + homeHash(c.id, parseRoute().day) + '">' + esc(c.name) + ' <span class="n">' + other[c.id] + "</span></a>";
+      // Ở tab nội dung: bài khớp ở tab khác thì gợi ý chuyển tab (giữ nguyên từ đang tìm).
+      var links = !tab.cats ? "" : TABS.filter(function (t) { return t.cats && t !== tab; }).map(function (t) {
+        var n = hits.filter(function (a) { return inTab(t, a); }).length;
+        return n ? '<a class="chip" href="' + tabHash(t.id, parseRoute().day) + '">' + esc(t.name) + ' <span class="n">' + n + "</span></a>" : "";
       }).join("");
       h += '<div class="sec-h"><h2>Kết quả tìm “' + esc(S.q.trim()) + '”</h2><span class="note">' + pool.length + " bài</span></div>" +
-        (pool.length ? '<div class="arts">' + pool.map(function (a) { return card(a, rangeText(a.day_from, a.day_to)); }).join("") + "</div>"
-          : '<p class="muted">Không thấy bài nào khớp trong nhóm ' + esc(catName(cat)) + ".</p>") +
-        (links ? '<div class="stack other-hits" style="width:100%;gap:8px"><span class="note">Cũng có ở nhóm khác:</span><div class="chips">' + links + "</div></div>" : "");
+        (pool.length ? arts(pool, range) : '<p class="muted">Không thấy bài nào khớp' + (tab.cats ? " trong " + esc(tab.name) : "") + ".</p>") +
+        (links ? '<div class="stack other-hits" style="width:100%;gap:8px"><span class="note">Cũng có ở tab khác:</span><div class="chips">' + links + "</div></div>" : "");
       area.innerHTML = h;
       return;
     }
 
-    pool = S.articles.filter(function (a) { return a.category === cat && a.day_from <= day && day <= a.day_to; });
-    pool.sort(function (a, b) { return (a.day_to - a.day_from) - (b.day_to - b.day_from) || a.title.localeCompare(b.title, "vi"); });
-    h += '<div class="sec-h"><h2>' + esc(catName(cat)) + " · ngày " + day + '</h2><span class="note">' + pool.length + " bài</span></div>" +
-      (pool.length ? '<div class="arts">' + pool.map(function (a) { return card(a, null); }).join("") + "</div>"
-        : '<p class="muted">Chưa có bài ' + esc(catName(cat).toLowerCase()) + " cho ngày này.</p>");
+    var today = S.articles.filter(function (a) { return inTab(tab, a) && a.day_from <= day && day <= a.day_to; });
+    if (!tab.cats) {
+      // Trang chủ: mỗi tab nội dung vài bài cho ngày này, kèm link xem hết trong tab đó.
+      TABS.forEach(function (t) {
+        if (!t.cats) return;
+        var list = today.filter(function (a) { return inTab(t, a); }).sort(byLen);
+        h += '<section class="home-sec stack" style="width:100%"><div class="sec-h"><h2>' + esc(t.name) + "</h2>" +
+          '<a class="linkbtn" href="' + tabHash(t.id, parseRoute().day) + '">' + (list.length ? "Xem cả " + list.length + " bài ›" : "Mở ›") + "</a></div>" +
+          (list.length ? arts(list.slice(0, HOME_PER_TAB)) : '<p class="muted">Chưa có bài cho ngày này.</p>') + "</section>";
+      });
+      var rest = today.filter(function (a) { return tabOfCat(a.category) === TABS[0]; }).sort(byLen);
+      if (rest.length) h += '<section class="home-sec stack" style="width:100%"><div class="sec-h"><h2>Bài khác</h2></div>' + arts(rest) + "</section>";
+    } else if (tab.cats.length > 1) {
+      // Tab gom nhiều nhóm: chia theo nhóm, có tiêu đề nhỏ.
+      h += '<div class="sec-h"><h2>' + esc(tab.name) + " · ngày " + day + '</h2><span class="note">' + today.length + " bài</span></div>";
+      tab.cats.forEach(function (c) {
+        var list = today.filter(function (a) { return a.category === c; }).sort(byLen);
+        if (list.length) h += '<h3 class="sub-h">' + esc(catName(c)) + ' <span class="note">' + list.length + "</span></h3>" + arts(list);
+      });
+      if (!today.length) h += '<p class="muted">Chưa có bài ' + esc(tab.name.toLowerCase()) + " cho ngày này.</p>";
+    } else {
+      today.sort(byLen);
+      h += '<div class="sec-h"><h2>' + esc(tab.name) + " · ngày " + day + '</h2><span class="note">' + today.length + " bài</span></div>" +
+        (today.length ? arts(today) : '<p class="muted">Chưa có bài ' + esc(tab.name.toLowerCase()) + " cho ngày này.</p>");
+    }
 
     var up = S.articles.filter(function (a) {
-      return a.category === cat && a.day_from > day && a.day_from <= day + UPCOMING_DAYS;
+      return inTab(tab, a) && a.day_from > day && a.day_from <= day + UPCOMING_DAYS;
     }).sort(function (a, b) { return a.day_from - b.day_from || a.title.localeCompare(b.title, "vi"); });
+    if (!tab.cats) up = up.slice(0, HOME_UPCOMING);
     if (up.length) {
       h += '<section class="upcoming stack" style="width:100%"><div class="sec-h"><h2>Sắp tới</h2><span class="note">' + UPCOMING_DAYS / 7 + " tuần tới</span></div>" +
-        '<div class="arts">' + up.map(function (a) {
-          return card(a, "Từ ngày " + a.day_from + " (còn " + (a.day_from - day) + " ngày)");
-        }).join("") + "</div></section>";
+        arts(up, function (a) { return "Từ ngày " + a.day_from + " (còn " + (a.day_from - day) + " ngày)"; }) + "</section>";
     }
     area.innerHTML = h;
   }
@@ -413,7 +451,7 @@
   /* ---------- trang Về nguồn ---------- */
   function renderAbout() {
     var stages = (S.man ? S.man.stages : []).map(function (s) {
-      return '<a class="chip" href="' + homeHash(S.tab, s.from) + '">' + esc(s.name) + ' <span class="n">' + s.from + "–" + s.to + "</span></a>";
+      return '<a class="chip" href="' + tabHash("", s.from) + '">' + esc(s.name) + ' <span class="n">' + s.from + "–" + s.to + "</span></a>";
     }).join("");
     $app.innerHTML =
       '<div class="prose">' +
@@ -537,7 +575,7 @@
   function afterBabyChange() {
     var r = parseRoute();
     if (r.name === "caidat") return render(false);
-    var h = homeHash(S.tab, null);
+    var h = tabHash(r.name === "home" ? r.tab : "", null);
     if (location.hash !== h) location.hash = h; else render(false);
   }
   function currentBabyById(id) { for (var i = 0; i < S.babies.length; i++) if (S.babies[i].id === id) return S.babies[i]; return null; }
@@ -558,9 +596,9 @@
     else if (act === "week") {
       var baby = currentBaby();
       var base = r.day != null ? r.day : (baby ? clamp(ageDays(baby.dob), 0, MAX_DAY) : 0);
-      location.hash = homeHash(S.tab, clamp(base + +t.getAttribute("data-d"), 0, MAX_DAY));
-    } else if (act === "today") location.hash = homeHash(S.tab, null);
-    else if (act === "clear-q") { S.q = ""; var q = document.getElementById("q"); q.value = ""; t.hidden = true; q.focus(); renderList(S.tab, currentDay()); }
+      location.hash = tabHash(r.tab, clamp(base + +t.getAttribute("data-d"), 0, MAX_DAY));
+    } else if (act === "today") location.hash = tabHash(r.tab, null);
+    else if (act === "clear-q") { S.q = ""; var q = document.getElementById("q"); q.value = ""; t.hidden = true; q.focus(); renderList(curTab(), currentDay()); }
     else if (act === "pick-baby") { S.current = t.getAttribute("data-id"); saveBabies(); render(false); }
     else if (act === "edit-baby-id") openModal(t.getAttribute("data-id"));
     else if (act === "theme") { setTheme(t.getAttribute("data-theme")); render(false); }
@@ -579,7 +617,7 @@
     S.q = e.target.value;
     var clr = $app.querySelector("[data-act=clear-q]");
     if (clr) clr.hidden = !S.q;
-    renderList(S.tab, currentDay());
+    renderList(curTab(), currentDay());
   });
   $app.addEventListener("change", function (e) {
     if (e.target.id !== "babySel") return;
@@ -587,6 +625,7 @@
     saveBabies();
     afterBabyChange();
   });
+  function curTab() { var r = parseRoute(); return tabById(r.name === "home" ? r.tab : "") || TABS[0]; }
   function currentDay() {
     var r = parseRoute(), b = currentBaby();
     return r.day != null ? r.day : (b ? clamp(ageDays(b.dob), 0, MAX_DAY) : 0);
@@ -603,11 +642,7 @@
   /* ---------- khởi động ---------- */
   window.addEventListener("hashchange", function () { render(true); });
   loadBabies();
-  loadContent().then(function () {
-    var saved = load(KEY_TAB);
-    S.tab = isCat(saved) ? saved : (S.man.categories && S.man.categories[0] ? S.man.categories[0].id : "cham-soc");
-    render(false);
-  }, function (err) {
+  loadContent().then(function () { render(false); }, function (err) {
     var fileHint = location.protocol === "file:" ? " Hãy mở app qua một máy chủ web (ví dụ <code>npx http-server</code>) vì trình duyệt không cho đọc file khi mở thẳng index.html." : "";
     $app.innerHTML = '<div class="banner no"><b>Không tải được dữ liệu</b>' + esc(err.message) + "." + fileHint + "</div>";
   });

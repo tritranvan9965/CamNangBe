@@ -36,8 +36,10 @@ quá giờ) và mở được. Nhiều trang như WHO, CDC hay chặn máy tự 
 ## Cấu trúc
 
 - `index.html`, `app.css`, `design-1.css`, `app.js`: giao diện và logic, không cần bước build.
-  Giao diện chia tab theo 6 nhóm bài (Chăm sóc, Dinh dưỡng, Phát triển, Dạy con, Sức khỏe, An toàn) và tab Cài đặt
-  (quản lý bé, nền sáng/tối, thông tin). Địa chỉ: `#/<nhóm>`, `#/<nhóm>/ngay/N`, `#/cai-dat`, `#/bai/<id>`, `#/ve-nguon`.
+  Giao diện có 5 tab: Trang chủ (bài hôm nay của mọi nhóm, Sắp tới, tìm mọi bài), Chăm sóc (nhóm chăm sóc, sức khỏe, an toàn),
+  Dinh dưỡng, Giáo dục (nhóm phát triển, dạy con) và Cài đặt (quản lý bé, nền sáng/tối, thông tin). Cách gom nhóm vào tab
+  nằm ở mảng `TABS` đầu `app.js`; dữ liệu bài vẫn giữ 6 nhóm như SPEC.
+  Địa chỉ: `#/`, `#/ngay/N`, `#/<tab>`, `#/<tab>/ngay/N`, `#/cai-dat`, `#/bai/<id>`, `#/ve-nguon`.
 - `sw.js`: cho chạy offline. Khung app lấy từ bộ nhớ đệm và tự cập nhật ở lần mở sau; bài lấy từ mạng trước, mất mạng thì dùng bản đã lưu.
   Thêm file vào khung app thì thêm vào danh sách `SHELL` trong `sw.js`.
   Mỗi lần đổi giao diện, tăng `VERSION` trong `sw.js` và sửa số phiên bản trong `app.js` (`CAM_NANG_BE_APP`) và `index.html` cho giống,
