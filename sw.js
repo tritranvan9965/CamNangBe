@@ -1,8 +1,9 @@
 /* Service worker của Cẩm nang bé: cho app chạy offline.
    - Khung app (HTML, CSS, JS, phông, biểu tượng): lấy từ bộ nhớ đệm trước, đồng thời tải bản mới về cho lần sau.
    - Bài (content/*.json): lấy từ mạng trước để luôn mới, mất mạng thì dùng bản đã lưu.
-   Đổi danh sách SHELL hoặc muốn xoá sạch bộ nhớ đệm cũ thì tăng số trong VERSION. */
-const VERSION = "v1";
+   Đổi danh sách SHELL hoặc muốn xoá sạch bộ nhớ đệm cũ thì tăng số trong VERSION.
+   Mỗi lần đổi giao diện (index.html, app.js, CSS): tăng VERSION ở đây và sửa APP_VERSION trong app.js và index.html cho giống. */
+const VERSION = "v2";
 const CACHE = "camnangbe-" + VERSION;
 const SHELL = [
   "./",
@@ -38,7 +39,8 @@ const SHELL = [
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
+    // cache: "reload" để lấy bản mới từ máy chủ, không lấy bản cũ trong bộ nhớ đệm HTTP của trình duyệt.
+    await cache.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })));
     // Lưu sẵn các file bài có trong content/manifest.json; file nào chưa có thì bỏ qua.
     try {
       const res = await fetch("content/manifest.json", { cache: "no-cache" });

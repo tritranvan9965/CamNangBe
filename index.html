@@ -25,15 +25,10 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#/"><span class="dot"></span>Cẩm nang bé</a>
-    <nav class="topnav" aria-label="Menu chính">
-      <a class="tlink" href="#/" data-nav="home">Hôm nay</a>
-      <a class="tlink" href="#/ve-nguon" data-nav="nguon">Về nguồn</a>
-    </nav>
-    <div class="topauth">
-      <button id="themeBtn" class="themebtn" type="button">☾</button>
-      <button id="menuBtn" class="menubtn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
-    </div>
   </div>
+  <nav class="tabbar" aria-label="Mục chính">
+    <div class="tabbar-in" id="tabs"></div>
+  </nav>
 </header>
 
 <main id="app" class="wrap wrap-narrow" tabindex="-1">
@@ -74,5 +69,18 @@
 </div>
 
 <script src="app.js"></script>
+<script>
+/* Lần mở đầu tiên sau khi app cập nhật: service worker cũ có thể đưa app.js cũ không hợp với trang mới.
+   Khi đó nhờ service worker cập nhật rồi tải lại trang một lần. Số "v2" phải giống APP_VERSION trong app.js. */
+(function () {
+  if (window.CAM_NANG_BE_APP === "v2" || !("serviceWorker" in navigator) || !navigator.serviceWorker.controller) return;
+  try { if (sessionStorage.getItem("cam-nang-be-reload") === "v2") return; sessionStorage.setItem("cam-nang-be-reload", "v2"); } catch (e) { return; }
+  var done = false;
+  function again() { if (!done) { done = true; location.reload(); } }
+  navigator.serviceWorker.addEventListener("controllerchange", again);
+  navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update(); }).catch(function () {});
+  setTimeout(again, 5000);
+})();
+</script>
 </body>
 </html>
