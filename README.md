@@ -2,6 +2,7 @@
 
 Web cài được lên điện thoại (PWA): bố mẹ nhập ngày sinh, app hiện các bài hợp với ngày tuổi của bé (0–3 tuổi).
 Mỗi ý trong bài đều có nguồn bấm vào kiểm tra được. Yêu cầu đầy đủ ở [SPEC.md](SPEC.md).
+Ý tưởng cho bài mới và quy trình làm nội dung ở [y-tuong/](y-tuong/README.md).
 
 ## Chạy thử trên máy
 
