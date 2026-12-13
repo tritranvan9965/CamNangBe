@@ -358,7 +358,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 0–1094 (g01–g12)
 - Nhóm: `day-con`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02). Cả kênh là video dài 10 phút đến hơn 1 tiếng cho bé 1–4 tuổi xem; video tập nói nhiều lượt xem nhất (2,2 triệu).
+- Nguồn gợi ý: [K02](#k02). Cả kênh là video dài từ 3 phút đến hơn 1 tiếng cho bé 1–4 tuổi xem; video tập nói nhiều lượt xem nhất (2,2 triệu).
 - Ý chính: Bố mẹ hay mở video "học vui" cho con. Bài cần nói rõ khuyến nghị về thời gian xem màn hình theo tuổi,
   và nếu cho xem thì xem cùng con, trò chuyện về điều đang xem.
 - Ghi chú: Dùng khuyến nghị của WHO và AAP về thời gian màn hình cho trẻ dưới 5 tuổi; mở đọc nguồn trước khi viết.
