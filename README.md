@@ -36,8 +36,12 @@ quá giờ) và mở được. Nhiều trang như WHO, CDC hay chặn máy tự 
 ## Cấu trúc
 
 - `index.html`, `app.css`, `design-1.css`, `app.js`: giao diện và logic, không cần bước build.
+  Giao diện chia tab theo 6 nhóm bài (Chăm sóc, Dinh dưỡng, Phát triển, Dạy con, Sức khỏe, An toàn) và tab Cài đặt
+  (quản lý bé, nền sáng/tối, thông tin). Địa chỉ: `#/<nhóm>`, `#/<nhóm>/ngay/N`, `#/cai-dat`, `#/bai/<id>`, `#/ve-nguon`.
 - `sw.js`: cho chạy offline. Khung app lấy từ bộ nhớ đệm và tự cập nhật ở lần mở sau; bài lấy từ mạng trước, mất mạng thì dùng bản đã lưu.
   Thêm file vào khung app thì thêm vào danh sách `SHELL` trong `sw.js`.
+  Mỗi lần đổi giao diện, tăng `VERSION` trong `sw.js` và sửa số phiên bản trong `app.js` (`CAM_NANG_BE_APP`) và `index.html` cho giống,
+  để máy đã cài app nhận bản mới.
 - `manifest.webmanifest`, `icons/`: thông tin để cài lên màn hình điện thoại.
 - `content/manifest.json`: danh sách file bài (`files`), file bài mẫu (`sample_files`), giai đoạn và nhóm bài.
 - `phong/`: phông Be Vietnam Pro (chữ) và Inter (chữ số) lưu trong repo để chạy offline. Cả hai dùng giấy phép

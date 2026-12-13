@@ -16,6 +16,36 @@ button,input,select,textarea{font-family:var(--phong)}
 .hide{display:none!important}
 [hidden]{display:none!important}
 
+/* thanh tab nhóm chức năng: dưới thanh tên app, dính trên cùng khi cuộn.
+   Các nhóm cuộn ngang trên điện thoại; tab Cài đặt luôn nằm bên phải. */
+.tabbar{border-top:1px solid var(--line);background:var(--surface)}
+.tabbar-in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:stretch;padding:0 max(8px,env(safe-area-inset-left,0px))}
+.tabs-scroll{flex:1;min-width:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 24px),transparent)}
+.tabs-scroll::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 12px;white-space:nowrap;
+  font-size:.94rem;font-weight:700;color:var(--muted);text-decoration:none;box-shadow:inset 0 -3px 0 transparent;
+  transition:color var(--t),box-shadow var(--t),background var(--t)}
+.tab:hover{color:var(--navy-ink);background:var(--navy-soft)}
+.tab.on{color:var(--ink);box-shadow:inset 0 -3px 0 var(--navy)}
+.tab:focus-visible{outline-offset:-2px}
+.tab-set{border-left:1px solid var(--line);margin-left:4px}
+.tab-set .ico{font-size:1.05rem;line-height:1}
+.topbar-inner{padding-top:8px;padding-bottom:8px}
+
+/* tab Cài đặt */
+.settings h1{font-size:clamp(1.6rem,1.2rem + 1.8vw,2.1rem)}
+.set-sec{width:100%;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.set-sec h2{font-size:1.15rem}
+.set-sec p{margin:0}
+.set-babies{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;width:100%}
+.set-baby{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;justify-content:space-between;padding:12px 14px;
+  border:1px solid var(--line);border-radius:var(--r-box);background:var(--paper)}
+.set-baby.on{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy-border)}
+.set-baby .body{display:flex;flex-direction:column;gap:2px;min-width:0}
+.set-baby .body span{color:var(--muted);font-size:.9rem}
+.set-baby .acts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+
 /* chân trang */
 .foot{border-top:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:.86rem}
 .foot-in{max-width:var(--maxw);margin:0 auto;padding:16px max(16px,env(safe-area-inset-left,0px)) calc(16px + env(safe-area-inset-bottom,0px))}
