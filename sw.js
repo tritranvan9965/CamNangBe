@@ -3,7 +3,7 @@
    - Bài (content/*.json): lấy từ mạng trước để luôn mới, mất mạng thì dùng bản đã lưu.
    Đổi danh sách SHELL hoặc muốn xoá sạch bộ nhớ đệm cũ thì tăng số trong VERSION.
    Mỗi lần đổi giao diện (index.html, app.js, CSS): tăng VERSION ở đây và sửa APP_VERSION trong app.js và index.html cho giống. */
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "camnangbe-" + VERSION;
 const SHELL = [
   "./",
@@ -13,6 +13,8 @@ const SHELL = [
   "app.js",
   "manifest.webmanifest",
   "content/manifest.json",
+  "content/khung.json",
+  "content/hoc-lieu.json",
   "phong/be-vietnam-pro.css",
   "phong/inter.woff2",
   "phong/be-vietnam-pro/be-vietnam-pro-400-latin-ext.woff2",

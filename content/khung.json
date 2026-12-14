@@ -1,0 +1,2261 @@
+{
+ "note": "Khung bài do Claude dựng (tên bài, câu hỏi, bố cục, lộ trình) và học liệu gắn vào từng mục. Sửa tay được. Kiểm tra bằng: node tools/validate-khung.mjs",
+ "status": "draft",
+ "updated": "2026-12-14",
+ "tabs": [
+  {
+   "tab": "cham-soc",
+   "modules": [
+    {
+     "id": "cs-1",
+     "title": "Những ngày đầu ở nhà",
+     "intro": "Việc chăm bé hằng ngày trong những tuần đầu: tắm, rốn, tã, bế, quấn, mặc.",
+     "lessons": [
+      {
+       "id": "cs-tam-be",
+       "title": "Tắm và gội đầu cho bé",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 89,
+       "ask": "Chuẩn bị gì, tắm theo thứ tự nào, lúc nào không nên tắm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Chuẩn bị trước khi tắm",
+         "items": [
+          "tt:7696667495981174036"
+         ]
+        },
+        {
+         "title": "Các bước tắm và gội đầu",
+         "items": [
+          "tt:7705578736527232276",
+          "tt:7689972577523076372",
+          "tt:7689972504999349505",
+          "tt:7689613899649387796",
+          "tt:7687026002870193429",
+          "tt:7684785740349394197",
+          "tt:7684055870413704469",
+          "tt:7675885077850606869",
+          "tt:7668927967912791317",
+          "tt:7666842512149024021"
+         ]
+        },
+        {
+         "title": "Khi nào không nên tắm, tắm sao cho bé đỡ sợ",
+         "items": [
+          "tt:7678849373706407189",
+          "tt:7673775681020431637",
+          "tt:7670378770024516885",
+          "tt:7669937017261755668"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-cuong-ron",
+       "title": "Chăm sóc cuống rốn",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 27,
+       "ask": "Giữ rốn sạch khô thế nào, khi nào rốn rụng, dấu hiệu nào phải đi khám?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Giữ rốn sạch và khô",
+         "items": [
+          "tt:7674037293337955605"
+         ]
+        },
+        {
+         "title": "Dấu hiệu rốn bất thường cần đi khám",
+         "items": []
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-ta-ham",
+       "title": "Thay tã, vệ sinh vùng kín và phòng hăm",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 729,
+       "ask": "Thay tã thế nào cho đúng, vệ sinh bé gái và bé trai ra sao, vì sao bé bị hăm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Thay tã đúng cách",
+         "items": [
+          "tt:7718575047106972948",
+          "tt:7692952598655159572",
+          "tt:7680427618566458645",
+          "tt:7670763183338048789"
+         ]
+        },
+        {
+         "title": "Vệ sinh vùng kín bé gái, bé trai",
+         "items": [
+          "tt:7715224864503713076"
+         ]
+        },
+        {
+         "title": "Hăm tã: vì sao và cách phòng",
+         "items": [
+          "tt:7714104385755745556",
+          "tt:7673297014632795413"
+         ]
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-12"
+       ]
+      },
+      {
+       "id": "cs-be-be",
+       "title": "Bế bé an toàn",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 89,
+       "ask": "Bế trẻ sơ sinh thế nào cho an toàn và để bé dễ chịu?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bế bé đúng tư thế",
+         "items": [
+          "tt:7691126633146649862",
+          "tt:7688862387188829460",
+          "tt:7684055733016612117",
+          "tt:7667461232902851861"
+         ]
+        },
+        {
+         "title": "Bế sấp trên tay (tư thế “máy bay”)",
+         "items": [
+          "tt:7712655833049419029",
+          "tt:7705578670269697281",
+          "tt:7702236376649043221",
+          "tt:7697777443469348116",
+          "tt:7694808834141080853",
+          "tt:7690348462021397781",
+          "tt:7684785970205461781"
+         ]
+        },
+        {
+         "title": "Bế để trấn an; bế nhiều có sao không",
+         "items": [
+          "tt:7667725343599430933"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-quan-khan",
+       "title": "Quấn khăn và phản xạ giật mình",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 89,
+       "ask": "Có nên quấn khăn cho bé, quấn thế nào, khi nào thôi quấn?",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "AAP: quấn khăn không giúp giảm nguy cơ đột tử khi ngủ; khi bé có dấu hiệu tập lật thì không quấn nữa. Không dùng khăn quấn hay quần áo có gắn vật nặng.",
+         "src": {
+          "publisher": "AAP (HealthyChildren.org)",
+          "title": "Safe Sleep: Back is Best, Avoid Soft Bedding, Inclined Surfaces and Bedsharing (21/6/2022)",
+          "url": "https://www.healthychildren.org/English/news/Pages/safe-sleep-back-is-best-avoid-soft-bedding-inclined-surfaces-and-bedsharing.aspx",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Cách quấn khăn",
+         "items": [
+          "tt:7687380893282880789",
+          "tt:7684417163888692500",
+          "tt:7682940240104901909"
+         ]
+        },
+        {
+         "title": "Khi nào thôi quấn",
+         "items": []
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-nhiet-do",
+       "title": "Mặc cho bé, nhiệt độ phòng, máy lạnh",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Bé cần mặc bao nhiêu lớp, phòng bao nhiêu độ là vừa, dùng máy lạnh ra sao?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Mặc cho bé thế nào là vừa",
+         "items": []
+        },
+        {
+         "title": "Nhiệt độ phòng và máy lạnh",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cs-2",
+     "title": "Ăn xong, ngủ, khóc",
+     "intro": "Những chuyện bố mẹ mới gặp hằng ngày: ợ hơi, đầy hơi, bé khóc, bé lẫn ngày đêm, giấc ngủ.",
+     "lessons": [
+      {
+       "id": "cs-vo-o",
+       "title": "Vỗ ợ hơi cho bé",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Vì sao bé cần ợ hơi, vỗ lúc nào, tư thế nào an toàn?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vì sao và khi nào cần vỗ ợ",
+         "items": [
+          "tt:7714584453770693940",
+          "tt:7696291202206911765"
+         ]
+        },
+        {
+         "title": "Các tư thế vỗ ợ",
+         "items": [
+          "tt:7715965633808157972",
+          "tt:7714851294070033685",
+          "tt:7713363154675207476",
+          "tt:7706318338263108884",
+          "tt:7703725511763119380",
+          "tt:7702983266948697365",
+          "tt:7699633363409325332",
+          "tt:7697777750689565953",
+          "tt:7697035191570730246",
+          "tt:7696669633130286357",
+          "tt:7695550939146571014",
+          "tt:7694065833483504916",
+          "tt:7692570009654037780",
+          "tt:7690713955160902933",
+          "tt:7686639960048340245",
+          "tt:7686271340424301845",
+          "tt:7686271124480478484",
+          "tt:7685904089317838100",
+          "tt:7681829245873868052",
+          "tt:7679758017620970772",
+          "tt:7679225600145411348",
+          "tt:7679225402270829844",
+          "tt:7678130945433586965",
+          "tt:7677373281724321044",
+          "tt:7675509831654018324",
+          "tt:7675195933620997397",
+          "tt:7674768660824591637",
+          "tt:7672540436698877205",
+          "tt:7672177505087884565",
+          "tt:7671803184180022549",
+          "tt:7671802715424541972",
+          "tt:7670697294224084244"
+         ]
+        },
+        {
+         "title": "Vỗ ợ khi bé đang ngủ hoặc bú nằm",
+         "items": [
+          "tt:7714104896697404693",
+          "tt:7713747793856269589",
+          "tt:7704459558919458069",
+          "tt:7693335659565583636",
+          "tt:7691844103167855893",
+          "tt:7691464337365421333",
+          "tt:7687752932376284437",
+          "tt:7683682595049065748",
+          "tt:7676993870546095381",
+          "tt:7673281828211395860"
+         ]
+        },
+        {
+         "title": "Trẻ sinh non, trẻ trào ngược, bé chưa rụng rốn",
+         "items": [
+          "tt:7717081140749815061",
+          "tt:7710770518328184116",
+          "tt:7687752993617333524",
+          "tt:7680704046478462228",
+          "tt:7680436962016234773"
+         ]
+        },
+        {
+         "title": "Bé không ợ; lỗi hay gặp",
+         "items": [
+          "tt:7695926787892645126",
+          "tt:7680704181212073237",
+          "tt:7677373107052547349"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-day-hoi",
+       "title": "Đầy hơi, trớ sữa và trào ngược",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Làm sao biết bé đầy hơi, giúp bé dễ chịu thế nào, trớ sữa khi nào là bình thường?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Nhận biết bé đầy hơi",
+         "items": [
+          "tt:7667432195937537300"
+         ]
+        },
+        {
+         "title": "Giúp bé dễ chịu: bế, mát xa, đẩy hơi",
+         "items": [
+          "tt:7716115246515064065",
+          "tt:7715591781701684501",
+          "tt:7688861582138346773",
+          "tt:7688489044522585365",
+          "tt:7687010761306148116",
+          "tt:7675140189378858260",
+          "tt:7675140168789150997",
+          "tt:7672916887201697045",
+          "tt:7672177385374043413",
+          "tt:7670318097039035669",
+          "tt:7668831583163387156"
+         ]
+        },
+        {
+         "title": "Trớ, ọc sữa, trào ngược",
+         "items": [
+          "tt:7702236741876321556",
+          "tt:7676994252399758613",
+          "tt:7674393832410156308"
+         ]
+        },
+        {
+         "title": "Khi nào cần đưa bé đi khám",
+         "items": []
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-khoc",
+       "title": "Bé khóc và cách dỗ bé",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 119,
+       "ask": "Bé khóc vì sao, dỗ thế nào, bé quấy đêm thì làm gì?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bé khóc vì đói",
+         "items": []
+        },
+        {
+         "title": "Cách dỗ bé nín",
+         "items": [
+          "tt:7718187467656006933",
+          "tt:7706324943377599765",
+          "tt:7697405064872348949",
+          "tt:7692210205668429062",
+          "tt:7688121108217842964",
+          "tt:7687380029281520916",
+          "tt:7685525767425412373",
+          "tt:7685158453370834197",
+          "tt:7681447374950042900",
+          "tt:7676648012868766997",
+          "tt:7675879416257367316"
+         ]
+        },
+        {
+         "title": "Bé quấy, khóc đêm",
+         "items": [
+          "tt:7704829939694046465",
+          "tt:7686640077262310677",
+          "tt:7682938508469685525",
+          "tt:7681829215859232021"
+         ]
+        },
+        {
+         "title": "Khóc kèm dấu hiệu lạ: đi khám",
+         "items": []
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-ngay-dem",
+       "title": "Bé lẫn ngày đêm",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 89,
+       "ask": "Vì sao trẻ sơ sinh ngủ ngày thức đêm, giúp bé phân biệt ngày đêm thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vì sao bé lẫn ngày đêm",
+         "items": [
+          "tt:7710039448276290836"
+         ]
+        },
+        {
+         "title": "Giúp bé phân biệt ngày và đêm",
+         "items": [
+          "tt:7698892848267119892",
+          "tt:7688862130308697364",
+          "tt:7684786756981361941",
+          "tt:7678479696132050196",
+          "tt:7674768102722211092",
+          "tt:7668596492311022869"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-giac-ngu",
+       "title": "Giúp bé ngủ ngon, tự ngủ",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Bé ngủ bao nhiêu là đủ, giúp bé tự ngủ thế nào, khi nào bé ngủ xuyên đêm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Nếp ngủ và dấu hiệu buồn ngủ",
+         "items": [
+          "tt:7695550866874567957",
+          "tt:7689614001004645653",
+          "tt:7685904005968465172",
+          "tt:7685525957414751509",
+          "tt:7674037361562373396"
+         ]
+        },
+        {
+         "title": "Tập cho bé tự ngủ",
+         "items": [
+          "tt:7687753413928520980",
+          "tt:7686648214971436308",
+          "tt:7671459129495506196"
+         ]
+        },
+        {
+         "title": "Bú đêm và ngủ xuyên đêm",
+         "items": [
+          "tt:7668223771106397460",
+          "tt:7667725347600796948"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "cs-mat-xa",
+       "title": "Mát xa cho bé",
+       "category": "cham-soc",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Mát xa cho bé lúc nào, làm thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Mát xa thư giãn",
+         "items": [
+          "tt:7686639834848300308",
+          "tt:7671803238701681940"
+         ]
+        },
+        {
+         "title": "Mát xa bụng",
+         "items": [
+          "tt:7680077119451319573",
+          "tt:7666731680488606997"
+         ]
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "cs-3",
+     "title": "Ngủ an toàn và phòng bệnh",
+     "intro": "Chỗ ngủ an toàn cho bé và những việc giúp bé ít bị lây bệnh.",
+     "lessons": [
+      {
+       "id": "at-ngu-an-toan",
+       "title": "Ngủ an toàn",
+       "category": "an-toan",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Cho bé nằm ngủ thế nào, ở đâu, những gì không nên để trong chỗ ngủ của bé?",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "AAP khuyên: cho bé ngủ ngửa trên mặt phẳng cứng, không nghiêng; chỗ ngủ không có gối, chăn, thú bông hay đồ mềm khác; không dùng sản phẩm quảng cáo là giúp giảm đột tử. Một số video bên dưới gợi ý làm ổ hoặc gối cho bé: xem kỹ ghi chú ở từng video.",
+         "src": {
+          "publisher": "AAP (HealthyChildren.org)",
+          "title": "Safe Sleep: Back is Best, Avoid Soft Bedding, Inclined Surfaces and Bedsharing (21/6/2022)",
+          "url": "https://www.healthychildren.org/English/news/Pages/safe-sleep-back-is-best-avoid-soft-bedding-inclined-surfaces-and-bedsharing.aspx",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Tư thế và chỗ ngủ",
+         "items": [
+          "tt:7691843777085934869",
+          "tt:7686271468342234388",
+          "tt:7685526036993281300",
+          "tt:7674036994690780436",
+          "tt:7672541292571675924"
+         ]
+        },
+        {
+         "title": "Gối, ổ nằm, chăn: thứ không để trong chỗ ngủ",
+         "items": [
+          "tt:7673281783458270484",
+          "tt:7671437935668989204"
+         ]
+        },
+        {
+         "title": "Nhiệt độ khi ngủ: đừng ủ bé quá nóng",
+         "items": [
+          "tt:7694065550158351636",
+          "tt:7691843986234903828"
+         ]
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-11"
+       ]
+      },
+      {
+       "id": "sk-phong-lay",
+       "title": "Phòng lây bệnh cho trẻ sơ sinh",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 89,
+       "ask": "Ai nên hạn chế bế, hôn bé; rửa tay khi nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Rửa tay trước khi bế bé",
+         "items": []
+        },
+        {
+         "title": "Hạn chế hôn, thơm bé; người đang ốm",
+         "items": [
+          "tt:7702605873411116309",
+          "tt:7675140309264633109",
+          "tt:7672916829727149333",
+          "tt:7672174540407016725",
+          "tt:7667107915241000212"
+         ]
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "cs-4",
+     "title": "Những điều hay làm bố mẹ lo",
+     "intro": "Những biểu hiện thường bình thường ở trẻ nhỏ, và lúc nào thì cần đi khám.",
+     "lessons": [
+      {
+       "id": "sk-binh-thuong",
+       "title": "Vặn mình, nấc cụt, cong chân và những thói quen cần hỏi lại",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Biểu hiện nào thường bình thường, thói quen nào nên hỏi lại bác sĩ?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vặn mình, nấc cụt, cong chân: thường bình thường",
+         "items": [
+          "tt:7700010618287377685",
+          "tt:7698892766163684614",
+          "tt:7691464235578084628",
+          "tt:7685527385441127701",
+          "tt:7671062546039721236",
+          "tt:7670317932039179540"
+         ]
+        },
+        {
+         "title": "Chảy nước mắt, dính thắng lưỡi: khi nào cần khám",
+         "items": [
+          "tt:7682196572297366804",
+          "tt:7668661856071912724"
+         ]
+        },
+        {
+         "title": "Thói quen cần hỏi lại: bao tay, bông tai, đeo trang sức, rơ lưỡi, cho uống nước",
+         "items": [
+          "tt:7698150154536258837",
+          "tt:7697404872269761813",
+          "tt:7696464433513565461",
+          "tt:7695927282497490182",
+          "tt:7694808821331528961",
+          "tt:7685904599324167444",
+          "tt:7681829145566940437"
+         ]
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-10"
+       ]
+      },
+      {
+       "id": "sk-da",
+       "title": "Mẩn đỏ, chàm sữa và dưỡng ẩm",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Nốt đỏ nào tự hết, chàm là gì, dưỡng ẩm thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Mẩn đỏ, nốt trên da trẻ sơ sinh",
+         "items": [
+          "tt:7702605785381014805",
+          "tt:7699633422632897813"
+         ]
+        },
+        {
+         "title": "Chàm (viêm da cơ địa) và dưỡng ẩm",
+         "items": [
+          "tt:7696291200789318933",
+          "tt:7692952298519039252"
+         ]
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-13"
+       ]
+      },
+      {
+       "id": "sk-vang-da",
+       "title": "Vàng da sơ sinh",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 27,
+       "ask": "Theo dõi vàng da ở nhà thế nào, dấu hiệu nào phải đi khám ngay?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Theo dõi vàng da ở nhà",
+         "items": [
+          "tt:7716707062062894388"
+         ]
+        },
+        {
+         "title": "Dấu hiệu phải đi khám ngay",
+         "items": []
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "cs-5",
+     "title": "Tiêm chủng và khám định kỳ",
+     "intro": "Lịch tiêm, khám định kỳ và theo dõi tăng trưởng.",
+     "lessons": [
+      {
+       "id": "sk-tiem-chung",
+       "title": "Tiêm chủng cho bé",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Bé cần tiêm gì, khi nào hoãn tiêm, theo dõi gì sau tiêm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Nguyên tắc tiêm chủng",
+         "items": []
+        },
+        {
+         "title": "Từng loại vaccine",
+         "items": []
+        },
+        {
+         "title": "Sau tiêm: theo dõi và dấu hiệu nguy hiểm",
+         "items": [
+          "tt:7678131040589974804"
+         ]
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-02",
+        "dcdo:DCDO-03",
+        "dcdo:DCDO-04",
+        "dcdo:DCDO-05"
+       ]
+      },
+      {
+       "id": "sk-kham-dinh-ky",
+       "title": "Khám định kỳ và biểu đồ tăng trưởng",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Khi nào đưa bé đi khám định kỳ, đọc biểu đồ tăng trưởng thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Lịch khám định kỳ",
+         "items": []
+        },
+        {
+         "title": "Đọc biểu đồ tăng trưởng",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-06",
+        "dcdo:DCDO-08"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cs-6",
+     "title": "Khi bé ốm",
+     "intro": "Những bệnh hay gặp ở trẻ nhỏ: chăm ở nhà thế nào, khi nào phải đi khám ngay.",
+     "lessons": [
+      {
+       "id": "sk-sot",
+       "title": "Sốt",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Thế nào là sốt, đo nhiệt độ ra sao, chăm bé sốt thế nào, khi nào đi khám?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Thế nào là sốt, cách đo",
+         "items": []
+        },
+        {
+         "title": "Chăm bé sốt ở nhà",
+         "items": []
+        },
+        {
+         "title": "Khi nào phải đi khám ngay",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-27"
+       ]
+      },
+      {
+       "id": "sk-sot-co-giat",
+       "title": "Sốt co giật",
+       "category": "suc-khoe",
+       "day_from": 180,
+       "day_to": 1094,
+       "ask": "Sốt co giật là gì, xử trí thế nào, việc gì không được làm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Sốt co giật là gì",
+         "items": []
+        },
+        {
+         "title": "Xử trí đúng và việc không được làm",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-28"
+       ]
+      },
+      {
+       "id": "sk-cam-ho",
+       "title": "Cảm, ho, sổ mũi",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Cảm kéo dài bao lâu, chăm bé ở nhà ra sao, thuốc nào không dùng, khi nào đi khám?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Diễn tiến của cảm, ho",
+         "items": []
+        },
+        {
+         "title": "Chăm bé ở nhà, rửa mũi",
+         "items": []
+        },
+        {
+         "title": "Thuốc ho, mật ong: dùng từ tuổi nào",
+         "items": []
+        },
+        {
+         "title": "Khi nào phải đi khám ngay",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-25",
+        "dcdo:DCDO-26"
+       ]
+      },
+      {
+       "id": "sk-tieu-chay",
+       "title": "Tiêu chảy, nôn",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Bù nước thế nào, dấu hiệu mất nước, khi nào đi khám?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bù nước",
+         "items": []
+        },
+        {
+         "title": "Dấu hiệu mất nước, khi nào đi khám",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-23",
+        "dcdo:DCDO-24"
+       ]
+      },
+      {
+       "id": "sk-tao-bon",
+       "title": "Táo bón",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Thế nào mới là táo bón, giúp bé thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bé ít đi ngoài có phải táo bón",
+         "items": []
+        },
+        {
+         "title": "Giúp bé đi ngoài dễ hơn",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-21"
+       ]
+      },
+      {
+       "id": "sk-tai",
+       "title": "Viêm tai, ráy tai, nước vào tai",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Viêm tai giữa có cần kháng sinh ngay không, có nên lấy ráy tai?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Viêm tai giữa",
+         "items": []
+        },
+        {
+         "title": "Ráy tai, nước vào tai",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-29"
+       ]
+      },
+      {
+       "id": "sk-khang-sinh",
+       "title": "Kháng sinh: khi nào cần",
+       "category": "suc-khoe",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Bệnh nào cần kháng sinh, bệnh nào không, vì sao phải uống đủ liều?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Khi nào cần, khi nào không",
+         "items": []
+        },
+        {
+         "title": "Uống đủ liệu trình",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-30"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "dinh-duong",
+   "modules": [
+    {
+     "id": "dd-1",
+     "title": "Bắt đầu cho con bú",
+     "intro": "Những tuần đầu cho con bú: ngậm đúng khớp, sữa về, bú bao nhiêu, đau ngực và tắc tia.",
+     "lessons": [
+      {
+       "id": "dd-khop-ngam",
+       "title": "Bé ngậm bắt vú đúng khớp",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Làm sao biết bé ngậm đúng, ngậm sai thì sao, cho bú tư thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Ngậm đúng khớp: nhận ra thế nào",
+         "items": [
+          "tt:7714862245179608340",
+          "tt:7711509410329267476",
+          "tt:7689614578128276756",
+          "tt:7687380770926628117",
+          "tt:7686867669915569429",
+          "tt:7683682178881916181",
+          "tt:7681083209777532181",
+          "tt:7673656937879194901",
+          "tt:7672921512382336277"
+         ]
+        },
+        {
+         "title": "Ngậm sai và hậu quả",
+         "items": [
+          "tt:7718560344926424340",
+          "tt:7717180711555403009",
+          "tt:7707867412359564565",
+          "tt:7698891994759810324",
+          "tt:7683682456356048149",
+          "tt:7682192822337817876",
+          "tt:7673659643368901909",
+          "tt:7669953866527509781"
+         ]
+        },
+        {
+         "title": "Tư thế cho bú (cả bú nằm)",
+         "items": [
+          "tt:7711896858557173012",
+          "tt:7701124024805494036",
+          "tt:7685904685072518421",
+          "tt:7675508721010740500"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "dd-sua-ve",
+       "title": "Giúp sữa về và đủ sữa",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 59,
+       "ask": "Làm gì để sữa về sớm và đủ, điều gì làm mất sữa?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Cho bú sớm, bú thường xuyên",
+         "items": [
+          "tt:7682204308590447892",
+          "tt:7691696503001337108",
+          "tt:7673656764029488404",
+          "tt:7672177354428386581"
+         ]
+        },
+        {
+         "title": "Điều làm sữa về chậm hoặc mất sữa",
+         "items": [
+          "tt:7689236446775004437",
+          "tt:7674393747290918165",
+          "tt:7668480086366063892"
+         ]
+        },
+        {
+         "title": "Những hiểu lầm về sữa mẹ",
+         "items": [
+          "tt:7717826847974739220",
+          "tt:7708911398293622037",
+          "tt:7704093199870086420",
+          "tt:7677174113810599189"
+         ]
+        }
+       ],
+       "more": [
+        "ddm:DDM-01"
+       ]
+      },
+      {
+       "id": "dd-bu-bao-lau",
+       "title": "Bú bao lâu một lần, đói và no",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Bé bú mấy lần một ngày, dấu hiệu đói, dấu hiệu đã no và bú đủ?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bé bú bao lâu một lần",
+         "items": [
+          "tt:7713369384613350677"
+         ]
+        },
+        {
+         "title": "Dấu hiệu bé đói",
+         "items": [
+          "tt:7717444213478051124",
+          "tt:7717180666932170004",
+          "tt:7701497791209606421",
+          "tt:7688121400841850133",
+          "tt:7686276412826750228"
+         ]
+        },
+        {
+         "title": "Dấu hiệu bé đã no, bú đủ",
+         "items": [
+          "tt:7710423339403103509",
+          "tt:7701870698632842516"
+         ]
+        }
+       ],
+       "more": [
+        "ddm:DDM-01"
+       ]
+      },
+      {
+       "id": "dd-dau-vu",
+       "title": "Đầu vú tụt, đau, nứt; núm trợ ti",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 59,
+       "ask": "Đầu vú tụt hay nứt thì cho bú thế nào, có nên dùng núm trợ ti?",
+       "tags": [
+        "me"
+       ],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Đầu vú tụt, phẳng",
+         "items": [
+          "tt:7669582192804171029"
+         ]
+        },
+        {
+         "title": "Đầu vú đau, nứt",
+         "items": [
+          "tt:7667835430460525845"
+         ]
+        },
+        {
+         "title": "Núm trợ ti: khi nào dùng",
+         "items": [
+          "tt:7717080652109073684",
+          "tt:7715674736965061894",
+          "tt:7713747864882580757"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "dd-cuong-tac",
+       "title": "Cương sữa và tắc tia sữa",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Cương sữa khác tắc tia thế nào, xử lý tại nhà ra sao, khi nào phải đi khám?",
+       "tags": [
+        "me"
+       ],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Cương sữa sinh lý những ngày đầu",
+         "items": [
+          "tt:7697404856310664468",
+          "tt:7688121107949292820",
+          "tt:7669720458920561940",
+          "tt:7669572447334714644"
+         ]
+        },
+        {
+         "title": "Tắc tia sữa: nhận biết và xử lý tại nhà",
+         "items": [
+          "tt:7716711605781712149",
+          "tt:7700380770350779654",
+          "tt:7690348211902369044",
+          "tt:7688489205843889429",
+          "tt:7688121260345249045",
+          "tt:7687381025751698709",
+          "tt:7685157922598407445",
+          "tt:7683784050804411668",
+          "tt:7681447461050715413",
+          "tt:7681083551940480277",
+          "tt:7680534482050387220",
+          "tt:7677412719544339732",
+          "tt:7677161938287152405",
+          "tt:7676648435029675285",
+          "tt:7674544947890064660",
+          "tt:7674434669974146324",
+          "tt:7673281449419689237",
+          "tt:7672916675976596756",
+          "tt:7669957240413048084",
+          "tt:7668255188741917972",
+          "tt:7667346416284503317",
+          "tt:7667108402388045077"
+         ]
+        },
+        {
+         "title": "Sai lầm hay gặp (chườm nóng quá…)",
+         "items": [
+          "tt:7702983351979805973",
+          "tt:7695179521133137173",
+          "tt:7689236399702215956",
+          "tt:7684786070562688277",
+          "tt:7680809877249232148",
+          "tt:7678849391733574932",
+          "tt:7676994165711867157",
+          "tt:7676002924920573204",
+          "tt:7675508994332511508"
+         ]
+        },
+        {
+         "title": "Khi nào phải đi khám ngay",
+         "items": []
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "dd-2",
+     "title": "Vắt, hút, trữ sữa và bú bình",
+     "intro": "Khi mẹ cần vắt hoặc hút sữa, trữ sữa, cho bé bú bình hoặc dùng sữa công thức.",
+     "lessons": [
+      {
+       "id": "dd-vat-hut",
+       "title": "Sữa non, vắt sữa và hút sữa",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Cho bé dùng sữa non thế nào, vắt tay và hút máy ra sao, vì sao hút được ít?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Sữa non",
+         "items": [
+          "tt:7697777048655416596",
+          "tt:7687011247434353941",
+          "tt:7684055593186905364",
+          "tt:7681083403533389076",
+          "tt:7678280853335592212"
+         ]
+        },
+        {
+         "title": "Vắt sữa bằng tay",
+         "items": [
+          "tt:7701495671731277076",
+          "tt:7670422820521905428",
+          "tt:7670422404258123028"
+         ]
+        },
+        {
+         "title": "Hút sữa bằng máy: chọn máy, chọn phễu",
+         "items": [
+          "tt:7691126597776182549",
+          "tt:7689982435454438677",
+          "tt:7687381045540392212",
+          "tt:7685526169088806165",
+          "tt:7680080038766644501",
+          "tt:7671803396621470996"
+         ]
+        },
+        {
+         "title": "Hút được ít; sai lầm khi hút",
+         "items": [
+          "tt:7702236428800920852",
+          "tt:7698519554670087430",
+          "tt:7693697367916285205",
+          "tt:7684468047783955732",
+          "tt:7680078327901654293",
+          "tt:7677746928469200149"
+         ]
+        }
+       ],
+       "more": [
+        "ddm:DDM-05",
+        "ddm:DDM-07"
+       ]
+      },
+      {
+       "id": "dd-tru-sua",
+       "title": "Trữ và rã đông sữa mẹ",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Sữa mẹ để được bao lâu, trữ và rã đông thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Đựng và ghi ngày",
+         "items": [
+          "tt:7690714167828892948"
+         ]
+        },
+        {
+         "title": "Thời gian bảo quản",
+         "items": []
+        },
+        {
+         "title": "Rã đông và hâm sữa",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-06"
+       ]
+      },
+      {
+       "id": "dd-bu-binh",
+       "title": "Cho bé bú bình",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Pha sữa, chọn bình, cho bú bình thế nào để bé đỡ sặc và nuốt hơi?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Pha sữa và chọn bình",
+         "items": [
+          "tt:7693697241948769557"
+         ]
+        },
+        {
+         "title": "Cho bú bình đúng cách",
+         "items": [
+          "tt:7717817592932568341",
+          "tt:7713007285668187444",
+          "tt:7703347049164557569",
+          "tt:7701871026556243220",
+          "tt:7690716866284637461",
+          "tt:7685158229399063829",
+          "tt:7684417287578832148",
+          "tt:7682653149017984276",
+          "tt:7675879390147857684",
+          "tt:7669201022149020949"
+         ]
+        },
+        {
+         "title": "Bé ngủ khi đang bú bình",
+         "items": [
+          "tt:7687753441522830613"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "dd-sua-cong-thuc",
+       "title": "Khi không thể cho con bú sữa mẹ",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Khi nào cần sữa công thức, chọn và dùng thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Sữa mẹ và sữa công thức",
+         "items": []
+        },
+        {
+         "title": "Khi không thể cho bú",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-04",
+        "dcdo:DCDO-14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dd-3",
+     "title": "Mẹ ăn gì khi cho con bú",
+     "intro": "Việc ăn uống của mẹ ảnh hưởng tới sữa và bé. Các bài này gắn nhãn “mẹ”, chờ quyết định có làm nhóm riêng cho mẹ không.",
+     "lessons": [
+      {
+       "id": "dd-me-an-uong",
+       "title": "Mẹ ăn uống thế nào khi cho con bú",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Mẹ cần ăn đủ, ăn đa dạng ra sao, hương vị thức ăn có vào sữa không?",
+       "tags": [
+        "me"
+       ],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Nguyên tắc ăn uống",
+         "items": []
+        },
+        {
+         "title": "Đủ năng lượng khi chăm con mới sinh",
+         "items": []
+        },
+        {
+         "title": "Hương vị thức ăn đi vào sữa",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-08",
+        "ddm:DDM-12",
+        "ddm:DDM-15"
+       ]
+      },
+      {
+       "id": "dd-me-ca-ruou",
+       "title": "Cá, rượu bia, cà phê khi cho con bú",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Mẹ ăn cá loại nào, rượu bia và cà phê ảnh hưởng bé thế nào?",
+       "tags": [
+        "me"
+       ],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Ăn cá: chọn loại ít thủy ngân",
+         "items": []
+        },
+        {
+         "title": "Rượu bia",
+         "items": []
+        },
+        {
+         "title": "Nước và cà phê",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-09",
+        "ddm:DDM-10",
+        "ddm:DDM-11"
+       ]
+      },
+      {
+       "id": "dd-vitamin-d",
+       "title": "Vitamin D cho bé và mẹ",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Bé bú mẹ có cần bổ sung vitamin D, mẹ cần gì?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vitamin D cho bé",
+         "items": []
+        },
+        {
+         "title": "Vitamin và khoáng chất cho mẹ",
+         "items": [
+          "tt:7695550662662311189"
+         ]
+        }
+       ],
+       "more": [
+        "ddm:DDM-13",
+        "dcdo:DCDO-09"
+       ]
+      },
+      {
+       "id": "dd-me-be-phan-ung",
+       "title": "Mẹ ăn gì làm bé quấy, đầy hơi?",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Thức ăn của mẹ có làm bé đầy hơi, dị ứng không?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Phản ứng của bé với thức ăn của mẹ",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-17"
+       ]
+      },
+      {
+       "id": "dd-me-sau-sinh",
+       "title": "Mẹ sau sinh: tâm trạng, táo bón, giảm cân",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Mẹ cần biết gì về tâm trạng, táo bón và giảm cân khi đang cho bú?",
+       "tags": [
+        "me"
+       ],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Tâm trạng và dấu hiệu trầm cảm sau sinh",
+         "items": [
+          "tt:7688139592737819924",
+          "tt:7670743044647603476"
+         ]
+        },
+        {
+         "title": "Táo bón sau sinh",
+         "items": []
+        },
+        {
+         "title": "Giảm cân khi đang cho bú",
+         "items": []
+        }
+       ],
+       "more": [
+        "ddm:DDM-14",
+        "ddm:DDM-16",
+        "ddm:DDM-18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dd-4",
+     "title": "Ăn dặm",
+     "intro": "Từ khoảng 6 tháng: khi nào bắt đầu, cho ăn thế nào, món nào cần lưu ý.",
+     "lessons": [
+      {
+       "id": "dd-an-dam",
+       "title": "Bắt đầu ăn dặm",
+       "category": "dinh-duong",
+       "day_from": 120,
+       "day_to": 364,
+       "ask": "Khi nào bé sẵn sàng, bắt đầu món gì, theo dõi dị ứng thế nào?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Dấu hiệu bé sẵn sàng",
+         "items": []
+        },
+        {
+         "title": "Món đầu tiên và sắt",
+         "items": []
+        },
+        {
+         "title": "Món dễ dị ứng",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-15"
+       ]
+      },
+      {
+       "id": "dd-an-tho",
+       "title": "Ăn thô, tự ăn và lượng ăn",
+       "category": "dinh-duong",
+       "day_from": 180,
+       "day_to": 729,
+       "ask": "Khi nào cho ăn thô, cho bé tự bốc, bé ăn bao nhiêu là đủ?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Ăn thô và tập nhai",
+         "items": []
+        },
+        {
+         "title": "Bé tự ăn",
+         "items": []
+        },
+        {
+         "title": "Bé ăn bao nhiêu, làm quen vị mới",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-16",
+        "dcdo:DCDO-18"
+       ]
+      },
+      {
+       "id": "dd-luu-y",
+       "title": "Thực phẩm cần lưu ý cho bé dưới 1 tuổi",
+       "category": "dinh-duong",
+       "day_from": 120,
+       "day_to": 364,
+       "ask": "Món nào chưa cho bé dưới 1 tuổi ăn?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Mật ong, muối, sữa bò, đồ ngọt",
+         "items": []
+        },
+        {
+         "title": "Món dễ hóc",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-17"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dd-5",
+     "title": "Bé từ 1 đến 3 tuổi",
+     "intro": "Bé ăn cùng gia đình: biếng ăn, sữa tươi, chậm tăng cân.",
+     "lessons": [
+      {
+       "id": "dd-bieng-an",
+       "title": "Biếng ăn và kén ăn",
+       "category": "dinh-duong",
+       "day_from": 365,
+       "day_to": 1094,
+       "ask": "Vì sao bé biếng ăn, cho bé ăn thế nào cho vui?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vì sao bé biếng ăn",
+         "items": []
+        },
+        {
+         "title": "Cách cho bé ăn",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-19"
+       ]
+      },
+      {
+       "id": "dd-sua-tuoi",
+       "title": "Sữa tươi sau 1 tuổi",
+       "category": "dinh-duong",
+       "day_from": 365,
+       "day_to": 1094,
+       "ask": "Khi nào cho uống sữa tươi, bao nhiêu là đủ?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Sữa tươi: từ khi nào, bao nhiêu",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-20"
+       ]
+      },
+      {
+       "id": "dd-tang-can",
+       "title": "Chậm tăng cân và “kém hấp thu”",
+       "category": "dinh-duong",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Khi nào chậm tăng cân là đáng lo?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Bé tăng cân theo đường của mình",
+         "items": []
+        },
+        {
+         "title": "Khi nào cần đi khám",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-08",
+        "dcdo:DCDO-22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "giao-duc",
+   "modules": [
+    {
+     "id": "gd-1",
+     "title": "Vận động những tháng đầu",
+     "intro": "Tập cho bé nằm sấp, ngóc đầu, lật, và chơi với bé.",
+     "lessons": [
+      {
+       "id": "gd-tummy",
+       "title": "Cho bé nằm sấp khi thức (tummy time)",
+       "category": "phat-trien",
+       "day_from": 0,
+       "day_to": 179,
+       "ask": "Vì sao nên cho bé nằm sấp khi thức, tập lúc nào, mỗi lần bao lâu?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Vì sao nên tập nằm sấp",
+         "items": [
+          "tt:7674037217647463700"
+         ]
+        },
+        {
+         "title": "Cách tập theo từng tuần tuổi",
+         "items": [
+          "tt:7712260661400620309",
+          "tt:7700764714220965121",
+          "tt:7694813687458041108",
+          "tt:7694436137363950868",
+          "tt:7694065607515376916",
+          "tt:7692570126360530197",
+          "tt:7691126751719738645",
+          "tt:7688489366070496532",
+          "tt:7683320276461030676",
+          "tt:7681083661965380884",
+          "tt:7679225531698728213",
+          "tt:7678130973745171733",
+          "tt:7675510423642246420",
+          "tt:7674045793619299604",
+          "tt:7671437776004517140"
+         ]
+        },
+        {
+         "title": "Lỗi hay gặp",
+         "items": [
+          "tt:7674768589219450132"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-van-dong",
+       "title": "Tập ngóc đầu, tập lật",
+       "category": "phat-trien",
+       "day_from": 28,
+       "day_to": 364,
+       "ask": "Tập cho bé ngóc đầu, lật thế nào; bé hay ưỡn người có sao không?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Tập ngóc đầu",
+         "items": [
+          "tt:7695926893714984213",
+          "tt:7688861641307458836",
+          "tt:7678479784187301141"
+         ]
+        },
+        {
+         "title": "Tập lật",
+         "items": [
+          "tt:7703725259106684166",
+          "tt:7695179585889127701",
+          "tt:7682653030721817876",
+          "tt:7681538369641319700",
+          "tt:7672540458676981012"
+         ]
+        },
+        {
+         "title": "Bé hay ưỡn người",
+         "items": [
+          "tt:7668101273400462612"
+         ]
+        },
+        {
+         "title": "Bài tập hằng ngày",
+         "items": [
+          "tt:7700010651057491220",
+          "tt:7692210295233645844",
+          "tt:7684068404856196373",
+          "tt:7681447143407734036",
+          "tt:7674394017538362645",
+          "tt:7673281245584919828"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-giac-quan",
+       "title": "Chơi và kích thích giác quan",
+       "category": "phat-trien",
+       "day_from": 0,
+       "day_to": 364,
+       "ask": "Chơi với bé những tháng đầu thế nào để bé nhìn, nghe, chạm?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Nhìn và nghe",
+         "items": [
+          "tt:7718193628551597333",
+          "tt:7700380058308971797",
+          "tt:7689972609466993940"
+         ]
+        },
+        {
+         "title": "Chạm và vận động",
+         "items": [
+          "tt:7690716727474130197"
+         ]
+        },
+        {
+         "title": "Trò chuyện với bé",
+         "items": [
+          "tt:7696667831403924757"
+         ]
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "gd-2",
+     "title": "Theo dõi phát triển",
+     "intro": "Mốc phát triển và việc dùng màn hình.",
+     "lessons": [
+      {
+       "id": "gd-moc",
+       "title": "Mốc phát triển theo tuổi",
+       "category": "phat-trien",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Đọc bảng mốc phát triển thế nào, khi nào nên gặp bác sĩ?",
+       "tags": [],
+       "notes": [],
+       "sections": [
+        {
+         "title": "Đọc bảng mốc thế nào",
+         "items": []
+        },
+        {
+         "title": "Khi nào nên gặp bác sĩ",
+         "items": []
+        }
+       ],
+       "more": [
+        "dcdo:DCDO-07"
+       ]
+      },
+      {
+       "id": "gd-man-hinh",
+       "title": "Tivi, điện thoại, video: bao nhiêu là vừa",
+       "category": "day-con",
+       "day_from": 0,
+       "day_to": 1094,
+       "ask": "Bé mấy tuổi thì xem được, mỗi ngày bao lâu, xem thế nào cho có ích?",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Mức theo từng tuổi",
+         "items": []
+        },
+        {
+         "title": "Xem cùng bé",
+         "items": []
+        }
+       ],
+       "more": []
+      }
+     ]
+    },
+    {
+     "id": "gd-3",
+     "title": "Học cùng video cho bé (từ 2 tuổi)",
+     "intro": "Video hoạt hình cho bé xem, xếp theo chủ đề. Bố mẹ xem cùng và nói chuyện với bé về điều bé thấy.",
+     "lessons": [
+      {
+       "id": "gd-tap-noi",
+       "title": "Tập nói",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé nghe và nói những từ, câu quen thuộc.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Từ đầu tiên",
+         "items": [
+          "yho:YlaHBqKCz1Y",
+          "yho:IvDo4nNpEPs"
+         ]
+        },
+        {
+         "title": "Câu đơn giản",
+         "items": [
+          "yho:86hnoLsmckg",
+          "yho:ZJ9nG2y5ETM",
+          "yho:tq60x8Og9VI",
+          "yho:xnm9sIZlF4A",
+          "yho:0luYK8oHtOc",
+          "yho:obBfd2-xgIE",
+          "yho:FbE_Tw4Qvtw",
+          "yho:5ccM7swP69o",
+          "yho:GBVrvgaHxL8"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-mau-sac",
+       "title": "Màu sắc và hình khối",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé nhận biết màu sắc và hình khối.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Màu sắc",
+         "items": [
+          "yho:4qu-G0JIuMo",
+          "yho:nsMbvO36mL8",
+          "yho:66Jtanz2sGU",
+          "pico:OLl8j4k-xYI",
+          "pico:-2Z3zpHowDo",
+          "pico:LVkv5Ao-XLg",
+          "pico:4OciL4rf0Dk",
+          "pico:RoG1oqrsbas",
+          "pico:0flDyEHUfmA",
+          "pico:bAWM4mhadOs",
+          "pico:WJZYqjlXXEQ"
+         ]
+        },
+        {
+         "title": "Hình khối",
+         "items": [
+          "yho:nw0cHszxG-8"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-so-chu",
+       "title": "Số đếm và chữ cái",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé làm quen với số và chữ cái.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Số đếm",
+         "items": [
+          "yho:-HZSICWSHV0",
+          "yho:otEcAJ0nX6c",
+          "yho:O_FShcVXaIc",
+          "yho:wreZlDjukJc",
+          "pico:zowufud1NeU",
+          "pico:ks0IV6yQNXg"
+         ]
+        },
+        {
+         "title": "Chữ cái",
+         "items": [
+          "yho:rAEGT6TGgdg",
+          "yho:Wiy9ydH3MgY",
+          "yho:y6JmHp7rmRE",
+          "yho:RnMlzomP2KU",
+          "yho:wkOYuKSxD9w",
+          "yho:hH4X6TOjWEg",
+          "pico:GTuoxuHoKRQ"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-con-vat",
+       "title": "Con vật",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé biết tên các con vật.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Vật nuôi và nông trại",
+         "items": [
+          "pico:2B3QrANaNgY",
+          "pico:bATAft-Z0ss",
+          "pico:3f2YmaUoOdo",
+          "pico:6jynLjhPAAI",
+          "pico:dRLSBPg73yc"
+         ]
+        },
+        {
+         "title": "Động vật rừng và côn trùng",
+         "items": [
+          "yho:42hhndf7rP8",
+          "yho:Un1awf42qdo",
+          "yho:hvDjx8vXr50",
+          "pico:prWCOYM0M6Q",
+          "pico:q6BtS9vOoGo",
+          "pico:RRH9xFeFgos",
+          "pico:Jl-ZsL6Scns",
+          "pico:CWDAOD-VRIQ",
+          "pico:uxVQ-eN6pW4",
+          "pico:E0HvMaZXrSc",
+          "pico:FEUu5D0C-wk"
+         ]
+        },
+        {
+         "title": "Động vật biển",
+         "items": [
+          "yho:ArwzWcdWzXw",
+          "pico:xa-6_CCb-TU",
+          "pico:WYk1vxCD-FA",
+          "pico:HzS7SIKu-hI",
+          "pico:lvYQel2-3os",
+          "pico:RVyur1f8diA"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-trai-cay",
+       "title": "Trái cây, rau củ và vào bếp",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé biết tên trái cây, rau củ.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Trái cây",
+         "items": [
+          "pico:N6TAScC-rP4",
+          "pico:XmwikoCwERA",
+          "pico:BMpaC1V5rLQ",
+          "pico:EXOjSsn3a9Q",
+          "pico:Fkhh-FDn4No",
+          "pico:O22FJ7vPdrc",
+          "pico:7lHT0LHLixA",
+          "pico:eMew5bXX-sA",
+          "pico:jm5RNeDbFc4",
+          "pico:-nlc4G0CxV0",
+          "pico:7EtzZvavXnI"
+         ]
+        },
+        {
+         "title": "Rau củ",
+         "items": [
+          "pico:qczdKkuKbaA",
+          "pico:I7Tbo_1H294",
+          "pico:ag8NN9dwcUM",
+          "pico:LC67yBLkvnY",
+          "pico:9AGPWOp3VaM"
+         ]
+        },
+        {
+         "title": "Vào bếp",
+         "items": [
+          "pico:76tqgY20oBY",
+          "pico:H0KevDsJxR0",
+          "pico:F3wy67sq8VA"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-xe-co",
+       "title": "Xe cộ",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé biết tên các loại xe.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Các loại xe",
+         "items": [
+          "yho:nnMGRpYt7C4",
+          "pico:MqKeL4Cwsok",
+          "pico:OLqlqYH9rTI",
+          "pico:gRw9HPxk_gA",
+          "pico:hsSezZDTFe0",
+          "pico:puCBJlRxRxc",
+          "pico:cT3x6mlYeA0",
+          "pico:-ukEerPPfAo",
+          "pico:-qltFJN3xiQ",
+          "pico:OLLx6DufBWQ",
+          "pico:BkCiPPyv7so"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-quanh-be",
+       "title": "Quần áo và khám phá quanh bé",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Video giúp bé biết tên quần áo, đồ vật và hiện tượng quanh mình.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Quần áo",
+         "items": [
+          "pico:WrTZGiUmEeI",
+          "pico:QdUX6HV1Gxg",
+          "pico:QG7EhTySPZ0"
+         ]
+        },
+        {
+         "title": "Khám phá",
+         "items": [
+          "pico:kNTG6WnD3NA",
+          "pico:2r8lNku3WAc",
+          "pico:M2jtmJMhty8",
+          "pico:iM7AhRXnOqo",
+          "pico:OAnnuEKNIII",
+          "pico:qKDuKxyYxlo",
+          "pico:xiOPxiYV4gQ"
+         ]
+        }
+       ],
+       "more": []
+      },
+      {
+       "id": "gd-bai-hat",
+       "title": "Hát cùng bé",
+       "category": "phat-trien",
+       "day_from": 730,
+       "day_to": 1094,
+       "ask": "Bài hát thiếu nhi để bố mẹ hát cùng bé.",
+       "tags": [],
+       "notes": [
+        {
+         "kind": "warn",
+         "text": "WHO khuyên: bé dưới 1 tuổi không xem màn hình; bé 1 tuổi không nên ngồi xem tivi, video; bé 2–4 tuổi xem không quá 1 giờ mỗi ngày, càng ít càng tốt. Video ở đây vì vậy chỉ xếp từ 2 tuổi, và bố mẹ nên xem cùng bé.",
+         "src": {
+          "publisher": "WHO",
+          "title": "To grow up healthy, children need to sit less and play more (24/4/2019)",
+          "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+          "accessed": "2026-12-14"
+         }
+        }
+       ],
+       "sections": [
+        {
+         "title": "Bài hát",
+         "items": [
+          "yho:xGN_q0tnBM0",
+          "yho:DoKOn5IrDdM",
+          "yho:OFXXjTJ2OIg"
+         ]
+        },
+        {
+         "title": "Bài hát ngày lễ",
+         "items": [
+          "pico:G3VWnJVU4L8",
+          "pico:dyYnGeREI_o",
+          "pico:rt4UgW6TFQ8",
+          "pico:rVY1MIH1dzk"
+         ]
+        }
+       ],
+       "more": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "item_notes": {
+  "tt:7673281783458270484": {
+   "kind": "warn",
+   "text": "Video gợi ý làm ổ hoặc gối cho bé. AAP khuyên chỗ ngủ của bé không có gối, đệm, ổ nằm hay đồ mềm, và không dùng sản phẩm quảng cáo là chống trào ngược hay giảm đột tử.",
+   "src": {
+    "publisher": "AAP (HealthyChildren.org)",
+    "title": "Safe Sleep: Back is Best, Avoid Soft Bedding, Inclined Surfaces and Bedsharing (21/6/2022)",
+    "url": "https://www.healthychildren.org/English/news/Pages/safe-sleep-back-is-best-avoid-soft-bedding-inclined-surfaces-and-bedsharing.aspx",
+    "accessed": "2026-12-14"
+   }
+  },
+  "tt:7671437935668989204": {
+   "kind": "warn",
+   "text": "Video gợi ý làm ổ hoặc gối cho bé. AAP khuyên chỗ ngủ của bé không có gối, đệm, ổ nằm hay đồ mềm, và không dùng sản phẩm quảng cáo là chống trào ngược hay giảm đột tử.",
+   "src": {
+    "publisher": "AAP (HealthyChildren.org)",
+    "title": "Safe Sleep: Back is Best, Avoid Soft Bedding, Inclined Surfaces and Bedsharing (21/6/2022)",
+    "url": "https://www.healthychildren.org/English/news/Pages/safe-sleep-back-is-best-avoid-soft-bedding-inclined-surfaces-and-bedsharing.aspx",
+    "accessed": "2026-12-14"
+   }
+  }
+ },
+ "not_used": {
+  "ddm:DDM-02": "Không hợp: bằng chứng yếu (cỏ cà ri để tăng sữa).",
+  "ddm:DDM-03": "Không hợp: bia không phải cách tăng sữa.",
+  "ddm:DDM-19": "Không hợp: bảng khẩu phần của Mỹ; nên thay bằng bảng của Viện Dinh dưỡng."
+ }
+}
