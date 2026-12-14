@@ -109,6 +109,9 @@ content/12-36-thang.json       g10–g12  (ngày 365–1094)
 content/suc-khoe-tiem-chung.json   tiêm chủng, lịch khám, dấu hiệu nguy hiểm (mọi tuổi)
 tools/validate.mjs             kiểm tra định dạng, trùng id, ý thiếu nguồn, khoảng ngày
 tools/check-sources.mjs        kiểm tra link nguồn còn mở được
+content/khung.json             lộ trình học: tab → chặng → bài học → mục → mã học liệu (sửa tay)
+content/hoc-lieu.json          học liệu từ nguon/ (sinh bằng tools/tao-hoc-lieu.mjs)
+tools/validate-khung.mjs       kiểm tra khung.json
 ```
 
 ## Giao diện (app)
@@ -120,3 +123,7 @@ tools/check-sources.mjs        kiểm tra link nguồn còn mở được
   Cuối bài có danh sách nguồn đầy đủ. Nhãn "Bản nháp, chưa duyệt" khi `status` là `draft`.
 - Lưu ngày sinh trong localStorage (bọc try/catch); cho nhập nhiều bé. Chạy offline (service worker). Đọc tốt trên điện thoại.
 - Có trang "Về nguồn" nêu nguyên tắc nguồn ở trên và lời tuyên bố không thay bác sĩ.
+- Lộ trình học (tab Chăm sóc, Dinh dưỡng, Giáo dục): tên bài, câu hỏi, bố cục và thứ tự do cẩm nang dựng; video, ảnh,
+  phần sách từ nhiều nguồn được xếp vào từng mục. Lọc được theo nguồn, và xem trọn khóa của một nguồn.
+  Video mạng xã hội chỉ là học liệu tham khảo, không thay nguồn chính thống ở trên; lời khuyên cũ hoặc trái khuyến cáo hiện nay
+  phải có ghi chú kèm nguồn chính thống.

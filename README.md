@@ -28,6 +28,8 @@ node tools/validate.mjs --mau      kiểm tra bài mẫu
 node tools/validate.mjs --phu-kin  in thêm bảng số bài theo giai đoạn và nhóm
 node tools/check-sources.mjs       kiểm tra link nguồn còn mở được
 node tools/check-sources.mjs --danh-dau   đổi status bài có link chết thành "needs-review"
+node tools/tao-hoc-lieu.mjs        gom học liệu từ nguon/ vào content/hoc-lieu.json (chạy lại khi nguon/ đổi)
+node tools/validate-khung.mjs      kiểm tra lộ trình học content/khung.json: mã học liệu, trùng mã, khoảng ngày, nhóm
 ```
 
 `validate.mjs` thoát với mã 1 khi có lỗi; cảnh báo (ví dụ bài ít hơn 3 ý) không làm hỏng.
@@ -45,6 +47,14 @@ quá giờ) và mở được. Nhiều trang như WHO, CDC hay chặn máy tự 
   Thêm file vào khung app thì thêm vào danh sách `SHELL` trong `sw.js`.
   Mỗi lần đổi giao diện, tăng `VERSION` trong `sw.js` và sửa số phiên bản trong `app.js` (`CAM_NANG_BE_APP`) và `index.html` cho giống,
   để máy đã cài app nhận bản mới.
+- `content/khung.json`: lộ trình học của 3 tab nội dung. Mỗi tab có các chặng, mỗi chặng có các bài học
+  (tên, câu hỏi, khoảng ngày, nhóm, nhãn `me` cho nội dung về mẹ, ghi chú theo khuyến cáo hiện nay kèm nguồn) và mỗi bài học
+  chia thành mục. Mỗi mục chứa mã học liệu dạng `nguồn:mã`, ví dụ `tt:7668…` hay `dcdo:DCDO-25`. File này sửa tay.
+  `item_notes` là ghi chú cho từng học liệu, `not_used` là học liệu cố ý không dùng.
+- `content/hoc-lieu.json`: danh sách học liệu từ các nguồn trong `nguon/` (video, ảnh, phần sách), sinh bằng
+  `tools/tao-hoc-lieu.mjs`, đừng sửa tay. Video mạng xã hội chỉ để tham khảo, không phải nguồn chính thống.
+  Trong app: mỗi tab có "Lộ trình học" lọc được theo nguồn; `#/hoc/<id>` là một bài học; `#/khoa/<nguồn>` và
+  `#/<tab>/khoa/<nguồn>` là trọn khóa của một nguồn (cả cẩm nang hoặc trong một tab).
 - `manifest.webmanifest`, `icons/`: thông tin để cài lên màn hình điện thoại.
 - `content/manifest.json`: danh sách file bài (`files`), file bài mẫu (`sample_files`), giai đoạn và nhóm bài.
 - `phong/`: phông Be Vietnam Pro (chữ) và Inter (chữ số) lưu trong repo để chạy offline. Cả hai dùng giấy phép

@@ -7,7 +7,7 @@
   var KEY_BABIES = "cam-nang-be-babies";
   var KEY_CURRENT = "cam-nang-be-current";
   // APP_VERSION: phải giống VERSION trong sw.js và số kiểm tra trong index.html.
-  window.CAM_NANG_BE_APP = "v2";
+  window.CAM_NANG_BE_APP = "v3";
   var THEME_KEY = document.documentElement.getAttribute("data-theme-key") || "cam-nang-be-theme";
   var MAX_DAY = 1094;
   var UPCOMING_DAYS = 14;
@@ -16,7 +16,8 @@
   var $app = document.getElementById("app");
   var S = {
     man: null, articles: [], byId: {}, sample: false, missing: [], errors: [],
-    babies: [], current: null, q: "", lastHome: "#/"
+    babies: [], current: null, q: "", lastHome: "#/",
+    kh: null, items: {}, itemList: [], srcList: [], srcById: {}, les: {}, refLes: {}, src: ""
   };
 
   /* ---------- tiện ích ---------- */
@@ -182,10 +183,14 @@
   /* ---------- định tuyến ---------- */
   // #/ và #/ngay/N: Trang chủ. #/<tab> và #/<tab>/ngay/N: tab Chăm sóc, Dinh dưỡng, Giáo dục.
   // #/cai-dat: Cài đặt. #/bai/<id>: một bài. #/ve-nguon: trang Về nguồn.
+  // #/hoc/<id>: một bài học trong lộ trình. #/khoa/<nguồn> và #/<tab>/khoa/<nguồn>: trọn khóa của một nguồn.
   function parseRoute() {
     var h = location.hash || "#/";
     var m;
     if ((m = /^#\/bai\/(.+)$/.exec(h))) return { name: "bai", id: decodeURIComponent(m[1]) };
+    if ((m = /^#\/hoc\/(.+)$/.exec(h))) return { name: "hoc", id: decodeURIComponent(m[1]) };
+    if ((m = /^#\/(?:([a-z-]+)\/)?khoa\/([a-z0-9-]+)$/.exec(h)) && (!m[1] || tabById(m[1])))
+      return { name: "khoa", tab: m[1] || "", src: m[2] };
     if (h === "#/ve-nguon") return { name: "nguon" };
     if (h === "#/cai-dat") return { name: "caidat" };
     if ((m = /^#\/ngay\/(\d{1,4})$/.exec(h))) return { name: "home", tab: "", day: clamp(+m[1], 0, MAX_DAY) };
@@ -198,7 +203,8 @@
     return '<svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + "</svg>";
   }
   function renderTabs(r) {
-    var active = r.name === "home" ? r.tab : r.name === "bai" ? (S.byId[r.id] ? tabOfCat(S.byId[r.id].category).id : "") : "cai-dat";
+    var active = r.name === "home" ? r.tab : r.name === "bai" ? (S.byId[r.id] ? tabOfCat(S.byId[r.id].category).id : "") :
+      r.name === "hoc" ? (S.les[r.id] ? S.les[r.id].t : "") : r.name === "khoa" ? (r.tab || "cai-dat") : "cai-dat";
     var keepDay = r.name === "home" ? r.day : null;
     function link(id, href, name, icon) {
       var on = id === active;
@@ -214,6 +220,8 @@
     var r = parseRoute();
     renderTabs(r);
     if (r.name === "bai") renderArticle(r.id);
+    else if (r.name === "hoc") renderLesson(r.id);
+    else if (r.name === "khoa") { S.lastHome = location.hash; renderCourse(r.src, r.tab); }
     else if (r.name === "nguon") renderAbout();
     else if (r.name === "caidat") renderSettings();
     else { S.lastHome = tabHash(r.tab, r.day); renderHome(tabById(r.tab), r.day); }
@@ -221,10 +229,11 @@
   }
 
   /* ---------- trang chính ---------- */
-  function notices() {
+  // noEmpty: tab đã có lộ trình học thì không báo "Chưa có bài".
+  function notices(noEmpty) {
     var h = "";
     if (S.sample) h += '<div class="banner warn"><b>Đang hiện bài MẪU</b>Nội dung chỉ là chữ giữ chỗ để thử giao diện, không phải thông tin nuôi con thật.</div>';
-    if (!S.articles.length) h += '<div class="banner"><b>Chưa có bài</b>Thư mục content chưa có bài nào. Để thử giao diện, chạy <code>node tools/tao-mau.mjs</code> rồi tải lại trang.</div>';
+    if (!S.articles.length && !noEmpty) h += '<div class="banner"><b>Chưa có bài</b>Thư mục content chưa có bài nào. Để thử giao diện, chạy <code>node tools/tao-mau.mjs</code> rồi tải lại trang.</div>';
     if (S.errors.length) h += '<div class="banner no"><b>Có lỗi khi đọc dữ liệu</b>' + S.errors.slice(0, 5).map(esc).join("<br>") + (S.errors.length > 5 ? "<br>…" : "") + "</div>";
     return h;
   }
@@ -286,7 +295,7 @@
       '<span class="sep"></span>' +
       (inRange && !isToday ? '<button class="tbtn" type="button" data-act="today">Về hôm nay</button>' : "") +
       "</div></div></section>" +
-      notices() +
+      notices(!!(tab.cats && khTab(tab.id))) +
       '<div class="search"><label class="sr-only" for="q">Tìm ' + esc(where) + "</label>" +
       '<input id="q" type="search" placeholder="Tìm ' + esc(where) + '" autocomplete="off" value="' + esc(S.q) + '">' +
       '<button class="clear" type="button" data-act="clear-q" aria-label="Xoá tìm kiếm"' + (S.q ? "" : " hidden") + ">×</button></div>" +
@@ -310,6 +319,9 @@
     var h = "";
 
     if (words.length) {
+      var lh = lessonHits(tab, words, day);
+      if (lh.length) h += '<div class="sec-h"><h2>Bài học khớp “' + esc(S.q.trim()) + '”</h2><span class="note">' + lh.length + " bài học</span></div>" +
+        '<ol class="les-list card">' + lh.map(function (l) { return lessonRow(l, day, l._refs.length); }).join("") + "</ol>";
       var hits = S.articles.filter(function (a) { return words.every(function (w) { return a._text.indexOf(w) >= 0; }); });
       var pool = hits.filter(function (a) { return inTab(tab, a); });
       pool.sort(function (a, b) { return dist(a) - dist(b) || a.title.localeCompare(b.title, "vi"); });
@@ -318,14 +330,16 @@
         var n = hits.filter(function (a) { return inTab(t, a); }).length;
         return n ? '<a class="chip" href="' + tabHash(t.id, parseRoute().day) + '">' + esc(t.name) + ' <span class="n">' + n + "</span></a>" : "";
       }).join("");
-      h += '<div class="sec-h"><h2>Kết quả tìm “' + esc(S.q.trim()) + '”</h2><span class="note">' + pool.length + " bài</span></div>" +
-        (pool.length ? arts(pool, range) : '<p class="muted">Không thấy bài nào khớp' + (tab.cats ? " trong " + esc(tab.name) : "") + ".</p>") +
+      if (pool.length || !lh.length) h += '<div class="sec-h"><h2>' + (lh.length ? "Bài theo ngày tuổi" : "Kết quả tìm “" + esc(S.q.trim()) + "”") + '</h2><span class="note">' + pool.length + " bài</span></div>" +
+        (pool.length ? arts(pool, range) : '<p class="muted">Không thấy bài nào khớp' + (tab.cats ? " trong " + esc(tab.name) : "") + ".</p>");
+      h +=
         (links ? '<div class="stack other-hits" style="width:100%;gap:8px"><span class="note">Cũng có ở tab khác:</span><div class="chips">' + links + "</div></div>" : "");
       area.innerHTML = h;
       return;
     }
 
     var today = S.articles.filter(function (a) { return inTab(tab, a) && a.day_from <= day && day <= a.day_to; });
+    if (tab.cats) h += pathHtml(tab, day);
     if (!tab.cats) {
       // Trang chủ: mỗi tab nội dung vài bài cho ngày này, kèm link xem hết trong tab đó.
       TABS.forEach(function (t) {
@@ -339,7 +353,7 @@
       if (rest.length) h += '<section class="home-sec stack" style="width:100%"><div class="sec-h"><h2>Bài khác</h2></div>' + arts(rest) + "</section>";
     } else if (tab.cats.length > 1) {
       // Tab gom nhiều nhóm: chia theo nhóm, có tiêu đề nhỏ.
-      h += '<div class="sec-h"><h2>' + esc(tab.name) + " · ngày " + day + '</h2><span class="note">' + today.length + " bài</span></div>";
+      h += '<div class="sec-h"><h2>Bài theo ngày tuổi · ngày ' + day + '</h2><span class="note">' + today.length + " bài</span></div>";
       tab.cats.forEach(function (c) {
         var list = today.filter(function (a) { return a.category === c; }).sort(byLen);
         if (list.length) h += '<h3 class="sub-h">' + esc(catName(c)) + ' <span class="note">' + list.length + "</span></h3>" + arts(list);
@@ -347,7 +361,7 @@
       if (!today.length) h += '<p class="muted">Chưa có bài ' + esc(tab.name.toLowerCase()) + " cho ngày này.</p>";
     } else {
       today.sort(byLen);
-      h += '<div class="sec-h"><h2>' + esc(tab.name) + " · ngày " + day + '</h2><span class="note">' + today.length + " bài</span></div>" +
+      h += '<div class="sec-h"><h2>Bài theo ngày tuổi · ngày ' + day + '</h2><span class="note">' + today.length + " bài</span></div>" +
         (today.length ? arts(today) : '<p class="muted">Chưa có bài ' + esc(tab.name.toLowerCase()) + " cho ngày này.</p>");
     }
 
@@ -448,6 +462,276 @@
     btn.setAttribute("aria-expanded", "true");
   }
 
+  /* ---------- lộ trình học và học liệu (content/khung.json + content/hoc-lieu.json) ---------- */
+  // khung.json: tab → chặng → bài học → mục; mỗi mục chứa mã học liệu "nguồn:mã".
+  // hoc-lieu.json: danh sách học liệu từ các nguồn (video, ảnh, phần sách), sinh bởi tools/tao-hoc-lieu.mjs.
+  var KEY_SRC = "cam-nang-be-nguon";
+  var KIND_HL = { video: "Video", anh: "Ảnh", short: "Video ngắn", sach: "Sách" };
+  function loadHoc() {
+    return Promise.all([fetchJson("content/khung.json"), fetchJson("content/hoc-lieu.json")]).then(function (rs) {
+      if (rs[0].missing || rs[1].missing) return;
+      indexHoc(rs[0].data || {}, rs[1].data || {});
+    }, function (err) { S.errors.push("Học liệu: " + err.message); });
+  }
+  function indexHoc(kh, hl) {
+    S.kh = kh; S.items = {}; S.srcList = []; S.srcById = {}; S.les = {}; S.refLes = {};
+    (Array.isArray(hl.sources) ? hl.sources : []).forEach(function (s) {
+      if (s && s.id) { S.srcById[s.id] = s; S.srcList.push(s); }
+    });
+    S.itemList = (Array.isArray(hl.items) ? hl.items : []).filter(function (it) {
+      if (!it || !it.ref || !S.srcById[it.src] || typeof it.title !== "string") return false;
+      S.items[it.ref] = it;
+      return true;
+    });
+    function keep(list) { return (Array.isArray(list) ? list : []).filter(function (r) { return S.items[r]; }); }
+    (Array.isArray(kh.tabs) ? kh.tabs : []).forEach(function (t) {
+      t.modules = Array.isArray(t.modules) ? t.modules : [];
+      t.modules.forEach(function (m) {
+        m.lessons = Array.isArray(m.lessons) ? m.lessons : [];
+        m.lessons.forEach(function (l) {
+          if (!l || !l.id || S.les[l.id]) return;
+          l.sections = (Array.isArray(l.sections) ? l.sections : []).map(function (s) { return { title: s.title, items: keep(s.items) }; });
+          l.more = keep(l.more);
+          l.tags = Array.isArray(l.tags) ? l.tags : [];
+          l.notes = Array.isArray(l.notes) ? l.notes : [];
+          l._refs = [].concat.apply([], l.sections.map(function (s) { return s.items; })).concat(l.more);
+          l._text = fold([l.title, l.ask].concat(l.sections.map(function (s) { return s.title; }), l._refs.map(function (r) { return S.items[r].title; })).join(" "));
+          S.les[l.id] = { l: l, m: m, t: t.tab };
+          l._refs.forEach(function (r) { (S.refLes[r] = S.refLes[r] || []).indexOf(l.id) < 0 && S.refLes[r].push(l.id); });
+        });
+      });
+    });
+    S.src = load(KEY_SRC) || "";
+    if (!S.srcById[S.src]) S.src = "";
+  }
+  function khTab(id) {
+    var ts = S.kh && Array.isArray(S.kh.tabs) ? S.kh.tabs : [];
+    for (var i = 0; i < ts.length; i++) if (ts[i].tab === id) return ts[i];
+    return null;
+  }
+  function tabLessons(kt) { return [].concat.apply([], kt.modules.map(function (m) { return m.lessons.filter(function (l) { return S.les[l.id] && S.les[l.id].l === l; }); })); }
+  function bySrc(refs, src) { return src ? refs.filter(function (r) { return S.items[r].src === src; }) : refs; }
+  function countBy(refs) {
+    var c = {};
+    refs.forEach(function (r) { var s = S.items[r].src; c[s] = (c[s] || 0) + 1; });
+    return c;
+  }
+  function isSocial(src) { var s = S.srcById[src]; return s && s.kind !== "sach"; }
+
+  // Khoảng ngày → chữ: 0–89 → "0–3 tháng", 730–1094 → "2–3 tuổi".
+  function spanText(a, b) {
+    function unit(d) {
+      if (d < 56) return [Math.round(d / 7), "tuần"];
+      var mo = Math.round(d / 30.4375);
+      return mo >= 24 && mo % 12 === 0 ? [mo / 12, "tuổi"] : [mo, "tháng"];
+    }
+    if (a <= 0 && b >= MAX_DAY) return "0–3 tuổi";
+    var y = unit(b + 1);
+    if (a <= 0) return "0–" + y[0] + " " + y[1];
+    var x = unit(a);
+    return x[1] === y[1] ? x[0] + "–" + y[0] + " " + y[1] : x[0] + " " + x[1] + "–" + y[0] + " " + y[1];
+  }
+  function viewsText(n) {
+    if (!n) return "";
+    if (n >= 1e6) return (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " triệu lượt xem";
+    if (n >= 1e3) return Math.round(n / 1e3) + " nghìn lượt xem";
+    return n + " lượt xem";
+  }
+  function srcLink(s) {
+    var u = s && safeUrl(s.url);
+    return u ? ' <a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(s.publisher) + (s.title ? ": " + esc(s.title) : "") + " ↗</a>" : "";
+  }
+
+  // Thanh chọn nguồn. counts: số học liệu mỗi nguồn trong phạm vi đang xem.
+  function srcChips(counts, total) {
+    var h = '<button class="chip' + (!S.src ? " on" : "") + '" type="button" data-act="src" data-src="" aria-pressed="' + !S.src + '">Tất cả nguồn <span class="n">' + total + "</span></button>";
+    S.srcList.forEach(function (s) {
+      var n = counts[s.id] || 0, on = S.src === s.id;
+      if (!n && !on) return;
+      h += '<button class="chip' + (on ? " on" : "") + '" type="button" data-act="src" data-src="' + esc(s.id) + '" aria-pressed="' + on + '">' + esc(s.short) + ' <span class="n">' + n + "</span></button>";
+    });
+    return '<div class="chips src-chips" role="group" aria-label="Lọc theo nguồn">' + h + "</div>";
+  }
+
+  function lessonRow(l, day, n) {
+    var fit = day != null && l.day_from <= day && day <= l.day_to;
+    return '<li><a class="les-row' + (fit ? " fit" : "") + '" href="#/hoc/' + encodeURIComponent(l.id) + '">' +
+      '<span class="les-t">' + esc(l.title) + "</span>" +
+      '<span class="les-m">' + esc(spanText(l.day_from, l.day_to)) + " · " + (n ? n + " học liệu" : "chưa có học liệu") +
+      (l.tags.indexOf("me") >= 0 ? ' · <span class="pill tag-me">mẹ</span>' : "") +
+      (fit ? ' · <span class="pill ok">Hợp tuổi</span>' : "") + "</span></a></li>";
+  }
+
+  // Lộ trình học trong một tab nội dung.
+  function pathHtml(tab, day) {
+    var kt = khTab(tab.id);
+    if (!kt) return "";
+    var all = [].concat.apply([], tabLessons(kt).map(function (l) { return l._refs; }));
+    var uniq = all.filter(function (r, i) { return all.indexOf(r) === i; });
+    var src = S.src, shown = 0, nItems = bySrc(uniq, src).length;
+    var mods = kt.modules.map(function (m, mi) {
+      var rows = m.lessons.map(function (l) {
+        var n = bySrc(l._refs, src).length;
+        if (src && !n) return "";
+        shown++;
+        return lessonRow(l, day, n);
+      }).join("");
+      if (!rows) return "";
+      return '<section class="card mod"><div class="mod-h"><span class="kick">Chặng ' + (mi + 1) + "</span><h3>" + esc(m.title) + "</h3>" +
+        (m.intro ? '<p class="note">' + esc(m.intro) + "</p>" : "") + '</div><ol class="les-list">' + rows + "</ol></section>";
+    }).join("");
+    var s = S.srcById[src];
+    return '<section class="path stack" style="width:100%" aria-label="Lộ trình học">' +
+      '<div class="sec-h"><h2>Lộ trình học</h2><span class="note">' + shown + " bài · " + nItems + " học liệu</span></div>" +
+      srcChips(countBy(uniq), uniq.length) +
+      (s ? '<div class="banner src-banner"><b>Đang xem học liệu của ' + esc(s.short) + "</b>" + esc(s.about || "") +
+        ' <a class="linkbtn" href="#/' + esc(tab.id) + "/khoa/" + esc(s.id) + '">Xem trọn khóa ' + esc(s.short) + " trong " + esc(tab.name) + " ›</a></div>" : "") +
+      (S.kh.status === "draft" ? '<p class="note">Khung bài và cách xếp học liệu là bản nháp, chưa được duyệt.</p>' : "") +
+      (mods || '<p class="muted">Nguồn này chưa có học liệu trong ' + esc(tab.name) + ".</p>") +
+      "</section>";
+  }
+
+  // Bài học khớp từ tìm kiếm (trong một tab, hoặc mọi tab ở Trang chủ).
+  function lessonHits(tab, words, day) {
+    if (!S.kh) return [];
+    return Object.keys(S.les).map(function (id) { return S.les[id]; }).filter(function (x) {
+      return (!tab.cats || x.t === tab.id) && words.every(function (w) { return x.l._text.indexOf(w) >= 0; });
+    }).map(function (x) { return x.l; }).sort(function (a, b) {
+      function dist(l) { return day < l.day_from ? l.day_from - day : day > l.day_to ? day - l.day_to : 0; }
+      return dist(a) - dist(b);
+    });
+  }
+
+  function itemHtml(ref, opts) {
+    var it = S.items[ref], s = S.srcById[it.src], url = safeUrl(it.url);
+    var meta = [];
+    if (it.code) meta.push(it.code + (it.pages ? ", trang " + it.pages : ""));
+    if (it.date) meta.push(viDate(it.date));
+    else if (it.date_est) meta.push(/^khoảng/.test(it.date_est) ? it.date_est : "khoảng " + it.date_est);
+    if (it.dur) meta.push(it.dur === "Short" ? "video ngắn" : it.dur);
+    if (it.views) meta.push(viewsText(it.views));
+    var note = S.kh && S.kh.item_notes ? S.kh.item_notes[ref] : null;
+    var inLes = opts && opts.lessons ? (S.refLes[ref] || []).filter(function (id) { return !opts.tab || S.les[id].t === opts.tab; }) : [];
+    var unused = opts && opts.lessons && S.kh && S.kh.not_used ? S.kh.not_used[ref] : null;
+    return '<li class="hl' + (it.flag === "khong-hop" ? " off" : "") + '">' +
+      '<div class="hl-meta"><span class="pill src src-' + esc(it.src) + '">' + esc(s.short) + "</span>" +
+      '<span class="pill">' + esc(KIND_HL[it.kind] || it.kind) + "</span>" +
+      (it.me ? '<span class="pill tag-me">mẹ</span>' : "") +
+      (it.flag && it.flag !== "dung-duoc" ? '<span class="pill ' + (it.flag === "khong-hop" ? "no" : "warn") + '">' + esc(it.flag_text || it.flag) + "</span>" : "") +
+      (meta.length ? '<span class="when">' + esc(meta.join(" · ")) + "</span>" : "") + "</div>" +
+      (url ? '<a class="hl-t" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + ' <span aria-hidden="true">↗</span></a>'
+        : '<span class="hl-t">' + esc(it.title) + "</span>") +
+      (it.flag_note ? '<p class="hl-note">' + esc(it.flag_note) + (it.flag_src ? '<span class="hl-src">Nguồn:' + srcLink(it.flag_src) + "</span>" : "") + "</p>" : "") +
+      (note ? '<p class="hl-note warn">' + esc(note.text) + (note.src ? '<span class="hl-src">Nguồn:' + srcLink(note.src) + "</span>" : "") + "</p>" : "") +
+      (inLes.length ? '<p class="hl-in">Trong bài: ' + inLes.map(function (id) { return '<a href="#/hoc/' + encodeURIComponent(id) + '">' + esc(S.les[id].l.title) + "</a>"; }).join(", ") + "</p>" : "") +
+      (unused ? '<p class="hl-in">Không dùng: ' + esc(unused) + "</p>" : "") +
+      (opts && opts.lessons && !inLes.length && !unused ? '<p class="hl-in">Chưa xếp vào bài nào.</p>' : "") +
+      "</li>";
+  }
+  function itemList(refs, opts) { return '<ol class="hls">' + refs.map(function (r) { return itemHtml(r, opts); }).join("") + "</ol>"; }
+  function socialBanner() {
+    return '<div class="banner warn"><b>Video mạng xã hội chỉ để tham khảo</b>Video giúp xem cách làm. Lời khuyên trong video chưa được kiểm chứng; điều gì liên quan sức khỏe của bé, hãy đối chiếu nguồn chính thống hoặc hỏi bác sĩ.</div>';
+  }
+
+  /* ---------- trang bài học ---------- */
+  function renderLesson(id) {
+    var x = S.les[id];
+    if (!x) {
+      $app.innerHTML = '<div class="stack"><a class="linkbtn back" href="' + esc(S.lastHome) + '">‹ Quay lại</a>' +
+        '<div class="card empty" style="width:100%"><h1>Không tìm thấy bài học</h1><p class="muted">Bài học này có thể đã đổi tên hoặc bị xoá.</p></div></div>';
+      return;
+    }
+    var l = x.l, tab = tabById(x.t) || TABS[0], src = S.src;
+    var shown = bySrc(l._refs, src);
+    var hasSocial = shown.some(function (r) { return isSocial(S.items[r].src); });
+    var notes = l.notes.map(function (n) {
+      return '<div class="banner ' + (n.kind === "warn" ? "warn" : "") + '"><b>' + (n.kind === "warn" ? "Lưu ý theo khuyến cáo hiện nay" : "Ghi chú") + "</b>" + esc(n.text) +
+        (n.src ? '<span class="hl-src">Nguồn:' + srcLink(n.src) + "</span>" : "") + "</div>";
+    }).join("");
+    var secs = l.sections.map(function (s, i) {
+      var refs = bySrc(s.items, src);
+      return '<section class="les-sec stack" style="width:100%"><h2><span class="idx">' + (i + 1) + "</span>" + esc(s.title) + "</h2>" +
+        (refs.length ? itemList(refs) : '<p class="muted">' + (src && s.items.length ? "Nguồn đang chọn không có học liệu cho mục này." : "Chưa có học liệu cho mục này.") + "</p>") + "</section>";
+    }).join("");
+    var more = bySrc(l.more, src);
+    $app.innerHTML =
+      '<article class="stack">' +
+      '<a class="linkbtn back" href="' + esc(S.lastHome) + '">‹ Quay lại</a>' +
+      '<header class="art-head">' +
+      '<div class="art-meta"><span class="pill cat">' + esc(tab.name) + '</span><span class="pill cat cat-' + esc(l.category) + '">' + esc(catName(l.category)) + "</span>" +
+      (l.tags.indexOf("me") >= 0 ? '<span class="pill tag-me">mẹ</span>' : "") +
+      '<span class="when">' + esc(spanText(l.day_from, l.day_to)) + " · " + esc(x.m.title) + "</span></div>" +
+      "<h1>" + esc(l.title) + "</h1>" + (l.ask ? '<p class="lede">' + esc(l.ask) + "</p>" : "") + "</header>" +
+      (S.kh.status === "draft" ? '<div class="banner warn"><b>Bản nháp, chưa duyệt</b>Khung bài và cách xếp học liệu chưa được duyệt.</div>' : "") +
+      notes +
+      (l._refs.length ? srcChips(countBy(l._refs), l._refs.length) : "") +
+      (hasSocial ? socialBanner() : "") +
+      secs +
+      (more.length ? '<section class="les-sec stack" style="width:100%"><h2>Đọc thêm từ sách</h2>' + itemList(more) + "</section>" : "") +
+      '<p class="note disclaimer">Nội dung chỉ mang tính tham khảo, không thay bác sĩ. Bé có dấu hiệu bất thường: đưa bé đi khám ngay.</p>' +
+      "</article>";
+  }
+
+  /* ---------- trang trọn khóa của một nguồn ---------- */
+  function renderCourse(srcId, tabId) {
+    var s = S.srcById[srcId], tab = tabId ? tabById(tabId) : null;
+    if (!s) {
+      $app.innerHTML = '<div class="stack"><a class="linkbtn back" href="' + esc(S.lastHome) + '">‹ Quay lại</a>' +
+        '<div class="card empty" style="width:100%"><h1>Không tìm thấy nguồn</h1></div></div>';
+      return;
+    }
+    var mine = S.itemList.filter(function (it) { return it.src === srcId; }).map(function (it) { return it.ref; });
+    var scopes = '<a class="chip' + (!tab ? " on" : "") + '" href="#/khoa/' + esc(srcId) + '">Cả 3 phần</a>' +
+      TABS.filter(function (t) { return t.cats && khTab(t.id); }).map(function (t) {
+        var n = mine.filter(function (r) { return (S.refLes[r] || []).some(function (id) { return S.les[id].t === t.id; }); }).length;
+        return '<a class="chip' + (tab === t ? " on" : "") + '" href="#/' + t.id + "/khoa/" + esc(srcId) + '">' + esc(t.name) + ' <span class="n">' + n + "</span></a>";
+      }).join("");
+    var body = "", count = 0;
+    if (s.kind === "sach") {
+      // Sách: theo thứ tự trong sách, kèm bài học chứa từng phần.
+      var refs = mine.filter(function (r) { return !tab || (S.refLes[r] || []).some(function (id) { return S.les[id].t === tab.id; }); });
+      count = refs.length;
+      body = refs.length ? itemList(refs, { lessons: true, tab: tab && tab.id }) : '<p class="muted">Sách này chưa có phần nào trong ' + esc(tab ? tab.name : "cẩm nang") + ".</p>";
+    } else {
+      // Video: theo lộ trình của cẩm nang, đánh số liên tục; cuối cùng là phần chưa xếp.
+      var seen = {};
+      (S.kh.tabs || []).forEach(function (kt) {
+        if (tab && kt.tab !== tab.id) return;
+        var t = tabById(kt.tab);
+        var part = kt.modules.map(function (m) {
+          var ls = m.lessons.map(function (l) {
+            var refs = bySrc(l._refs, srcId).filter(function (r) { return !seen[r]; });
+            if (!refs.length) return "";
+            refs.forEach(function (r) { seen[r] = 1; });
+            count += refs.length;
+            return '<h4 class="crs-les"><a href="#/hoc/' + encodeURIComponent(l.id) + '">' + esc(l.title) + '</a> <span class="note">' + esc(spanText(l.day_from, l.day_to)) + " · " + refs.length + "</span></h4>" + itemList(refs);
+          }).join("");
+          return ls ? '<h3 class="crs-mod">' + esc(m.title) + "</h3>" + ls : "";
+        }).join("");
+        if (part) body += '<section class="crs-tab stack" style="width:100%">' + (tab ? "" : '<h2>' + esc(t ? t.name : kt.tab) + "</h2>") + part + "</section>";
+      });
+      if (!tab) {
+        var rest = mine.filter(function (r) { return !seen[r]; });
+        if (rest.length) {
+          count += rest.length;
+          body += '<section class="crs-tab stack" style="width:100%"><h2>Chưa xếp vào bài nào <span class="note">' + rest.length + "</span></h2>" +
+            '<p class="note">Những mục này chưa hợp với bài nào trong khung, ví dụ chăm sóc mẹ sau sinh khi chưa có nhóm riêng cho mẹ.</p>' + itemList(rest) + "</section>";
+        }
+      }
+      if (!body) body = '<p class="muted">Nguồn này chưa có học liệu trong ' + esc(tab ? tab.name : "cẩm nang") + ".</p>";
+    }
+    var url = safeUrl(s.url);
+    $app.innerHTML =
+      '<div class="stack course">' +
+      '<a class="linkbtn back" href="' + esc(tab ? "#/" + tab.id : S.lastHome) + '">‹ ' + (tab ? esc(tab.name) : "Quay lại") + "</a>" +
+      '<header class="art-head"><span class="kick">Trọn khóa' + (tab ? " trong " + esc(tab.name) : "") + "</span>" +
+      "<h1>" + esc(s.name) + "</h1>" + (s.about ? '<p class="lede">' + esc(s.about) + "</p>" : "") +
+      '<p class="note">' + count + (s.kind === "sach" ? " phần" : " học liệu") + (url ? ' · <a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Mở kênh gốc ↗</a>' : "") + "</p></header>" +
+      '<div class="chips" role="group" aria-label="Phạm vi">' + scopes + "</div>" +
+      (s.kind !== "sach" ? socialBanner() : "") +
+      body + "</div>";
+  }
+
   /* ---------- trang Về nguồn ---------- */
   function renderAbout() {
     var stages = (S.man ? S.man.stages : []).map(function (s) {
@@ -469,6 +753,11 @@
       "<li>CDC, AAP (HealthyChildren.org), NHS, Mayo Clinic, Raising Children Network, Zero to Three.</li>" +
       "<li>Sách chỉ dùng làm nguồn bổ trợ, ghi đủ tên sách, tác giả, năm và trang.</li></ul>" +
       "<p>Không dùng blog cá nhân, diễn đàn, bài quảng cáo sữa hay thực phẩm, bài không rõ tác giả hoặc cơ quan.</p>" +
+      "<h2>Học liệu trong lộ trình học</h2>" +
+      "<p>Mỗi tab Chăm sóc, Dinh dưỡng, Giáo dục có lộ trình học: các chặng, mỗi chặng gồm các bài học do cẩm nang dựng sẵn. Trong mỗi bài học là video, ảnh hoặc phần sách lấy từ nhiều nguồn, xếp vào đúng mục.</p>" +
+      "<ul><li>Video mạng xã hội (TikTok, YouTube) chỉ để tham khảo cách làm, không phải nguồn chính thống.</li>" +
+      "<li>Phần sách ghi rõ chỗ đã cũ hoặc cần đối chiếu, kèm khuyến cáo hiện nay và nguồn.</li>" +
+      "<li>Có thể lọc theo nguồn, hoặc xem trọn khóa của một nguồn trong tab Cài đặt.</li></ul>" +
       "<h2>Giai đoạn</h2><p class=\"note\">Ngày tuổi tính từ ngày sinh là ngày 0.</p><div class=\"stages\">" + stages + "</div>" +
       "<h2>Quyền riêng tư</h2><p>Ngày sinh và tên bé chỉ lưu trong trình duyệt trên máy này, không gửi đi đâu. Xoá bé trong ô “Sửa” sẽ xoá khỏi máy.</p>" +
       "</div>";
@@ -506,6 +795,11 @@
       '<p>Cẩm nang hiện có ' + S.articles.length + " bài" + (S.sample ? " (bài MẪU để thử giao diện)" : "") + ".</p>" +
       '<a class="linkbtn" href="#/ve-nguon">Về nguồn và nguyên tắc viết bài ›</a>' +
       "</section>" +
+      (S.srcList.length ? '<section class="card set-sec" aria-labelledby="setHoc"><h2 id="setHoc">Học liệu theo nguồn</h2>' +
+        '<p class="muted">Xem trọn khóa của từng nguồn, xếp theo lộ trình của cẩm nang.</p><ul class="set-srcs">' +
+        S.srcList.map(function (s) {
+          return '<li><a class="linkbtn" href="#/khoa/' + esc(s.id) + '">' + esc(s.name) + ' ›</a><span class="note">' + S.itemList.filter(function (it) { return it.src === s.id; }).length + (s.kind === "sach" ? " phần" : " học liệu") + "</span></li>";
+        }).join("") + "</ul></section>" : "") +
       "</div>";
   }
 
@@ -603,6 +897,7 @@
     else if (act === "edit-baby-id") openModal(t.getAttribute("data-id"));
     else if (act === "theme") { setTheme(t.getAttribute("data-theme")); render(false); }
     else if (act === "cite") toggleCite(t);
+    else if (act === "src") { S.src = t.getAttribute("data-src") || ""; store(KEY_SRC, S.src || null); var y = window.scrollY; render(false); window.scrollTo(0, y); }
     else if (act === "goto-src") {
       var li = document.getElementById("nguon-" + t.getAttribute("data-n"));
       if (li) {
@@ -642,7 +937,7 @@
   /* ---------- khởi động ---------- */
   window.addEventListener("hashchange", function () { render(true); });
   loadBabies();
-  loadContent().then(function () { render(false); }, function (err) {
+  Promise.all([loadContent(), loadHoc()]).then(function () { render(false); }, function (err) {
     var fileHint = location.protocol === "file:" ? " Hãy mở app qua một máy chủ web (ví dụ <code>npx http-server</code>) vì trình duyệt không cho đọc file khi mở thẳng index.html." : "";
     $app.innerHTML = '<div class="banner no"><b>Không tải được dữ liệu</b>' + esc(err.message) + "." + fileHint + "</div>";
   });
