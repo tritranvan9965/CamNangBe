@@ -16,3 +16,4 @@ File gốc (PDF…) không đưa vào repo vì repo công khai; tất cả đư�
 | Thư mục | Loại | Tên | Ngày nhận |
 |---|---|---|---|
 | [sach-dinh-duong-me-cho-con-bu](sach-dinh-duong-me-cho-con-bu/) | Sách PDF | Dinh dưỡng cho mẹ trong thời kỳ cho con bú (Thực phẩm Cộng đồng, 2017) | 2026-12-13 |
+| [sach-de-con-duoc-om-1](sach-de-con-duoc-om-1/) | Sách PDF (scan) | Để con được ốm, tập 1 (Nhã Nam, 2016) | 2026-12-13 |
