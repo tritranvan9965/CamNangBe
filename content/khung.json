@@ -1,6 +1,7 @@
 {
  "note": "Khung bài do Claude dựng (tên bài, câu hỏi, bố cục, lộ trình) và học liệu gắn vào từng mục. Sửa tay được. Kiểm tra bằng: node tools/validate-khung.mjs",
  "status": "draft",
+ "duyet_note": "Nhãn duyệt cho từng học liệu, dạng \"nguồn:mã\": \"nhãn\". Nhãn: da-duyet (Tri đã duyệt, tích xanh), chuyen-gia (chuyên gia đã duyệt), can-sua (cần sửa hoặc đối chiếu lại), khong-dung (không nên làm theo). Học liệu không có ở đây là chưa duyệt (chấm than vàng).",
  "updated": "2026-12-14",
  "tabs": [
   {
@@ -2257,5 +2258,6 @@
   "ddm:DDM-02": "Không hợp: bằng chứng yếu (cỏ cà ri để tăng sữa).",
   "ddm:DDM-03": "Không hợp: bia không phải cách tăng sữa.",
   "ddm:DDM-19": "Không hợp: bảng khẩu phần của Mỹ; nên thay bằng bảng của Viện Dinh dưỡng."
- }
+ },
+ "duyet": {}
 }

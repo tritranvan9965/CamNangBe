@@ -51,9 +51,12 @@ quá giờ) và mở được. Nhiều trang như WHO, CDC hay chặn máy tự 
   (tên, câu hỏi, khoảng ngày, nhóm, nhãn `me` cho nội dung về mẹ, ghi chú theo khuyến cáo hiện nay kèm nguồn) và mỗi bài học
   chia thành mục. Mỗi mục chứa mã học liệu dạng `nguồn:mã`, ví dụ `tt:7668…` hay `dcdo:DCDO-25`. File này sửa tay.
   `item_notes` là ghi chú cho từng học liệu, `not_used` là học liệu cố ý không dùng.
+  `duyet` là nhãn duyệt của từng học liệu, dạng `"nguồn:mã": "nhãn"`. Nhãn: `da-duyet` (Tri đã duyệt, tích xanh),
+  `chuyen-gia` (chuyên gia đã duyệt), `can-sua` (cần sửa hoặc đối chiếu lại), `khong-dung` (không nên làm theo).
+  Học liệu không có trong `duyet` hiện chấm than vàng (chưa duyệt).
 - `content/hoc-lieu.json`: danh sách học liệu từ các nguồn trong `nguon/` (video, ảnh, phần sách), sinh bằng
   `tools/tao-hoc-lieu.mjs`, đừng sửa tay. Video mạng xã hội chỉ để tham khảo, không phải nguồn chính thống.
-  Trong app: mỗi tab có "Lộ trình học" lọc được theo nguồn; `#/hoc/<id>` là một bài học; `#/khoa/<nguồn>` và
+  Trong app: mỗi tab có "Lộ trình học" với nút lọc theo nguồn; `#/hoc/<id>` là một bài học; `#/khoa/<nguồn>` và
   `#/<tab>/khoa/<nguồn>` là trọn khóa của một nguồn (cả cẩm nang hoặc trong một tab).
 - `manifest.webmanifest`, `icons/`: thông tin để cài lên màn hình điện thoại.
 - `content/manifest.json`: danh sách file bài (`files`), file bài mẫu (`sample_files`), giai đoạn và nhóm bài.
