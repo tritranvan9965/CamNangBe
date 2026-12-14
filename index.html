@@ -71,10 +71,10 @@
 <script src="app.js"></script>
 <script>
 /* Lần mở đầu tiên sau khi app cập nhật: service worker cũ có thể đưa app.js cũ không hợp với trang mới.
-   Khi đó nhờ service worker cập nhật rồi tải lại trang một lần. Số "v3" phải giống APP_VERSION trong app.js. */
+   Khi đó nhờ service worker cập nhật rồi tải lại trang một lần. Số "v4" phải giống APP_VERSION trong app.js. */
 (function () {
-  if (window.CAM_NANG_BE_APP === "v3" || !("serviceWorker" in navigator) || !navigator.serviceWorker.controller) return;
-  try { if (sessionStorage.getItem("cam-nang-be-reload") === "v3") return; sessionStorage.setItem("cam-nang-be-reload", "v3"); } catch (e) { return; }
+  if (window.CAM_NANG_BE_APP === "v4" || !("serviceWorker" in navigator) || !navigator.serviceWorker.controller) return;
+  try { if (sessionStorage.getItem("cam-nang-be-reload") === "v4") return; sessionStorage.setItem("cam-nang-be-reload", "v4"); } catch (e) { return; }
   var done = false;
   function again() { if (!done) { done = true; location.reload(); } }
   navigator.serviceWorker.addEventListener("controllerchange", again);

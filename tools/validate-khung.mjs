@@ -76,6 +76,11 @@ for (const [r, n] of Object.entries(kh.item_notes || {})) {
   if (!items.has(r)) err("item_notes", `học liệu không tồn tại: ${r}`);
   checkNote(`item_notes ${r}`, n);
 }
+const NHAN = ["cho-duyet", "da-duyet", "chuyen-gia", "can-sua", "khong-dung"];
+for (const [r, m] of Object.entries(kh.duyet || {})) {
+  if (!items.has(r)) err("duyet", `học liệu không tồn tại: ${r}`);
+  if (!NHAN.includes(m)) err("duyet", `${r}: nhãn "${m}" không có, dùng một trong ${NHAN.join(", ")}`);
+}
 for (const r of Object.keys(kh.not_used || {})) {
   if (!items.has(r)) err("not_used", `học liệu không tồn tại: ${r}`);
   if (used.has(r)) err("not_used", `${r} ghi là không dùng nhưng vẫn nằm trong bài`);
