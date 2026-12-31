@@ -59,8 +59,10 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 | Y028 | Kích thích giác quan (nhìn, chạm) và chơi với bé trong những tháng đầu | 0–179 (g01–g07) | phat-trien | 1 Ghi nhận | [K01](#k01) |
 | Y029 | Cho bé xem tivi, điện thoại, video: bao nhiêu là vừa theo từng tuổi | 0–1094 (g01–g12) | day-con | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
 | Y030 | Giúp bé tập nói: mốc ngôn ngữ theo tuổi, trò chuyện, đọc và hát cùng bé | 0–1094 (g01–g12) | phat-trien | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
-| Y031 | Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K02](#k02), [K03](#k03) |
+| Y031 | Chơi cùng bé để nhận biết màu sắc, con vật, số, hình khối: tuổi nào hợp, chơi thế nào | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K02](#k02), [K03](#k03), [K04](#k04) |
 | Y032 | Giúp bé thích ăn rau và trái cây; khi bé kén ăn | 180–1094 (g07–g12) | dinh-duong | 1 Ghi nhận | [K03](#k03) |
+| Y033 | Trò chơi vận động ở nhà với đồ đơn giản: thăng bằng, nhảy, bò, tung bắt, phản xạ, khéo léo đôi tay | 365–1094 (g10–g12) | phat-trien | 1 Ghi nhận | [K04](#k04) |
+| Y034 | Chơi thi đua với con: chơi theo lượt, chấp nhận thua, bố mẹ có nên cố ý thua | 730–1094 (g12) | day-con | 1 Ghi nhận | [K04](#k04) |
 
 ## Chi tiết từng ý
 
@@ -381,7 +383,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 365–1094 (g10–g12)
 - Nhóm: `phat-trien`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02), [K03](#k03). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện (K02); 61 video nhận biết trái cây, con vật, xe cộ, màu sắc, quần áo (K03).
+- Nguồn gợi ý: [K02](#k02), [K03](#k03). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện (K02); 61 video nhận biết trái cây, con vật, xe cộ, màu sắc, quần áo (K03). 8 trò chơi màu sắc, đếm của bố con (K04), ví dụ đặt bóng lên cốc cùng màu.
 - Ý chính: Trò chơi ở nhà giúp bé gọi tên đồ vật, màu, con vật (đồ chơi, tranh, đi dạo); bé thường nhận biết gì ở 1, 2, 3 tuổi.
 - Ghi chú: Tránh hứa "học sớm thì giỏi"; dựa vào mốc phát triển của nguồn y tế. Dạy chữ cái và đếm cho bé dưới 3 tuổi cần xem nguồn nói gì trước khi viết.
 
@@ -394,6 +396,26 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Nguồn gợi ý: [K03](#k03). 10 video cho bé xem về trái cây, rau củ và "cùng vào bếp", có video tên "Bí quyết giúp bé yêu rau hơn".
 - Ý chính: Cho bé làm quen rau, trái cây từ lúc ăn dặm; mời nhiều lần, cho bé chạm, gọi tên, cùng chuẩn bị món ăn; bé kén ăn thế nào là bình thường, khi nào nên đi khám.
 - Ghi chú: Video hoạt hình chỉ là gợi ý chủ đề. Nội dung lấy từ hướng dẫn dinh dưỡng trẻ nhỏ của nguồn y tế. Liên quan Y029 (xem màn hình lúc ăn).
+
+### Y033. Trò chơi vận động ở nhà với đồ đơn giản: thăng bằng, nhảy, bò, tung bắt, phản xạ, khéo léo đôi tay
+
+- Ngày ghi: 2026-12-31
+- Tuổi: ngày 365–1094 (g10–g12)
+- Nhóm: `phat-trien`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K04](#k04). 28/30 video là trò chơi ở nhà của hai bố con, dùng cốc nhựa, bóng nhỏ, gậy, băng dính màu, con lăn xốp; video được xem nhiều nhất (47 triệu) là bố quét gậy sát sàn cho bé bò, nhảy qua.
+- Ý chính: Gợi ý trò chơi vận động trong nhà theo từng giai đoạn 1–3 tuổi, kỹ năng mỗi trò luyện (thăng bằng, nhảy hai chân, bò, ném bắt, xếp chồng, nhặt đồ nhỏ), bố mẹ chơi cùng thế nào; bé này tuổi nên vận động bao lâu mỗi ngày.
+- Ghi chú: Lấy mốc vận động và thời gian vận động từ nguồn y tế (WHO khuyến nghị vận động cho trẻ dưới 5 tuổi, CDC mốc phát triển). Lưu ý an toàn: đồ nhỏ dễ hóc với bé dưới 3 tuổi, không dùng đĩa tạ, đồ nặng, chỗ cao như trong một số video.
+
+### Y034. Chơi thi đua với con: chơi theo lượt, chấp nhận thua, bố mẹ có nên cố ý thua
+
+- Ngày ghi: 2026-12-31
+- Tuổi: ngày 730–1094 (g12)
+- Nhóm: `day-con`
+- Bước: 1 Ghi nhận
+- Nguồn gợi ý: [K04](#k04). Nhiều video là bố con thi đua; một video chú thích "bố hơi ăn gian" và nói trẻ cũng cần học thua.
+- Ý chính: Trẻ 2–3 tuổi bắt đầu chơi theo lượt; cách giúp bé quen thắng thua, bình tĩnh khi thua; khen nỗ lực hơn kết quả.
+- Ghi chú: Cần nguồn về phát triển cảm xúc, xã hội (AAP HealthyChildren, CDC mốc phát triển). Chưa tìm nguồn.
 
 ## Kênh và nguồn gợi ý đã xem
 
@@ -439,3 +461,17 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Đã xem được: tiêu đề, độ dài, lượt xem của cả 72 video; ngày đăng chính xác, mô tả và phụ đề của 2 video mới nhất. Shorts không có ngày đăng.
 - Dùng thế nào: kênh không dạy bố mẹ, nên không lấy nội dung bài từ đây. Gợi ý thêm ý mới Y032 (bé thích ăn rau, trái cây; kén ăn)
   và bổ sung cho Y029, Y030, Y031.
+
+### K04
+
+- Kênh: Facebook "Tima Dushkov", https://www.facebook.com/profile.php?id=100092302239904
+- Ngày xem: 2026-12-31, Tri gửi.
+- **Kho học liệu:** [nguon/facebook-tima-dushkov](../nguon/facebook-tima-dushkov/README.md) ghi 30 reel
+  (link, chữ trên video và bản dịch, chú thích, trò chơi, lượt xem, kỹ năng, đồ dùng, mã ý tưởng).
+- Kênh là gì: một ông bố người Ukraina tự nuôi con gái, quay trò chơi vận động ở nhà với bé khoảng 2–3 tuổi. Khoảng 745 nghìn người theo dõi.
+  Video không có lời giảng, chỉ có nhạc và một dòng chữ trên hình.
+- Đã xem được: 30 reel Facebook cho xem khi chưa đăng nhập (Tri không muốn đăng nhập). Mỗi video đã xem vài khung hình để gắn nhãn theo trò chơi thật.
+  Ngày đăng chỉ biết ở video mới nhất (30/12/2026).
+- 2 video quảng cáo sách thiếu nhi.
+- Dùng thế nào: kho ý tưởng trò chơi vận động cho bé 1–3 tuổi (Y033), thêm cho Y031 (màu sắc, đếm) và ý mới Y034 (chơi thi đua, học thua).
+  Nội dung bài vẫn lấy từ nguồn y tế; một số trò dùng đĩa tạ, đồ nhỏ, chỗ cao cần cân nhắc an toàn.

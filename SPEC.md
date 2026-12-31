@@ -109,6 +109,9 @@ content/12-36-thang.json       g10–g12  (ngày 365–1094)
 content/suc-khoe-tiem-chung.json   tiêm chủng, lịch khám, dấu hiệu nguy hiểm (mọi tuổi)
 tools/validate.mjs             kiểm tra định dạng, trùng id, ý thiếu nguồn, khoảng ngày
 tools/check-sources.mjs        kiểm tra link nguồn còn mở được
+content/khung.json             lộ trình học: tab → chặng → bài học → mục → mã học liệu (sửa tay)
+content/hoc-lieu.json          học liệu từ nguon/ (sinh bằng tools/tao-hoc-lieu.mjs)
+tools/validate-khung.mjs       kiểm tra khung.json
 ```
 
 ## Giao diện (app)
@@ -116,7 +119,15 @@ tools/check-sources.mjs        kiểm tra link nguồn còn mở được
 - Phông: Be Vietnam Pro, chữ số 0-9 Inter đều cột (đoạn CSS ở `C:\Users\tritr\.claude\rules\phong-chu.md`). Làm theo skill `design-1`.
 - Màn chính: "Bé hôm nay N ngày tuổi (X tháng Y tuần)", chọn nhóm bài, danh sách bài của ngày đó, nút xem tuần trước/sau,
   ô tìm kiếm, mục "Sắp tới" (bài của 1–2 tuần tới).
+  Khung lớn "Bé hôm nay…" chỉ ở Trang chủ; các tab nội dung hiện một dải ngắn (tên bé, ngày tuổi, nút tuần trước/sau).
+- Lộ trình học: lọc theo nguồn bằng một nút lọc (bấm mới mở danh sách nguồn). Mỗi học liệu có nhãn duyệt nhỏ trước tên:
+  chấm than vàng là chưa duyệt, tích xanh là Tri đã duyệt; thêm nhãn chuyên gia duyệt, cần sửa, không nên làm theo
+  (ghi trong `duyet` của `content/khung.json`). Lưu ý theo khuyến cáo hiện nay thu gọn, bấm mới mở.
 - Bài: mỗi ý có chỉ số [1][2]; bấm hiện nguồn (đơn vị, tên, mục, link mở tab mới, ngày truy cập).
-  Cuối bài có danh sách nguồn đầy đủ. Nhãn "Bản nháp, chưa duyệt" khi `status` là `draft`.
+  Cuối bài có danh sách nguồn đầy đủ. Bài có `status` là `draft` mang nhãn chấm than vàng (chưa duyệt).
 - Lưu ngày sinh trong localStorage (bọc try/catch); cho nhập nhiều bé. Chạy offline (service worker). Đọc tốt trên điện thoại.
 - Có trang "Về nguồn" nêu nguyên tắc nguồn ở trên và lời tuyên bố không thay bác sĩ.
+- Lộ trình học (tab Chăm sóc, Dinh dưỡng, Giáo dục): tên bài, câu hỏi, bố cục và thứ tự do cẩm nang dựng; video, ảnh,
+  phần sách từ nhiều nguồn được xếp vào từng mục. Lọc được theo nguồn, và xem trọn khóa của một nguồn.
+  Video mạng xã hội chỉ là học liệu tham khảo, không thay nguồn chính thống ở trên; lời khuyên cũ hoặc trái khuyến cáo hiện nay
+  phải có ghi chú kèm nguồn chính thống.
