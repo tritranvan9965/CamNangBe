@@ -383,7 +383,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 365–1094 (g10–g12)
 - Nhóm: `phat-trien`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K02](#k02), [K03](#k03). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện (K02); 61 video nhận biết trái cây, con vật, xe cộ, màu sắc, quần áo (K03). 8 trò chơi màu sắc, đếm của bố con (K04), ví dụ đặt bóng lên cốc cùng màu.
+- Nguồn gợi ý: [K02](#k02), [K03](#k03). 23 video dạy màu, số, chữ cái, hình khối, con vật, phương tiện (K02); 61 video nhận biết trái cây, con vật, xe cộ, màu sắc, quần áo (K03). 9 trò chơi màu sắc, đếm của bố con (K04), ví dụ đặt bóng lên cốc cùng màu, thả bóng vào cốc dưới các số 1–7.
 - Ý chính: Trò chơi ở nhà giúp bé gọi tên đồ vật, màu, con vật (đồ chơi, tranh, đi dạo); bé thường nhận biết gì ở 1, 2, 3 tuổi.
 - Ghi chú: Tránh hứa "học sớm thì giỏi"; dựa vào mốc phát triển của nguồn y tế. Dạy chữ cái và đếm cho bé dưới 3 tuổi cần xem nguồn nói gì trước khi viết.
 
@@ -403,7 +403,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 365–1094 (g10–g12)
 - Nhóm: `phat-trien`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K04](#k04). 28/30 video là trò chơi ở nhà của hai bố con, dùng cốc nhựa, bóng nhỏ, gậy, băng dính màu, con lăn xốp; video được xem nhiều nhất (47 triệu) là bố quét gậy sát sàn cho bé bò, nhảy qua.
+- Nguồn gợi ý: [K04](#k04). 53/60 video là trò chơi ở nhà của hai bố con, dùng cốc nhựa, bóng nhỏ, gậy, băng dính màu, con lăn xốp; video được xem nhiều nhất (47 triệu) là bố quét gậy sát sàn cho bé bò, nhảy qua. Đợt 2 có thêm mê cung băng dính khắp phòng, kẹp bóng giữa trán hai bố con cùng đi, bịt mắt xếp cốc.
 - Ý chính: Gợi ý trò chơi vận động trong nhà theo từng giai đoạn 1–3 tuổi, kỹ năng mỗi trò luyện (thăng bằng, nhảy hai chân, bò, ném bắt, xếp chồng, nhặt đồ nhỏ), bố mẹ chơi cùng thế nào; bé này tuổi nên vận động bao lâu mỗi ngày.
 - Ghi chú: Lấy mốc vận động và thời gian vận động từ nguồn y tế (WHO khuyến nghị vận động cho trẻ dưới 5 tuổi, CDC mốc phát triển). Lưu ý an toàn: đồ nhỏ dễ hóc với bé dưới 3 tuổi, không dùng đĩa tạ, đồ nặng, chỗ cao như trong một số video.
 
@@ -413,7 +413,7 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 - Tuổi: ngày 730–1094 (g12)
 - Nhóm: `day-con`
 - Bước: 1 Ghi nhận
-- Nguồn gợi ý: [K04](#k04). Nhiều video là bố con thi đua; một video chú thích "bố hơi ăn gian" và nói trẻ cũng cần học thua.
+- Nguồn gợi ý: [K04](#k04). 7 video là bố con thi đua (ai xếp cốc, gom đồ xong trước); một video chú thích "bố hơi ăn gian" và nói trẻ cũng cần học thua.
 - Ý chính: Trẻ 2–3 tuổi bắt đầu chơi theo lượt; cách giúp bé quen thắng thua, bình tĩnh khi thua; khen nỗ lực hơn kết quả.
 - Ghi chú: Cần nguồn về phát triển cảm xúc, xã hội (AAP HealthyChildren, CDC mốc phát triển). Chưa tìm nguồn.
 
@@ -465,13 +465,13 @@ Mỗi ý trong bài vẫn phải có nguồn được phép theo mục "Nguyên 
 ### K04
 
 - Kênh: Facebook "Tima Dushkov", https://www.facebook.com/profile.php?id=100092302239904
-- Ngày xem: 2026-12-31, Tri gửi.
-- **Kho học liệu:** [nguon/facebook-tima-dushkov](../nguon/facebook-tima-dushkov/README.md) ghi 30 reel
-  (link, chữ trên video và bản dịch, chú thích, trò chơi, lượt xem, kỹ năng, đồ dùng, mã ý tưởng).
+- Ngày xem: 2026-12-31, Tri gửi link trang; 2027-01-02, Tri gửi thêm tệp 60 link reel tự lấy (30 link mới).
+- **Kho học liệu:** [nguon/facebook-tima-dushkov](../nguon/facebook-tima-dushkov/README.md) ghi 60 reel
+  (link, chữ trên video và bản dịch, chú thích, trò chơi, lượt xem hoặc số cảm xúc, kỹ năng, đồ dùng, mã ý tưởng).
 - Kênh là gì: một ông bố người Ukraina tự nuôi con gái, quay trò chơi vận động ở nhà với bé khoảng 2–3 tuổi. Khoảng 745 nghìn người theo dõi.
   Video không có lời giảng, chỉ có nhạc và một dòng chữ trên hình.
-- Đã xem được: 30 reel Facebook cho xem khi chưa đăng nhập (Tri không muốn đăng nhập). Mỗi video đã xem vài khung hình để gắn nhãn theo trò chơi thật.
+- Đã xem được: 30 reel tab Reels cho xem khi chưa đăng nhập (Tri không muốn đăng nhập), và 30 reel khác mở từng link Tri gửi, cũng không đăng nhập. Mỗi video đã xem vài khung hình để gắn nhãn theo trò chơi thật.
   Ngày đăng chỉ biết ở video mới nhất (30/12/2026).
-- 2 video quảng cáo sách thiếu nhi.
+- 2 video quảng cáo sách thiếu nhi; 5 video là cảnh sinh hoạt (sinh nhật, đi chơi, bố tập tạ), không phải trò chơi.
 - Dùng thế nào: kho ý tưởng trò chơi vận động cho bé 1–3 tuổi (Y033), thêm cho Y031 (màu sắc, đếm) và ý mới Y034 (chơi thi đua, học thua).
   Nội dung bài vẫn lấy từ nguồn y tế; một số trò dùng đĩa tạ, đồ nhỏ, chỗ cao cần cân nhắc an toàn.

@@ -2,9 +2,9 @@
  "meta": {
   "nguon": "Facebook Tima Dushkov (hồ sơ id 100092302239904)",
   "ten_kenh": "Tima Dushkov",
-  "ngay_thu_thap": "2026-12-31",
-  "so_bai": 30,
-  "ghi_chu": "Kho tham khảo, không phải nguồn để viết bài. Chỉ gồm 30 reel Facebook cho xem khi chưa đăng nhập (Tri không muốn đăng nhập). Nhãn do Claude gắn sau khi xem hình trong từng video (tắt tiếng, vài khung hình), cần Tri duyệt. Lượt xem làm tròn như tab Reels ngày 31/12/2026. Ngày đăng chỉ biết ở 1 video."
+  "ngay_thu_thap": "2026-12-31; 2027-01-02",
+  "so_bai": 60,
+  "ghi_chu": "Kho tham khảo, không phải nguồn để viết bài. Xem khi chưa đăng nhập (Tri không muốn đăng nhập). Đợt 1 (31/12/2026): 30 reel tab Reels cho xem, có lượt xem làm tròn. Đợt 2 (02/01/2027): 30 reel khác từ danh sách 60 link Tri tự lấy (30 link trùng đợt 1); trang reel lẻ chỉ hiện số cảm xúc, không hiện lượt xem. Nhãn do Claude gắn sau khi xem hình trong từng video (tắt tiếng, vài khung hình), cần Tri duyệt. Ngày đăng chỉ biết ở 1 video."
  },
  "bai": [
   {
@@ -20,6 +20,9 @@
    "ngay_dang": null,
    "luot_xem": 47000000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -55,6 +58,9 @@
    "ngay_dang": "2026-12-30",
    "luot_xem": 20000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -92,6 +98,9 @@
    "ngay_dang": null,
    "luot_xem": 33000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -126,6 +135,9 @@
    "ngay_dang": null,
    "luot_xem": 76000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien",
     "day-con"
@@ -165,6 +177,9 @@
    "ngay_dang": null,
    "luot_xem": 42000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -203,6 +218,9 @@
    "ngay_dang": null,
    "luot_xem": 1300000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien",
     "day-con"
@@ -242,6 +260,9 @@
    "ngay_dang": null,
    "luot_xem": 51000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -277,6 +298,9 @@
    "ngay_dang": null,
    "luot_xem": 100000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -312,6 +336,9 @@
    "ngay_dang": null,
    "luot_xem": 86000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -347,6 +374,9 @@
    "ngay_dang": null,
    "luot_xem": 151000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -382,6 +412,9 @@
    "ngay_dang": null,
    "luot_xem": 197000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -418,6 +451,9 @@
    "ngay_dang": null,
    "luot_xem": 70000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -452,6 +488,9 @@
    "ngay_dang": null,
    "luot_xem": 93000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -486,6 +525,9 @@
    "ngay_dang": null,
    "luot_xem": 277000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -522,6 +564,9 @@
    "ngay_dang": null,
    "luot_xem": 196000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -557,6 +602,9 @@
    "ngay_dang": null,
    "luot_xem": 403000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -593,6 +641,9 @@
    "ngay_dang": null,
    "luot_xem": 424000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -631,6 +682,9 @@
    "ngay_dang": null,
    "luot_xem": 147000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -667,6 +721,9 @@
    "ngay_dang": null,
    "luot_xem": 1000000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -702,6 +759,9 @@
    "ngay_dang": null,
    "luot_xem": 98000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -737,6 +797,9 @@
    "ngay_dang": null,
    "luot_xem": 166000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -772,6 +835,9 @@
    "ngay_dang": null,
    "luot_xem": 354000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -806,6 +872,9 @@
    "ngay_dang": null,
    "luot_xem": 143000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -841,6 +910,9 @@
    "ngay_dang": null,
    "luot_xem": 1300000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -877,6 +949,9 @@
    "ngay_dang": null,
    "luot_xem": 574000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -912,6 +987,9 @@
    "ngay_dang": null,
    "luot_xem": 84000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien",
     "day-con"
@@ -950,6 +1028,9 @@
    "ngay_dang": null,
    "luot_xem": 64000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [],
    "nhom": [],
    "doi_tuong": "khong-ro",
@@ -976,6 +1057,9 @@
    "ngay_dang": null,
    "luot_xem": 121000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -1013,6 +1097,9 @@
    "ngay_dang": null,
    "luot_xem": 40000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [],
    "nhom": [],
    "doi_tuong": "khong-ro",
@@ -1039,6 +1126,9 @@
    "ngay_dang": null,
    "luot_xem": 82000,
    "luot_xem_chinh_xac": false,
+   "cam_xuc": null,
+   "dot": 1,
+   "ngay_xem": "2026-12-31",
    "nhan": [
     "phat-trien"
    ],
@@ -1063,6 +1153,1129 @@
     "Y033"
    ],
    "ghi_chu": "Bé trong video nhỏ hơn các video khác (còn mặc bỉm), có lẽ là video cũ hơn."
+  },
+  {
+   "stt": 31,
+   "id": "1148088197557606",
+   "link": "https://www.facebook.com/reel/1148088197557606",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Развиваем ловкость вместе",
+   "chu_tren_video_vi": "Cùng rèn khéo léo",
+   "chu_thich_goc": "Простые игры, которые развивают мелкую моторику, скорость реакции, терпение, координацию и аккуратность. А главное всё это в игровой форме, без сложно…",
+   "mo_ta": "Bố thả một ống treo trên sợi dây lên xuống trên bàn có cốc nhỏ; bé đứng cạnh, nhanh tay lấy cốc trước khi ống chạm xuống.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 1500000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "phan-xa",
+    "van-dong-tinh"
+   ],
+   "chu_de": [
+    "coc"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 32,
+   "id": "1115993230804560",
+   "link": "https://www.facebook.com/reel/1115993230804560",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Папа рядом — значит, скучно не будет 😁",
+   "chu_tren_video_vi": "Có bố bên cạnh thì không chán",
+   "chu_thich_goc": "Кто вообще придумал, что дети должны уставать от игр? 😂 У меня после одного конкурса уже отпуск просится!",
+   "mo_ta": "Vạch băng dính dài trên sàn, quả bóng đá và cái giỏ; hai bố con chơi đưa bóng dọc vạch về phía giỏ.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 382000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tho",
+    "tay-mat"
+   ],
+   "chu_de": [
+    "bong",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 33,
+   "id": "1212359268024538",
+   "link": "https://www.facebook.com/reel/1212359268024538",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Гра, що дарує розвиток!",
+   "chu_tren_video_vi": "Trò chơi mang lại phát triển",
+   "chu_thich_goc": "Дитинство минає швидко… ❤️ Через кілька років дитина вже не проситиме вас погратися з нею.…",
+   "mo_ta": "Bố ngồi xổm cầm gậy, bé bò trên thảm và chui qua dưới gậy.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 16900,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tho"
+   ],
+   "chu_de": [
+    "gay"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 34,
+   "id": "2390888581672003",
+   "link": "https://www.facebook.com/reel/2390888581672003",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Більше ігор, більше щастя!",
+   "chu_tren_video_vi": "Chơi nhiều hơn, vui nhiều hơn",
+   "chu_thich_goc": "Щасливе дитинство — це спільні ігри, щирий сміх і час разом! ❤️ Даруймо дітям не речі, а спогади на все життя! 🥰 …",
+   "mo_ta": "Đĩa bóng màu trên sàn; hai bố con quỳ trên thảm, dùng gậy gắn cốc để múc bóng mang về lọ.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 6000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "tay-mat",
+    "van-dong-tinh"
+   ],
+   "chu_de": [
+    "bong",
+    "gay",
+    "coc"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 35,
+   "id": "2353559098733495",
+   "link": "https://www.facebook.com/reel/2353559098733495",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Маленька битва з татом! ❤️",
+   "chu_tren_video_vi": "Trận đấu nhỏ với bố",
+   "chu_thich_goc": "Ще одна гра, ще більше сміху та незабутніх емоцій разом!",
+   "mo_ta": "Ô vuông dán băng dính trên sàn; hai bố con tung, đánh bóng bay qua lại trong ô.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 4700,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "tay-mat",
+    "van-dong-tho"
+   ],
+   "chu_de": [
+    "bong-bay",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 36,
+   "id": "29134634116237068",
+   "link": "https://www.facebook.com/reel/29134634116237068",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Любов до спорту починається вдома 💪 Не з секцій і змагань, а з простих ігор, на які дитина чекає з нетерпінням.",
+   "mo_ta": "Bé nằm sấp chống tay trên thảm, đẩy hai quả bóng về phía bố đang ngồi đối diện.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 11000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tho"
+   ],
+   "chu_de": [
+    "bong"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Không thấy chữ trên hình ở khung đã xem."
+  },
+  {
+   "stt": 37,
+   "id": "1183929104192432",
+   "link": "https://www.facebook.com/reel/1183929104192432",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "15 хвилин гри — користь на роки ❤️",
+   "chu_tren_video_vi": "15 phút chơi, lợi ích nhiều năm",
+   "chu_thich_goc": "Щодня по чверті години, і дитина стає уважнішою, спокійнішою та швидше орієнтується. Жодної складної підготовки: речі з дому, трохи фантазії та ви поруч",
+   "mo_ta": "Hai bố con mỗi người cầm một cây gậy ngắn, bé đứng trên miếng dán trên sàn, tập động tác theo bố.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 17300,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "phoi-hop",
+    "bat-chuoc"
+   ],
+   "chu_de": [
+    "gay"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 38,
+   "id": "1739383417583943",
+   "link": "https://www.facebook.com/reel/1739383417583943",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Кожна гра відкриває нові можливості!",
+   "chu_tren_video_vi": "Mỗi trò chơi mở ra điều mới",
+   "chu_thich_goc": "Маленькі кроки сьогодні — великі досягнення завтра! Через гру розвиваємося, навчаємося та разом створюємо щасливе дитинство!",
+   "mo_ta": "Bảng có chấm màu trên bàn và bảng vẽ ở xa; hai bố con chạy qua lại, nhớ màu rồi tô hoặc chỉ đúng màu trên bảng kia.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 5700,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "mau-sac",
+    "ghi-nho",
+    "van-dong-tho"
+   ],
+   "chu_de": [
+    "bang-mau"
+   ],
+   "y_tuong": [
+    "Y031",
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 39,
+   "id": "1679389160361755",
+   "link": "https://www.facebook.com/reel/1679389160361755",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Розвиваємо ловкість разом",
+   "chu_tren_video_vi": "Cùng rèn khéo léo",
+   "chu_thich_goc": "Прості ігри, які тренують дрібну моторику, швидкість реакції, витримку, координацію та акуратність. І найкраще те, що все відбувається у формі гри та …",
+   "mo_ta": "Những thanh gỗ nhiều màu xếp thành chồng trên bàn tròn; hai bố con lần lượt rút hoặc xếp thanh gỗ cho khỏi đổ.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 11600,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "chu-y",
+    "theo-luot"
+   ],
+   "chu_de": [
+    "khoi-go"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 40,
+   "id": "1488369283236659",
+   "link": "https://www.facebook.com/reel/1488369283236659",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Більше ігор — більше щастя!",
+   "chu_tren_video_vi": "Chơi nhiều hơn, vui nhiều hơn",
+   "chu_thich_goc": "Менше зберігайте ідеї — більше грайте разом! 🚀 Дітям не потрібні сотні збережених відео. Їм потрібні ваша увага, спільний час і хоча б 10–15 хвилин а…",
+   "mo_ta": "Hai vạch băng dính vàng, đỏ trên sàn có cốc dọc theo; hai bố con đi dọc vạch cắm que màu vào từng cốc.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 7900,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "van-dong-tho"
+   ],
+   "chu_de": [
+    "coc",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 41,
+   "id": "1614335967042480",
+   "link": "https://www.facebook.com/reel/1614335967042480",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Кожна гра — маленьке відкриття!",
+   "chu_tren_video_vi": "Mỗi trò chơi là một khám phá nhỏ",
+   "chu_thich_goc": "Не просто граємо — створюємо щасливе дитинство ❤",
+   "mo_ta": "Bàn kẻ ô băng dính màu, hai hàng cốc xanh và đỏ; bố úp chiếc hộp trong suốt ở đầu bàn, bé chạy tới chơi cùng.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 4900,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "mau-sac",
+    "tay-mat"
+   ],
+   "chu_de": [
+    "coc",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Chỉ thấy khung đầu video, cách chơi cụ thể chưa rõ."
+  },
+  {
+   "stt": 42,
+   "id": "1622869792464180",
+   "link": "https://www.facebook.com/reel/1622869792464180",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Найкращі моменти дитинства народжуються у грі, щирому сміху та часі, проведеному разом ❤️",
+   "mo_ta": "Tháp cốc giấy dựng ở đầu bàn; hai bố con đứng sau vạch băng dính xanh, lăn bóng cho đổ tháp.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 5300,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "tay-mat",
+    "tung-bat"
+   ],
+   "chu_de": [
+    "coc",
+    "bong"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Không thấy chữ trên hình ở khung đã xem."
+  },
+  {
+   "stt": 43,
+   "id": "1706439487659890",
+   "link": "https://www.facebook.com/reel/1706439487659890",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Справжня любов до руху народжується вдома — не на суворих тренуваннях, а у веселих іграх з батьками, на які дитина чекає з радістю. 💪❤️",
+   "mo_ta": "Bố quỳ giữa thảm, quét cây gậy dài sát sàn thành vòng; bé ở mép thảm nhảy qua khi gậy tới.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 24700,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "nhay",
+    "phan-xa"
+   ],
+   "chu_de": [
+    "gay"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Không thấy chữ trên hình; việc bé nhảy qua gậy đoán theo khung đã xem."
+  },
+  {
+   "stt": 44,
+   "id": "29872407399114347",
+   "link": "https://www.facebook.com/reel/29872407399114347",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Одна спільна гра сьогодні важить більше, ніж сотні збережених ідей «на потім». ❤️🏆 А у що ви гралися з дитиною сьогодні? 👇✨",
+   "mo_ta": "Hai bố con kẹp quả bóng giữa hai trán, nắm tay nhau, cùng đi mang bóng tới chiếc bàn nhỏ mà không để rơi.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 250000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "phoi-hop",
+    "thang-bang"
+   ],
+   "chu_de": [
+    "bong"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Không thấy chữ trên hình ở khung đã xem."
+  },
+  {
+   "stt": 45,
+   "id": "2743924096044498",
+   "link": "https://www.facebook.com/reel/2743924096044498",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Тато придумав — донечка підкорює! ❤️",
+   "chu_tren_video_vi": "Bố nghĩ ra, con gái chinh phục",
+   "chu_thich_goc": "Найкращий час полюбити рух — у 3–6 років, коли малюк повторює за батьками та сприймає спорт як веселу гру.",
+   "mo_ta": "Hai bố con cúi người giữ quả bóng giữa trán, cùng đi tới chỗ lọ đựng bóng nhỏ và cột gỗ xếp chồng.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 14500,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "phoi-hop",
+    "thang-bang"
+   ],
+   "chu_de": [
+    "bong"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 46,
+   "id": "2239710843560373",
+   "link": "https://www.facebook.com/reel/2239710843560373",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "У кожного тата є такі моменти з донечкою. Хто впізнав себе?",
+   "mo_ta": "Cảnh vui trong nhà: bố ngồi trên giường xem điện thoại, bé trùm chăn nằm cạnh. Không phải trò chơi.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 999,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [],
+   "nhom": [],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "doi-thuong",
+   "ky_nang": [],
+   "chu_de": [
+    "sinh-hoat"
+   ],
+   "y_tuong": [],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 47,
+   "id": "1780364999702041",
+   "link": "https://www.facebook.com/reel/1780364999702041",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Кожна гра — нова навичка!",
+   "chu_tren_video_vi": "Mỗi trò chơi là một kỹ năng mới",
+   "chu_thich_goc": "Звичайна гра з тенісними м’ячиками може бути не менш корисною за дорогі розвиваючі іграшки. Коли дитина стежить за рухом м’ячика, ловить його та швидк…",
+   "mo_ta": "Khay đựng trứng tô nhiều màu ở cuối bàn, mũi tên băng dính chỉ tới; hai bố con lấy bóng bàn trong lọ, thả cho bóng nảy vào ô khay.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 9500,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "tay-mat",
+    "mau-sac"
+   ],
+   "chu_de": [
+    "bong",
+    "khay-trung",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 48,
+   "id": "1539821939204967",
+   "link": "https://www.facebook.com/reel/1539821939204967",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Розвиток через гру",
+   "chu_tren_video_vi": "Phát triển qua trò chơi",
+   "chu_thich_goc": "Навіть найпростіші ігри можуть приносити величезну користь дитині. Вони допомагають тренувати увагу, розвивати координацію рухів, вчать зосереджуватис…",
+   "mo_ta": "Bàn có dải số 1 đến 7 và hàng cốc ở cuối, hai bên mép xếp cốc; bố con lấy bóng bàn trong lọ, thả cho bóng rơi vào cốc dưới các số.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 11800,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "tay-mat",
+    "so-dem"
+   ],
+   "chu_de": [
+    "bong",
+    "coc",
+    "so"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 49,
+   "id": "2100239653961546",
+   "link": "https://www.facebook.com/reel/2100239653961546",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Лабіринт на всю кімнату!",
+   "chu_tren_video_vi": "Mê cung cả căn phòng",
+   "chu_thich_goc": "Один лабіринт, одна ціль і море емоцій! Ось так ми проводимо час разом!",
+   "mo_ta": "Mê cung băng dính xanh, vàng, đỏ khắp sàn phòng, có cốc, nón và mũi tên; hai bố con mỗi người lăn hoặc đẩy bóng theo đường mê cung.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 5000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tho",
+    "chu-y"
+   ],
+   "chu_de": [
+    "bang-dinh-mau",
+    "bong",
+    "me-cung"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 50,
+   "id": "1793028315260945",
+   "link": "https://www.facebook.com/reel/1793028315260945",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Головне — не те, як ідеш, а з ким розділяєш ці моменти.",
+   "mo_ta": "Hai bố con đi chơi ngoài trời ở vùng núi, đứng cạnh chiếc xe địa hình. Không phải trò chơi.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 920,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [],
+   "nhom": [],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "doi-thuong",
+   "ky_nang": [],
+   "chu_de": [
+    "sinh-hoat",
+    "ngoai-troi"
+   ],
+   "y_tuong": [],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 51,
+   "id": "2320903168750920",
+   "link": "https://www.facebook.com/reel/2320903168750920",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Найпрекрасніше, що може статися в житті чоловіка, — це народження доньки. Вона вчить любити по-справжньому, відчувати глибше й усміхатися без приводу.",
+   "mo_ta": "Cảnh vui theo nhạc: bố bế bé vắt qua vai, đùa giỡn trong phòng. Không phải trò chơi có hướng dẫn.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 25200,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [],
+   "nhom": [],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "doi-thuong",
+   "ky_nang": [],
+   "chu_de": [
+    "sinh-hoat"
+   ],
+   "y_tuong": [],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 52,
+   "id": "4481108852111882",
+   "link": "https://www.facebook.com/reel/4481108852111882",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Кожен день — нова гра та нове досягнення!",
+   "chu_tren_video_vi": "Mỗi ngày một trò chơi, một thành tích mới",
+   "chu_thich_goc": "Вашій дитині не потрібні сотні збережених відео. Їй потрібно лише 10–15 хвилин веселої, активної гри з вами! ❤️ Я зібрав понад 200 веселих ігор та впр…",
+   "mo_ta": "Đĩa bóng nhiều màu trên bàn; hai bố con lần lượt xếp bóng và cốc chồng lên nhau thành tháp cao cho khỏi đổ.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 13800,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "chu-y",
+    "theo-luot"
+   ],
+   "chu_de": [
+    "bong",
+    "coc"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": "Chú thích có quảng cáo bộ sưu tập trò chơi của tác giả, video vẫn là trò chơi."
+  },
+  {
+   "stt": 53,
+   "id": "2149712575651836",
+   "link": "https://www.facebook.com/reel/2149712575651836",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Тато проти доньки: новий раунд! ⚡",
+   "chu_tren_video_vi": "Bố đấu con gái: hiệp mới",
+   "chu_thich_goc": "Найкращий час - це наші домашні ігри з донечкою. А за ідеальні та приємні до тіла піжами дякуємо … (đoạn sau là quảng cáo một hãng đồ ngủ)",
+   "mo_ta": "Bé nằm ngửa trên thảm, dùng hai chân kẹp bóng nhỏ đưa qua đầu tới sợi dây căng phía sau; bố ngồi cạnh đưa bóng và thi cùng.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 2200,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tho",
+    "thang-thua"
+   ],
+   "chu_de": [
+    "bong",
+    "day"
+   ],
+   "y_tuong": [
+    "Y033",
+    "Y034"
+   ],
+   "ghi_chu": "Chú thích có phần quảng cáo đồ ngủ; video vẫn là trò chơi. Đường dẫn quảng cáo không ghi vào kho."
+  },
+  {
+   "stt": 54,
+   "id": "3788548597943957",
+   "link": "https://www.facebook.com/reel/3788548597943957",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Her childhood, my greatest happiness. ❤️🎂",
+   "mo_ta": "Sinh nhật bé: bố quỳ cầm bánh có cây nến số 3, bé đứng thổi nến giữa chùm bóng bay. Không phải trò chơi.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 2900,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [],
+   "nhom": [],
+   "doi_tuong": "be",
+   "tuoi": "3 tuổi",
+   "tuoi_nguon": "nến sinh nhật trong video",
+   "loai": "doi-thuong",
+   "ky_nang": [],
+   "chu_de": [
+    "sinh-hoat"
+   ],
+   "y_tuong": [],
+   "ghi_chu": "Nến số 3 cho thấy bé tròn 3 tuổi ở thời điểm video này."
+  },
+  {
+   "stt": 55,
+   "id": "27401826479515386",
+   "link": "https://www.facebook.com/reel/27401826479515386",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Розвиваємо не лише руки, а й мислення!",
+   "chu_tren_video_vi": "Rèn không chỉ đôi tay mà cả tư duy",
+   "chu_thich_goc": "Я думав, що із заплющеними очима це неможливо… Але вона довела протилежне! ❤️",
+   "mo_ta": "Bố bịt mắt bé bằng khăn; trên bàn nhỏ có ba cốc xếp chồng, bé nhớ chỗ rồi bịt mắt tìm và xếp lại cốc.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 9000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "ghi-nho",
+    "van-dong-tinh"
+   ],
+   "chu_de": [
+    "coc",
+    "bit-mat"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "stt": 56,
+   "id": "1485329053475311",
+   "link": "https://www.facebook.com/reel/1485329053475311",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Граємо з користю!",
+   "chu_tren_video_vi": "Chơi mà có ích",
+   "chu_thich_goc": "Розвиваємось, граємось і створюємо спогади ❤️ Хто з нами?",
+   "mo_ta": "Bàn chia đôi bằng vạch băng dính đỏ, mỗi bên có khối xếp hình nhỏ; hai bố con mỗi người cầm cốc giấy, thi nhau úp hoặc gom khối bằng cốc.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 33400,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "thang-thua"
+   ],
+   "chu_de": [
+    "coc",
+    "khoi-nho",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033",
+    "Y034"
+   ],
+   "ghi_chu": "Cách chơi đoán theo khung đầu video."
+  },
+  {
+   "stt": 57,
+   "id": "1273284328343813",
+   "link": "https://www.facebook.com/reel/1273284328343813",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "",
+   "chu_tren_video_vi": "",
+   "chu_thich_goc": "Core memories in the making. ❤️🏆",
+   "mo_ta": "Bàn chia đôi bằng vạch xanh, mỗi người một ô vuông vàng hoặc đỏ có ba cốc; hai bố con thi dùng ống hút hút cốc lên để xếp chồng, bé xong trước giơ tay mừng.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 109000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "thang-thua"
+   ],
+   "chu_de": [
+    "coc",
+    "ong-hut",
+    "bang-dinh-mau"
+   ],
+   "y_tuong": [
+    "Y033",
+    "Y034"
+   ],
+   "ghi_chu": "Không thấy chữ trên hình ở khung đã xem."
+  },
+  {
+   "stt": 58,
+   "id": "1523718256265212",
+   "link": "https://www.facebook.com/reel/1523718256265212",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Здається, я виховав собі конкурента",
+   "chu_tren_video_vi": "Hình như bố đã nuôi ra một đối thủ",
+   "chu_thich_goc": "Коли тато має занадто багато ідей",
+   "mo_ta": "Hai bố con ngồi hai bên bàn tròn nhỏ, mỗi người cầm que nhỏ và thi làm cùng một việc bằng tay.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 14300,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "van-dong-tinh",
+    "thang-thua"
+   ],
+   "chu_de": [
+    "que"
+   ],
+   "y_tuong": [
+    "Y033",
+    "Y034"
+   ],
+   "ghi_chu": "Khung đã xem không cho thấy rõ cách chơi."
+  },
+  {
+   "stt": 59,
+   "id": "2202635747353705",
+   "link": "https://www.facebook.com/reel/2202635747353705",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Найкраща інвестиція — здоров'я дитини ❤️",
+   "chu_tren_video_vi": "Khoản đầu tư tốt nhất là sức khỏe của con",
+   "chu_thich_goc": "Найкращий суперник — це тато! 😁💥❤️",
+   "mo_ta": "Bố quỳ trên thảm nâng tạ đòn trong khi bé ngồi trên vai, xung quanh có bánh tạ. Đây là bài tập của người lớn, không phải trò cho trẻ.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 19800,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [],
+   "nhom": [],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "doi-thuong",
+   "ky_nang": [],
+   "chu_de": [
+    "sinh-hoat",
+    "ta"
+   ],
+   "y_tuong": [],
+   "ghi_chu": "Không dùng làm gợi ý cho trẻ: có tạ nặng và trẻ ngồi trên vai người đang nâng tạ."
+  },
+  {
+   "stt": 60,
+   "id": "1662702435229813",
+   "link": "https://www.facebook.com/reel/1662702435229813",
+   "kenh": "Tima Dushkov (Facebook, id 100092302239904)",
+   "tac_gia": "Tima Dushkov",
+   "chu_tren_video": "Маленькі ігри — великі емоції!",
+   "chu_tren_video_vi": "Trò nhỏ, niềm vui lớn",
+   "chu_thich_goc": "Виховуємо не чемпіона, а щасливу дитину!",
+   "mo_ta": "Bố ngồi duỗi chân trên thảm, bé bước hoặc nhảy qua chân bố; bố nâng hạ chân thay đổi độ cao.",
+   "ngay_dang": null,
+   "luot_xem": null,
+   "luot_xem_chinh_xac": false,
+   "cam_xuc": 145000,
+   "dot": 2,
+   "ngay_xem": "2027-01-02",
+   "nhan": [
+    "phat-trien"
+   ],
+   "nhom": [
+    "phat-trien"
+   ],
+   "doi_tuong": "be",
+   "tuoi": "khoảng 2–3 tuổi",
+   "tuoi_nguon": "ước theo hình",
+   "loai": "huong-dan",
+   "ky_nang": [
+    "nhay",
+    "thang-bang"
+   ],
+   "chu_de": [
+    "than-the"
+   ],
+   "y_tuong": [
+    "Y033"
+   ],
+   "ghi_chu": ""
   }
  ]
 }
